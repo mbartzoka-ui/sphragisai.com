@@ -496,3 +496,9 @@ iam
 # --- 2026-11-28 ---
 q-day
 penetration testing
+
+# --- 2026-11-29 ---
+ico
+information commissioner's office
+cma
+competition and markets authority
