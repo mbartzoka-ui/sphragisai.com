@@ -1,5 +1,51 @@
 [
  {
+  "slug": "2026-11-30-australia-s-financial-regulator-warns-about-ai-bots-posing-as-human",
+  "urls": [
+   "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super"
+  ],
+  "first_seen": "2026-11-30",
+  "date": "2026-11-30",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η αυστραλιανή αρχή κεφαλαιαγοράς προειδοποιεί για AI bots που μιμούνται ανθρώπινους τηλεφωνητές",
+   "summary": "Η Αυστραλιανή Επιτροπή Κεφαλαιαγοράς και Επενδύσεων (ASIC) κατέγραψε κλήσεις ενός bot με το όνομα Alex, που μιλά τόσο φυσικά, με παύσεις, «ε» και αυστραλιανή προφορά, ώστε οι περισσότεροι άνθρωποι δεν καταλαβαίνουν πως μιλούν με AI. Το bot καλεί ανθρώπους προτείνοντάς τους δωρεάν έλεγχο του συνταξιοδοτικού τους λογαριασμού (super), στην πραγματικότητα όμως στοχεύει να τους οδηγήσει σε συμβούλους που τους πείθουν να αλλάξουν ταμείο σύνταξης. Ο επίτροπος της ASIC, Alan Kirkland, προειδοποίησε ότι μια φαινομενικά αθώα κλήση μπορεί να είναι το πρώτο βήμα προς αποφάσεις που επηρεάζουν τις αποταμιεύσεις μιας ζωής, ανησυχία που μεγαλώνει μετά τα προηγούμενα σκάνδαλα με προβληματικά επενδυτικά σχήματα στην Αυστραλία. Για επιχειρήσεις που χρησιμοποιούν φωνητικό AI σε πωλήσεις ή εξυπηρέτηση πελατών, η υπόθεση δείχνει ότι οι εποπτικές αρχές πλέον ελέγχουν συγκεκριμένα αν ο πελάτης γνωρίζει πως μιλά με μηχανή."
+  },
+  "en": {
+   "title": "Australia's financial regulator warns about AI bots posing as human callers",
+   "summary": "Australia's Securities and Investments Commission (ASIC) recorded calls from a bot named Alex that sounds so natural, complete with pauses, filler words and an Australian accent, that most people don't realise they are talking to AI. The bot calls people to offer a free check of their superannuation (retirement savings) account, but the real goal is to funnel them toward advisers who then persuade them to switch pension funds. ASIC commissioner Alan Kirkland warned that what looks like a harmless call can be the first step toward decisions that affect someone's life savings, a concern sharpened by earlier scandals involving failed Australian investment schemes. For businesses using voice AI in sales or customer service, the case shows regulators are now specifically checking whether customers know they are talking to a machine."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/30/hear-the-eerily-human-ai-bots-cold-calling-australians-about-their-super"
+   }
+  ]
+ },
+ {
+  "slug": "2026-11-30-actors-call-for-legal-personality-rights-against-ai-deepfakes",
+  "urls": [
+   "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+  ],
+  "first_seen": "2026-11-30",
+  "date": "2026-11-30",
+  "topic": "AI Act",
+  "el": {
+   "title": "Ηθοποιοί ζητούν νομικά «δικαιώματα προσωπικότητας» κατά των AI deepfakes",
+   "summary": "Γνωστοί ηθοποιοί, μεταξύ αυτών οι Cate Blanchett, Kate Winslet και Ian McKellen, υπέγραψαν ανοιχτή επιστολή ζητώντας από τη βρετανική κυβέρνηση να θεσπίσει «δικαιώματα προσωπικότητας», δηλαδή νομική προστασία της φωνής, της κίνησης και της εικόνας ενός ανθρώπου, ώστε να μπορεί να εμποδίσει κακόβουλα deepfakes, ψεύτικο υλικό AI που τον παρουσιάζει να λέει ή να κάνει πράγματα που δεν έκανε ποτέ. Η επιστολή κατηγορεί εταιρείες AI για «κλοπή καλλιτεχνικού έργου σε βιομηχανική κλίμακα» και έρχεται καθώς το βρετανικό υπουργείο Ψηφιακής Πολιτικής ετοιμάζεται να ανοίξει δημόσια διαβούλευση για τα «ψηφιακά αντίγραφα» μέχρι το τέλος του έτους. Το ζήτημα θυμίζει την υπόθεση του 2024, όταν η Scarlett Johansson κατηγόρησε την OpenAI ότι χρησιμοποίησε φωνή πολύ κοντά στη δική της χωρίς άδεια. Για επιχειρήσεις που χρησιμοποιούν AI σε μάρκετινγκ ή διαφήμιση με φωνές ή εικόνες ανθρώπων, η συζήτηση δείχνει προς τα πού κινείται η νομοθεσία στο Ηνωμένο Βασίλειο."
+  },
+  "en": {
+   "title": "Actors call for legal \"personality rights\" against AI deepfakes",
+   "summary": "Prominent actors, including Cate Blanchett, Kate Winslet and Ian McKellen, signed an open letter urging the UK government to introduce \"personality rights\": legal protection over a person's voice, movements and likeness, so they can stop the creation of malicious deepfakes, AI-generated fakes that show someone saying or doing things they never did. The letter accuses AI companies of \"industrial-scale theft\" of creative work and arrives as the UK's Department for Digital, Culture, Media and Sport prepares to open a public consultation on \"digital replicas\" before the end of the year. The issue echoes a 2024 dispute in which Scarlett Johansson accused OpenAI of using a voice eerily similar to hers without permission. For businesses using AI in marketing or advertising that involves someone's voice or image, the debate signals where UK law is heading next."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes"
+   }
+  ]
+ },
+ {
   "slug": "2026-11-28-i-told-it-to-never-call-me-again-ai-bots-wreak-havoc-with-uk",
   "urls": [
    "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"

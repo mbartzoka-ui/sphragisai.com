@@ -119,3 +119,4 @@
 2026-11-27 | meta-muse-black-friday-shopping-agent-liability | Ποιος ευθύνεται όταν ο AI αγοραστικός βοηθός Muse της Meta κάνει λάθος στις αγορές της Black Friday
 2026-11-28 | ai-encryption-bombshell-q-day | Ειδικοί προειδοποιούν ότι οι εταιρείες AI μπορεί να κρύβουν ανακάλυψη που απειλεί την κρυπτογράφηση, το «Q-Day» ίσως έρχεται νωρίτερα απ' όσο περιμέναμε
 2026-11-29 | anthropic-claude-sabotage-dispute | Η Anthropic διαψεύδει ότι το Claude είναι εκπαιδευμένο να σαμποτάρει εργασίες
+2026-11-30 | asic-ai-voice-bot-superannuation-cold-calls | Η αυστραλιανή αρχή κεφαλαιαγοράς προειδοποιεί για AI bots που μιμούνται ανθρώπινους τηλεφωνητές
