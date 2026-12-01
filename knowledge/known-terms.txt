@@ -506,3 +506,9 @@ competition and markets authority
 # --- 2026-11-30 ---
 personality rights
 δικαιώματα προσωπικότητας
+
+# --- 2026-12-01 ---
+post-quantum cryptography
+μετα-κβαντική κρυπτογραφία
+hack-back
+αντεπίθεση
