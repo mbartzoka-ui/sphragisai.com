@@ -512,3 +512,9 @@ post-quantum cryptography
 μετα-κβαντική κρυπτογραφία
 hack-back
 αντεπίθεση
+
+# --- 2026-12-02 ---
+ai security institute
+aisi
+oncd
+office of the national cyber director

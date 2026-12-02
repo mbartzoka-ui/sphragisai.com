@@ -121,3 +121,4 @@
 2026-11-29 | anthropic-claude-sabotage-dispute | Η Anthropic διαψεύδει ότι το Claude είναι εκπαιδευμένο να σαμποτάρει εργασίες
 2026-11-30 | asic-ai-voice-bot-superannuation-cold-calls | Η αυστραλιανή αρχή κεφαλαιαγοράς προειδοποιεί για AI bots που μιμούνται ανθρώπινους τηλεφωνητές
 2026-12-01 | anthropic-delays-training-calls-for-ai-slowdown-laws | Η Anthropic καθυστερεί την εκπαίδευση του επόμενου μοντέλου της και ζητά νόμους που θα επιβραδύνουν όλο τον κλάδο AI
+2026-12-02 | eu-ai-act-nudification-ban-enforcement | Η ΕΕ θέτει σε εφαρμογή την απαγόρευση εφαρμογών AI «nudification»
