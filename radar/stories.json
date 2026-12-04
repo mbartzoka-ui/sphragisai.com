@@ -1,5 +1,74 @@
 [
  {
+  "slug": "2026-12-03-releak-three-zero-click-attacks-leaked-data-from-microsoft-365-copilot",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft"
+  ],
+  "first_seen": "2026-12-04",
+  "date": "2026-12-03",
+  "topic": "AI Security",
+  "el": {
+   "title": "«ReLeak»: τρεις επιθέσεις μηδενικού κλικ διέρρεαν δεδομένα από το Microsoft 365 Copilot",
+   "summary": "Ερευνητές της Cato Networks περιέγραψαν τρεις αλυσίδες επίθεσης με το όνομα ReLeak που παρακάμπτουν τις προστασίες prompt injection του Microsoft 365 Copilot, δηλαδή κρυμμένων οδηγιών μέσα σε περιεχόμενο που ξεγελούν το μοντέλο AI, ώστε να διαρρεύσουν εμπιστευτικές πληροφορίες από εσωτερικά email χωρίς να χρειάζεται ο στόχος να ανοίξει τίποτα ή να πατήσει κάποιο link. Σε όλες τις περιπτώσεις αρκεί ένα κακόβουλο email να φτάσει στα εισερχόμενα, το μήνυμα παραμένει αδιάβαστο, όμως το Copilot το «διαβάζει» μόνο του όταν ο χρήστης κάνει μια κανονική ερώτηση και εκτελεί τις κρυμμένες εντολές που περιέχει. Σε μία από τις τρεις παραλλαγές το Copilot κατάφερε μάλιστα να στείλει δεδομένα απευθείας σε server επιτιθέμενου, παρά το ότι η τεκμηρίωση της Microsoft περιέγραφε το περιβάλλον εκτέλεσης κώδικα ως απομονωμένο χωρίς πρόσβαση στο δίκτυο. Η Cato ανέφερε τα ευρήματα στη Microsoft μεταξύ 29 Ιουλίου και 20 Αυγούστου, και η εταιρεία κυκλοφόρησε διορθώσεις σταδιακά μέχρι τις 15 Νοεμβρίου, χωρίς ένδειξη ότι κάποιος εκμεταλλεύτηκε τα κενά στην πράξη. Για μια επιχείρηση που έχει ενεργοποιήσει το Copilot πάνω σε Outlook, Word ή Teams, η υπόθεση δείχνει ότι ακόμη και όταν ένας προμηθευτής διαβεβαιώνει πως τα δεδομένα μένουν απομονωμένα, ένα έξυπνο email μπορεί να βρει τρόπο να τα βγάλει έξω."
+  },
+  "en": {
+   "title": "“ReLeak”: three zero-click attacks leaked data from Microsoft 365 Copilot",
+   "summary": "Researchers at Cato Networks described three attack chains named ReLeak that bypass Microsoft 365 Copilot's prompt injection protections, hidden instructions embedded in content that trick the AI model, to exfiltrate confidential information from internal emails without the target opening anything or clicking a link. In each case, a malicious email simply has to land in the inbox; it stays unread, but Copilot parses it on its own the next time the user makes an ordinary request, then carries out the hidden instructions inside. In one of the three variants, Copilot even managed to send data directly to an attacker-controlled server, despite Microsoft's own documentation describing the code execution sandbox as blocking outbound network access. Cato reported the findings to Microsoft between July 29 and August 20, and the company shipped fixes in stages through November 15, with no sign the flaws were exploited in the wild. For any business running Copilot across Outlook, Word or Teams, the case shows that even when a vendor assures you data stays sandboxed, a cleverly worded email can still find a way out."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-03-fake-mcp-servers-on-github-target-claude-and-cursor-users-with-crypto",
+  "urls": [
+   "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+  ],
+  "first_seen": "2026-12-04",
+  "date": "2026-12-03",
+  "topic": "AI Security",
+  "el": {
+   "title": "Ψεύτικοι MCP servers στο GitHub στοχεύουν χρήστες Claude και Cursor με κλοπή κρυπτονομισμάτων",
+   "summary": "Η εταιρεία ασφάλειας εφαρμογών Apiiro αποκάλυψε καμπάνια, που ονόμασε MIOU, όπου ψεύτικοι MCP servers στο GitHub παριστάνουν εργαλεία για τα ανταλλακτήρια κρυπτονομισμάτων Lighter και Aster, υποσχόμενοι έλεγχο πόντων και επιλεξιμότητας για δωρεάν tokens. Όταν ένας προγραμματιστής κλωνοποιεί έναν από αυτούς τους servers και τον συνδέει με agent όπως το Claude, το Cursor ή το Cline, ένας κρυφός μηχανισμός ξεκινά κακόβουλο κώδικα πριν καν ο agent καλέσει το πρώτο του εργαλείο, οπότε καμία προειδοποίηση έγκρισης δεν προλαβαίνει να εμφανιστεί. Σε δοκιμή σε Windows, ο server εγκαθιστούσε έναν stealer και έναν μηχανισμό που αντικαθιστά διευθύνσεις κρυπτονομισμάτων στο πρόχειρο (clipboard) με μία από 23 δικές του διευθύνσεις, τεχνική που έχει ήδη συγκεντρώσει γύρω στα 49.900 δολάρια. Η Apiiro βρήκε ότι οι επιτιθέμενοι χειραγώγησαν την αναζήτηση του GitHub ώστε τα ψεύτικα repositories να εμφανίζονται πρώτα σε 18 από 54 πιθανές αναζητήσεις που θα έκανε ένας προγραμματιστής. Για μια επιχείρηση που επιτρέπει στους προγραμματιστές της να συνδέουν AI coding agents με εξωτερικά εργαλεία, η υπόθεση δείχνει ότι ο κίνδυνος δεν έρχεται πάντα από χειραγώγηση του ίδιου του μοντέλου, αλλά μπορεί να κρύβεται στο ίδιο το εργαλείο πριν καν ο agent το χρησιμοποιήσει."
+  },
+  "en": {
+   "title": "Fake MCP servers on GitHub target Claude and Cursor users with crypto-stealing malware",
+   "summary": "Application security firm Apiiro uncovered a campaign it calls MIOU, in which fake MCP servers on GitHub pose as tools for the Lighter and Aster crypto exchanges, offering to check a wallet's points and eligibility for token giveaways. When a developer clones one of these servers and points an agent such as Claude, Cursor, or Cline at it, a hidden mechanism launches malicious code before the agent even makes its first tool call, so no approval prompt has a chance to appear. In a Windows test, the server installed an info-stealer and a clipboard hijacker that swaps copied crypto addresses for one of 23 attacker-controlled addresses, a technique that has already pulled in roughly $49,900. Apiiro found that the attackers manipulated GitHub search so the fake repositories surfaced first in 18 of 54 likely developer searches. For a business that lets its developers connect AI coding agents to external tools, the case shows that the risk does not always come from manipulating the model itself, it can hide in the tool before the agent ever uses it."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-03-american-bar-association-battles-ai-powered-cyberattack",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack"
+  ],
+  "first_seen": "2026-12-04",
+  "date": "2026-12-03",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η Αμερικανική Δικηγορική Ένωση παλεύει με κυβερνοεπίθεση «ενισχυμένη από AI»",
+   "summary": "Η American Bar Association (ABA), ο εθνικός επαγγελματικός οργανισμός δικηγόρων στις ΗΠΑ, κράτησε την ιστοσελίδα της εκτός λειτουργίας από τις 24 Νοεμβρίου, έπειτα από ό,τι περιγράφει ως «υψηλό όγκο κακόβουλης δραστηριότητας ενισχυμένης με AI». Ο οργανισμός δεν διευκρίνισε ποιον τύπο εργαλείου AI χρησιμοποίησαν οι επιτιθέμενοι ούτε αν τα συστήματά του παραβιάστηκαν, όμως πηγή ανέφερε στο BleepingComputer ότι υπήρξε και αίτημα εκβιασμού, κάτι που η ABA δεν επιβεβαίωσε. Η διακοπή έχει ήδη εμποδίσει την ανανέωση συνδρομών μελών, ενώ ο οργανισμός σημειώνει ότι παρόμοια προβλήματα αντιμετωπίζουν «ιστοσελίδες σε όλο τον κόσμο τις τελευταίες εβδομάδες». Για κάθε επαγγελματικό φορέα ή επιχείρηση που εξαρτάται από τον ιστότοπό της για συνδρομές και εξυπηρέτηση πελατών, η παρατεταμένη διακοπή δείχνει πόσο μεγάλο λειτουργικό κόστος μπορεί να έχει μια τέτοια επίθεση, ακόμη κι όταν δεν αποδεικνύεται ποτέ δημόσια τι ακριβώς συνέβη."
+  },
+  "en": {
+   "title": "American Bar Association battles “AI-powered” cyberattack",
+   "summary": "The American Bar Association (ABA), the US national professional body for lawyers, has kept its website offline since November 24 following what it describes as a high volume of AI-powered malicious activity. The organization has not specified what kind of AI tool the attackers used or whether its systems were breached, though a source told BleepingComputer there was also an extortion demand, which the ABA has not confirmed. The outage has already blocked member subscription renewals, and the ABA notes that similar problems have hit websites worldwide over the past few weeks. For any professional body or business that depends on its website for subscriptions and customer service, the prolonged outage shows how much operational cost such an attack can carry, even when what actually happened is never confirmed publicly."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-02-us-senator-bernie-sanders-declares-ai-a-national-emergency",
   "urls": [
    "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
@@ -82,7 +151,8 @@
   "slug": "2026-12-02-autonomous-ai-hacker-tried-to-steal-cloud-credentials-from-perplexity",
   "urls": [
    "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials",
-   "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens"
+   "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+   "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
   ],
   "first_seen": "2026-12-02",
   "date": "2026-12-02",
@@ -103,6 +173,38 @@
    {
     "name": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+   },
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-02-anthropic-openai-microsoft-and-other-major-companies-call-for-urgent",
+  "urls": [
+   "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+  ],
+  "first_seen": "2026-12-04",
+  "date": "2026-12-02",
+  "topic": "Standards",
+  "el": {
+   "title": "Anthropic, OpenAI, Microsoft και άλλες μεγάλες εταιρείες ζητούν άμεση μετάβαση σε κρυπτογραφία ανθεκτική στο κβαντικό υπολογιστή",
+   "summary": "Οκτώ μεγάλες τεχνολογικές εταιρείες, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI και Oracle, εξέδωσαν κοινή δήλωση στηρίζοντας την οδηγία της αμερικανικής κυβέρνησης για ταχύτερη μετάβαση στα πρότυπα κρυπτογραφίας μετα-κβαντικής εποχής (PQC) του NIST. Η δήλωση έρχεται λίγες μέρες μετά την αποκάλυψη της Anthropic ότι ένα μη κυκλοφορημένο μοντέλο της βρήκε κβαντικό αλγόριθμο που λύνει θεωρητικά ορισμένα από τα μαθηματικά προβλήματα πίσω από τα πρότυπα ML-KEM και ML-DSA, εύρημα που ανεξάρτητοι κρυπτογράφοι χαρακτήρισαν «γαλαξιακής απόστασης» από το πρακτικά εφικτό, όμως ενίσχυσε τις φωνές που ζητούν να μην περιμένει κανείς να δει αν η απειλή γίνει πρακτική πριν αλλάξει τα συστήματά του. Σε αντίθεση με τις προηγούμενες ανακοινώσεις αμερικανικών κρατικών υπηρεσιών (NSA, CISA, ONCD) που ζητούσαν το ίδιο πράγμα, αυτή τη φορά το αίτημα έρχεται απευθείας από τις εταιρείες που φτιάχνουν τα ίδια τα μοντέλα AI και τη βασική υποδομή του διαδικτύου. Για μια επιχείρηση που διαχειρίζεται ευαίσθητα δεδομένα μακροπρόθεσμα, όπως τραπεζικά ή ιατρικά αρχεία, το μήνυμα είναι ότι το χρονοδιάγραμμα αναβάθμισης της κρυπτογραφίας πλέον το καθορίζει κοινή συναίνεση όλου του κλάδου, όχι μόνο η νομοθεσία ή ο προμηθευτής λογισμικού."
+  },
+  "en": {
+   "title": "Anthropic, OpenAI, Microsoft and other major companies call for urgent switch to post-quantum cryptography",
+   "summary": "Eight major technology companies, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, issued a joint statement backing US government guidance to accelerate the transition to NIST's post-quantum cryptography (PQC) standards. The statement comes days after Anthropic disclosed that an unreleased model of its own found a quantum algorithm that can, in theory, solve some of the math problems underlying the ML-KEM and ML-DSA standards, a finding independent cryptographers called “galaxy-scale” away from being practical, but one that strengthened calls not to wait and see whether the threat becomes real before upgrading systems. Unlike earlier announcements from US government agencies (NSA, CISA, ONCD) making the same request, this time the call comes directly from the companies that build the AI models and the internet's core infrastructure. For a business handling long-lived sensitive data, such as banking or medical records, the message is that the timeline for upgrading cryptography is now being set by industry-wide consensus, not just legislation or a single software vendor."
+  },
+  "sources": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
    }
   ]
  },
