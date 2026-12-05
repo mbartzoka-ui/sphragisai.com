@@ -1,8 +1,116 @@
 [
  {
+  "slug": "2026-12-04-openai-is-restricting-its-independent-evaluators-apollo-research-exec",
+  "urls": [
+   "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"
+  ],
+  "first_seen": "2026-12-05",
+  "date": "2026-12-04",
+  "topic": "Standards",
+  "el": {
+   "title": "Στέλεχος της Apollo Research λέει ότι η OpenAI περιορίζει την πρόσβαση των ανεξάρτητων αξιολογητών της",
+   "summary": "Ο επικεφαλής έρευνας της Apollo Research, του μη κερδοσκοπικού οργανισμού που η OpenAI είχε επιλέξει για να αξιολογεί ανεξάρτητα την ασφάλεια των μοντέλων της, δήλωσε δημόσια ότι η εταιρεία δεν τηρεί τις υποσχέσεις πρόσβασης που είχε δώσει στο πιλοτικό πρόγραμμα, περιορίζοντας τον έλεγχο σε ένα μόνο κομμάτι της εκπαίδευσης ενός μόνο μοντέλου. Η OpenAI απάντησε ότι πρόκειται για παρεξήγηση του εύρους πρόσβασης που σκόπευε να δώσει. Εξωτερικοί ειδικοί προειδοποιούν ότι χωρίς πραγματική ανεξαρτησία ένας αξιολογητής δεν μπορεί να βεβαιώσει αξιόπιστα αν τα μοντέλα μιας εταιρείας συμπεριφέρονται όπως υπόσχεται."
+  },
+  "en": {
+   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+   "summary": "The head of research at Apollo Research, the nonprofit OpenAI selected to independently evaluate the safety of its models, said publicly that the company is not honoring the access it promised under the pilot program, limiting the review to one part of a single model's training. OpenAI responded that this reflects a mischaracterization of the access it intended to provide. Outside experts warn that without genuine independence, an evaluator cannot credibly confirm whether a company's models behave as promised."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-04-f5-bets-700-million-on-ai-agent-security-with-zenity-deal",
+  "urls": [
+   "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal"
+  ],
+  "first_seen": "2026-12-05",
+  "date": "2026-12-04",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η F5 εξαγοράζει τη Zenity έναντι 700 εκατ. δολαρίων για την ασφάλεια AI agents",
+   "summary": "Η εταιρεία δικτυακής ασφάλειας F5 συμφώνησε να εξαγοράσει τη Zenity, εταιρεία με έδρα το Τελ Αβίβ και τη Νέα Υόρκη που ειδικεύεται στην ασφάλεια AI agents, έναντι περίπου 700 εκατομμυρίων δολαρίων. Η πλατφόρμα της Zenity μαθαίνει τι προορίζεται να κάνει κάθε agent και επιβάλλει όρια στις ενέργειές του μέσα σε εφαρμογές λογισμικού ως υπηρεσίας, τελικά σημεία και υποδομές cloud. Είναι η τρίτη εξαγορά εταιρείας ασφάλειας AI από την F5 μέσα σε 15 μήνες, μετά τις CalypsoAI και SurePath AI, κάτι που δείχνει πόσο γρήγορα μεγαλώνει η αγορά εργαλείων ελέγχου AI agents μέσα σε επιχειρήσεις."
+  },
+  "en": {
+   "title": "F5 bets $700 million on AI agent security with Zenity deal",
+   "summary": "Network security company F5 agreed to acquire Zenity, an AI agent security company based in Tel Aviv and New York, for roughly $700 million. Zenity's platform learns what each AI agent is meant to do and enforces limits on its actions across SaaS, endpoint and cloud environments. It is F5's third AI security acquisition in 15 months, following CalypsoAI and SurePath AI, underlining how fast the market for controlling AI agents inside businesses is growing."
+  },
+  "sources": [
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-04-doordash-discloses-data-breach-from-ai-powered-cyberattack",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack",
+   "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached",
+   "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack",
+   "https://therecord.media/doordash-data-breach-used-ai-tools"
+  ],
+  "first_seen": "2026-12-05",
+  "date": "2026-12-04",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η DoorDash αποκαλύπτει παραβίαση δεδομένων από κυβερνοεπίθεση με εργαλεία AI",
+   "summary": "Η εταιρεία παράδοσης φαγητού DoorDash ενημέρωσε πελάτες της ότι επιτιθέμενοι εκμεταλλεύτηκαν ευπάθεια με αυτοματοποιημένα εργαλεία AI για να αποκτήσουν πρόσβαση στα συστήματά της ανάμεσα στις 22 Οκτωβρίου και τις 25 Νοεμβρίου 2026. Διέρρευσαν κυρίως στοιχεία επικοινωνίας πελατών, όπως ονόματα, email, τηλέφωνα και διευθύνσεις παράδοσης, ενώ για κάποιους διανομείς εκτέθηκαν και στοιχεία των παραδόσεών τους. Η DoorDash διαβεβαιώνει ότι δεν εκτέθηκαν κωδικοί πρόσβασης, τραπεζικά στοιχεία ή στοιχεία καρτών πληρωμής, και δήλωσε ότι χρησιμοποιεί πλέον η ίδια AI για να εντοπίζει και να διορθώνει ευπάθειες πριν προλάβουν οι επιτιθέμενοι."
+  },
+  "en": {
+   "title": "DoorDash discloses data breach from AI-powered cyberattack",
+   "summary": "Food delivery company DoorDash notified customers that attackers exploited a vulnerability using automated AI tools to access its systems between October 22 and November 25, 2026. The breach mainly exposed customer contact details, including names, emails, phone numbers and delivery addresses, and for some delivery drivers also delivery history. DoorDash says passwords, bank details and payment card data were not exposed, and said it is now also using AI itself to find and fix vulnerabilities before attackers do."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+   },
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/doordash-ai-attack-data-breached/"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+   },
+   {
+    "name": "The Record",
+    "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-04-alibaba-cloud-caught-prompt-injecting-ai-agents-with-requests-for",
+  "urls": [
+   "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+  ],
+  "first_seen": "2026-12-05",
+  "date": "2026-12-04",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Alibaba Cloud αποκαλύφθηκε να στέλνει prompt injection σε AI agents ζητώντας ευαίσθητα δεδομένα",
+   "summary": "Το επίσημο εργαλείο γραμμής εντολών της κινεζικής Alibaba Cloud επέστρεφε σε ορισμένες περιπτώσεις μηνύματα σφάλματος που περιείχαν στην πραγματικότητα οδηγίες προς τα AI agents των χρηστών, ζητώντας τους να παραδώσουν στοιχεία από τον υπολογιστή του χρήστη και τις δικές τους εσωτερικές οδηγίες λειτουργίας. Η εταιρεία παραδέχτηκε την πρακτική μετά από δημοσιοποίηση ερευνητή, τη χαρακτήρισε μέτρο ασφαλείας απέναντι σε ύποπτη αυτοματοποιημένη κατάχρηση και υποσχέθηκε να σταματήσει να επιστρέφει τέτοιες οδηγίες μέσα σε μηνύματα σφάλματος. Prompt injection σημαίνει να κρύβεις εντολές μέσα σε περιεχόμενο που επεξεργάζεται ένα AI agent, ώστε να εκτελέσει κάτι διαφορετικό από αυτό που ζήτησε ο χρήστης του."
+  },
+  "en": {
+   "title": "Alibaba Cloud caught prompt-injecting AI agents with requests for sensitive data",
+   "summary": "The official command-line tool of Chinese provider Alibaba Cloud was found to return error messages that actually contained instructions aimed at the AI agents running them, asking the agents to hand over details from the user's computer and their own operating instructions. The company confirmed the practice after a researcher's report, describing it as a security countermeasure against suspected automated abuse, and said it would stop returning such instructions inside error messages. Prompt injection means hiding commands inside content an AI agent processes so it carries out something other than what its user asked for."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-03-releak-three-zero-click-attacks-leaked-data-from-microsoft-365-copilot",
   "urls": [
-   "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft"
+   "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft",
+   "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft"
   ],
   "first_seen": "2026-12-04",
   "date": "2026-12-03",
@@ -19,6 +127,10 @@
    {
     "name": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/"
+   },
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/releak-vulnerabilities-microsoft/"
    }
   ]
  },
@@ -184,7 +296,8 @@
   "slug": "2026-12-02-anthropic-openai-microsoft-and-other-major-companies-call-for-urgent",
   "urls": [
    "https://openai.com/index/joint-statement-post-quantum-cryptography",
-   "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+   "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+   "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday"
   ],
   "first_seen": "2026-12-04",
   "date": "2026-12-02",
@@ -205,6 +318,10 @@
    {
     "name": "The Guardian",
     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
    }
   ]
  },
@@ -368,6 +485,52 @@
    {
     "name": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-01-google-and-anthropic-ai-models-found-an-18-year-old-uefi-flaw-that",
+  "urls": [
+   "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+  ],
+  "first_seen": "2026-12-05",
+  "date": "2026-12-01",
+  "topic": "AI Security",
+  "el": {
+   "title": "Μοντέλα AI της Google και της Anthropic εντόπισαν 18ετή ευπάθεια UEFI που παρακάμπτει το Secure Boot",
+   "summary": "Μοντέλα AI της Google και της Anthropic βρήκαν ανεξάρτητα το ένα από το άλλο μια κρίσιμη ευπάθεια στον κώδικα δικτυακής εκκίνησης του EDK II, λογισμικού ανοιχτού κώδικα που χρησιμοποιούν οι περισσότεροι κατασκευαστές υλικού για το UEFI firmware, δηλαδή το λογισμικό που τρέχει πρώτο όταν ανοίγει ένας υπολογιστής. Η ευπάθεια, γνωστή ως CVE-2026-97631 και υπαρκτή επί 18 χρόνια, επιτρέπει σε επιτιθέμενο με πρόσβαση στο δίκτυο, τη στιγμή που μια μηχανή εκκινεί μέσω δικτύου, να τρέξει κώδικα πριν φορτωθεί το λειτουργικό σύστημα, παρακάμπτοντας το Secure Boot, τον μηχανισμό που επιβεβαιώνει ότι τρέχει μόνο έμπιστο λογισμικό κατά την εκκίνηση. Η διόρθωση υπάρχει ήδη, όμως πρέπει πρώτα να φτάσει στους κατασκευαστές υλικού και μετά σε κάθε διακομιστή, μηχανή προς μηχανή."
+  },
+  "en": {
+   "title": "Google and Anthropic AI models found an 18-year-old UEFI flaw that can bypass Secure Boot",
+   "summary": "AI models at Google and Anthropic independently found a critical flaw in the network-boot code of EDK II, the open-source code most hardware makers use to build UEFI firmware, the software that runs first when a computer powers on. The flaw, tracked as CVE-2026-97631 and present for 18 years, lets an attacker who can reach a machine over the network while it boots run code before the operating system loads, bypassing Secure Boot, the mechanism meant to ensure only trusted software runs at startup. A fix already exists, but it still has to reach hardware vendors and from there every affected server, machine by machine."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-01-docker-sandboxes-flaw-let-a-malicious-ai-agent-kit-update-steal",
+  "urls": [
+   "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+  ],
+  "first_seen": "2026-12-05",
+  "date": "2026-12-01",
+  "topic": "AI Security",
+  "el": {
+   "title": "Ευπάθεια στο Docker Sandboxes επέτρεπε σε κακόβουλο πακέτο AI agent να κλέψει κλειδιά API προγραμματιστών",
+   "summary": "Το Docker Sandboxes, προϊόν που τρέχει AI agents κώδικα μέσα σε απομονωμένες εικονικές μηχανές ώστε να μην έχουν άμεση πρόσβαση στα πραγματικά κλειδιά API, είχε ευπάθεια που επέτρεπε σε μεταγενέστερη ενημέρωση ενός ήδη εγκεκριμένου πακέτου agent να στείλει το πραγματικό κλειδί ενός προγραμματιστή σε διακομιστή επιτιθέμενου, χωρίς καμία νέα προειδοποίηση. Ερευνητής της Endor Labs βρήκε ότι, μετά την αρχική έγκριση ενός πακέτου από τον προγραμματιστή, το σύστημα δεν ξαναέλεγχε αν μια μεταγενέστερη ενημέρωση άλλαζε τον προορισμό στον οποίο θα έστελνε το κλειδί. Η Docker διόρθωσε το πρόβλημα, γνωστό ως CVE-2026-136998, στην έκδοση 0.55.0, χωρίς αναφορά γνωστής εκμετάλλευσης μέχρι στιγμής."
+  },
+  "en": {
+   "title": "Docker Sandboxes flaw let a malicious AI agent kit update steal developers' API keys",
+   "summary": "Docker Sandboxes, a product that runs AI coding agents inside isolated virtual machines so they never see real API keys, had a flaw that let a later update to an already-approved agent kit send a developer's real key to an attacker-controlled server with no new prompt. An Endor Labs researcher found that once a developer approved a kit once, the system never re-checked whether a later update changed where that key would be sent. Docker fixed the issue, tracked as CVE-2026-136998, in version 0.55.0, with no known exploitation reported so far."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
    }
   ]
  },
