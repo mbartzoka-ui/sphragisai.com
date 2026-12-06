@@ -1,5 +1,117 @@
 [
  {
+  "slug": "2026-12-05-thousands-march-in-london-demanding-ai-regulation",
+  "urls": [
+   "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+  ],
+  "first_seen": "2026-12-06",
+  "date": "2026-12-05",
+  "topic": "AI Act",
+  "el": {
+   "title": "Χιλιάδες διαδηλωτές πορεύτηκαν στο Λονδίνο ζητώντας ρύθμιση του AI",
+   "summary": "Χιλιάδες άνθρωποι συμμετείχαν το Σάββατο σε πορεία στο κέντρο του Λονδίνου, από το Broadcasting House του BBC μέχρι την Downing Street, ζητώντας από τη βρετανική κυβέρνηση να ρυθμίσει αυστηρότερα το AI. Η διαδήλωση «March Against the Machines» ένωσε ομάδες με διαφορετικό πολιτικό προσανατολισμό, από την οργάνωση Pull the Plug μέχρι τοπικές συναντήσεις σε παμπ και κοινοτικά κέντρα σε όλη τη χώρα, με κοινό αίτημα νομοθεσία «με πρωτοβουλία των πολιτών» και μορατόριουμ σε νέα data centers, δηλαδή κτίρια με χιλιάδες διακομιστές που εκπαιδεύουν και τρέχουν μοντέλα AI. Οι διοργανωτές κουβαλούσαν πλακάτ με συνθήματα όπως «Σταματήστε το AI πριν σταματήσει εμάς» και γιγάντιες φιγούρες των Elon Musk και Mark Zuckerberg. Η πορεία συνέπεσε χρονικά με την προειδοποίηση του επικεφαλής της MI6 για καταστροφικούς κινδύνους από το AI, δείχνοντας ότι η πίεση για ρύθμιση έρχεται πλέον και από κοινωνικά κινήματα, όχι μόνο από κυβερνήσεις ή ειδικούς."
+  },
+  "en": {
+   "title": "Thousands march in London demanding AI regulation",
+   "summary": "Thousands of people marched through central London on Saturday, from the BBC's Broadcasting House to Downing Street, calling on the UK government to regulate AI more strictly. The \"March Against the Machines\" demonstration brought together groups across the political spectrum, from the campaign group Pull the Plug to local meetings in pubs and community centres nationwide, united around demands for \"people-led\" legislation and a moratorium on new datacentres, the warehouse-sized buildings full of servers that train and run AI models. Organisers carried banners reading \"Stop AI before it stops us\" alongside giant puppets of Elon Musk and Mark Zuckerberg. The march coincided with the MI6 chief's warning about catastrophic risks from AI, showing that pressure for regulation is now also coming from grassroots movements, not just governments or experts."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-05-openai-and-anthropic-confirm-weaknesses-in-cryptography-widely-used",
+  "urls": [
+   "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat",
+   "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+  ],
+  "first_seen": "2026-12-06",
+  "date": "2026-12-05",
+  "topic": "AI Security",
+  "el": {
+   "title": "OpenAI και Anthropic επιβεβαιώνουν αδυναμίες σε κρυπτογραφία που χρησιμοποιείται σήμερα στο διαδίκτυο",
+   "summary": "Σε κοινή ανακοίνωση, η OpenAI και η Anthropic επιβεβαίωσαν ότι εντόπισαν αδυναμίες σε ορισμένα κρυπτογραφικά συστήματα που χρησιμοποιούνται ευρέως σήμερα στο διαδίκτυο, διευκρινίζοντας πως τα νεότερα πρότυπα κρυπτογραφίας ανθεκτικής στον κβαντικό υπολογιστή δεν επηρεάζονται. Οι δύο εταιρείες στηρίζουν το αίτημα της αμερικανικής κυβέρνησης για ταχύτερη μετάβαση σε αυτά τα νέα πρότυπα, μέσα σε μια εβδομάδα όπου αδυναμίες που εντοπίζουν μοντέλα AI σε θεμελιώδη κρυπτογραφικά πρότυπα επανέρχονται ως είδηση για τέταρτη φορά. Η ίδια η ανακοίνωση δεν αλλάζει τη βασική συμβουλή προς τις επιχειρήσεις, ότι η μετάβαση σε ανθεκτική κρυπτογραφία πρέπει να προχωρά κανονικά, χωρίς πανικό."
+  },
+  "en": {
+   "title": "OpenAI and Anthropic confirm weaknesses in cryptography widely used online",
+   "summary": "In a joint statement, OpenAI and Anthropic confirmed they found weaknesses in some cryptographic systems widely used on the internet today, while clarifying that newer post-quantum cryptography standards are unaffected. Both companies back the US government's call to speed up migration to those newer standards, in a week where AI models finding weaknesses in foundational cryptographic standards has become recurring news for the fourth time. The statement itself does not change the underlying advice for businesses: migration to quantum-resistant cryptography should continue on schedule, without panic."
+  },
+  "sources": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+   },
+   {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+   },
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-05-mi6-chief-warns-of-catastrophic-risks-from-ai-and-russian-cognitive",
+  "urls": [
+   "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+   "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks"
+  ],
+  "first_seen": "2026-12-06",
+  "date": "2026-12-05",
+  "topic": "AI Security",
+  "el": {
+   "title": "Ο επικεφαλής της MI6 προειδοποιεί για «καταστροφικούς κινδύνους» από το AI και ρωσικό γνωστικό πόλεμο",
+   "summary": "Η επικεφαλής της βρετανικής υπηρεσίας εξωτερικών πληροφοριών MI6, Blaise Metreweli, προειδοποίησε σε ομιλία της στη Ντόχα για «δυνητικά καταστροφικούς κινδύνους» από το AI, συμπεριλαμβανομένης της αυξανόμενης χρήσης του από τη Ρωσία για γνωστικό πόλεμο, δηλαδή συστηματική παραπληροφόρηση και ψυχολογική πίεση μέσω AI που στοχεύει να διχάσει κοινωνίες. Ως παράδειγμα ανέφερε ένα «εντελώς ψεύτικο» τηλεφώνημα που κυκλοφόρησε αυτή την εβδομάδα, υποτίθεται ανάμεσα στους ηγέτες Βρετανίας και Γαλλίας, το οποίο η Μόσχα παρουσίασε ως απόδειξη σχεδίου κατάληψης ρωσικού εδάφους. Η Metreweli ζήτησε από δυτικές κυβερνήσεις να συνεργαστούν με αμερικανικές εταιρείες τεχνολογίας αλλά και με την Κίνα ώστε να περιοριστεί η εκθετική αύξηση του AI, πρόταση που αναμένεται να αποτελέσει μέρος της βρετανικής ατζέντας στην προεδρία της G20 την επόμενη χρονιά. Την ίδια μέρα, χιλιάδες διαδηλωτές πορεύτηκαν στο κέντρο του Λονδίνου ζητώντας αυστηρότερη ρύθμιση του AI, ένδειξη ότι η πίεση έρχεται πλέον και από την κοινωνία, όχι μόνο από κυβερνήσεις και υπηρεσίες ασφαλείας."
+  },
+  "en": {
+   "title": "MI6 chief warns of 'catastrophic risks' from AI and Russian cognitive warfare",
+   "summary": "The head of Britain's foreign intelligence service MI6, Blaise Metreweli, warned in a speech in Doha of the \"potentially catastrophic risks\" of AI, including Russia's growing use of it for cognitive warfare, meaning systematic disinformation and psychological pressure designed to divide societies. As an example she cited a \"completely fake\" phone call circulated this week, supposedly between the British and French leaders, which Moscow presented as evidence of a plan to seize Russian territory. Metreweli called on western governments to work with both US tech firms and China to rein in AI's exponential growth, a proposal expected to feature in the UK's agenda when it chairs the G20 next year. The same day, thousands of protesters marched through central London demanding stricter AI regulation, a sign that pressure is now coming from society as well as governments and security agencies."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-04-us-justice-department-issues-ai-compliance-guidance-says-it-will-not",
+  "urls": [
+   "https://therecord.media/artificial-intelligence-doj-regulation"
+  ],
+  "first_seen": "2026-12-06",
+  "date": "2026-12-04",
+  "topic": "AI Act",
+  "el": {
+   "title": "Το αμερικανικό Υπουργείο Δικαιοσύνης εκδίδει οδηγίες συμμόρφωσης AI για επιχειρήσεις, χωρίς να γίνεται «γενικός ρυθμιστής»",
+   "summary": "Το αμερικανικό Υπουργείο Δικαιοσύνης δημοσίευσε εννιασέλιδο μνημόνιο με οδηγίες για το πώς αναμένει να συμμορφώνονται οι επιχειρήσεις με την υπάρχουσα νομοθεσία όταν χρησιμοποιούν τεχνητή νοημοσύνη, ξεκαθαρίζοντας παράλληλα ότι δεν θα λειτουργήσει ως «γενικός ρυθμιστής» της ανάπτυξης ή της χρήσης AI. Το μνημόνιο διευκρινίζει ότι οι ομοσπονδιακές αρχές θα συνεχίσουν να διερευνούν και να διώκουν αδικήματα που διαπράττονται με τη βοήθεια AI, και ζητά από τις εταιρείες να είναι έτοιμες να εξηγήσουν στις αρχές ποια εργαλεία χρησιμοποιούν για τον εντοπισμό κινδύνων, τι επιτρέπεται να κάνει το AI τους και πώς η διοίκηση παρακολουθεί και αντιμετωπίζει τυχόν περιστατικά. Η ανακοίνωση έρχεται ενώ η κυβέρνηση Τραμπ δέχεται πιέσεις, ακόμη και από Ρεπουμπλικανούς βουλευτές, για την αδράνειά της στη ρύθμιση του AI. Για μια ελληνική επιχείρηση, η υπόθεση δείχνει ότι ακόμη και σε μια αγορά χωρίς ειδικό νόμο σαν τον AI Act, οι εισαγγελικές αρχές μπορούν να ζητήσουν αποδείξεις εσωτερικού ελέγχου ρίσκου AI μετά από ένα περιστατικό."
+  },
+  "en": {
+   "title": "US Justice Department issues AI compliance guidance, says it will not be a 'general regulator'",
+   "summary": "The US Department of Justice published a nine-page memo outlining how it expects companies to comply with existing law when using artificial intelligence, while making clear it will not act as a general regulator of AI development or deployment. The memo states federal law enforcement will continue to investigate and prosecute AI-enabled misconduct, and asks companies to be ready to explain to prosecutors what tools they use to track and mitigate risk, what their AI is authorized to do, and how management stays aware of and responds to incidents. The guidance arrives as the Trump administration faces growing pressure, including from some Republican lawmakers, over its hands-off approach to AI regulation. For a Greek business, the case shows that even in a market without a dedicated law like the EU AI Act, prosecutors can still demand evidence of internal AI risk controls after an incident."
+  },
+  "sources": [
+   {
+    "name": "The Record",
+    "url": "https://therecord.media/artificial-intelligence-doj-regulation"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-04-openai-is-restricting-its-independent-evaluators-apollo-research-exec",
   "urls": [
    "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says"

@@ -123,3 +123,4 @@
 2026-12-01 | anthropic-delays-training-calls-for-ai-slowdown-laws | Η Anthropic καθυστερεί την εκπαίδευση του επόμενου μοντέλου της και ζητά νόμους που θα επιβραδύνουν όλο τον κλάδο AI
 2026-12-02 | eu-ai-act-nudification-ban-enforcement | Η ΕΕ θέτει σε εφαρμογή την απαγόρευση εφαρμογών AI «nudification»
 2026-12-05 | alibaba-cloud-prompt-injection-ai-agents | Η Alibaba Cloud αποκαλύφθηκε να στέλνει prompt injection σε AI agents ζητώντας ευαίσθητα δεδομένα
+2026-12-06 | mi6-chief-catastrophic-ai-risk-london-protests | Ο επικεφαλής της MI6 προειδοποιεί για καταστροφικούς κινδύνους από το AI, την ίδια μέρα που διαδηλωτές ζητούν ρύθμιση στο Λονδίνο

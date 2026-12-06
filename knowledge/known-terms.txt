@@ -522,3 +522,7 @@ office of the national cyber director
 # --- 2026-12-05 ---
 uefi
 secure boot
+
+# --- 2026-12-06 ---
+cognitive warfare
+γνωστικός πόλεμος
