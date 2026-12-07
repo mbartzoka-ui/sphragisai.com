@@ -124,3 +124,4 @@
 2026-12-02 | eu-ai-act-nudification-ban-enforcement | Η ΕΕ θέτει σε εφαρμογή την απαγόρευση εφαρμογών AI «nudification»
 2026-12-05 | alibaba-cloud-prompt-injection-ai-agents | Η Alibaba Cloud αποκαλύφθηκε να στέλνει prompt injection σε AI agents ζητώντας ευαίσθητα δεδομένα
 2026-12-06 | mi6-chief-catastrophic-ai-risk-london-protests | Ο επικεφαλής της MI6 προειδοποιεί για καταστροφικούς κινδύνους από το AI, την ίδια μέρα που διαδηλωτές ζητούν ρύθμιση στο Λονδίνο
+2026-12-07 | uk-rejects-ai-law-frontier-model-access | Η Βρετανία αρνείται νόμο για την AI, επικαλούμενη φόβο απώλειας πρόσβασης σε κορυφαία μοντέλα

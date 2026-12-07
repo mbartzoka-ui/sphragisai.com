@@ -526,3 +526,8 @@ secure boot
 # --- 2026-12-06 ---
 cognitive warfare
 γνωστικός πόλεμος
+
+# --- 2026-12-07 ---
+ioc
+indicators of compromise
+δείκτες παραβίασης
