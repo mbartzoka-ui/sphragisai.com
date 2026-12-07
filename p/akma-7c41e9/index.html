@@ -217,7 +217,7 @@ footer .who{color:var(--ink);font-weight:600}
       </div>
       <div class="weeks" id="pkWeeks"></div>
     </div>
-    <p class="note">Οι ώρες ενημερώνονται από το ημερολόγιό μου. Αν μετά την κράτησή σας προκύψει κάποια αλλαγή, θα επικοινωνήσω μαζί σας για να βρούμε άλλη μέρα και ώρα. Αν δεν σας βολεύει καμία από τις ώρες, στείλτε μου email στο maria@sphragisai.com και βρίσκουμε μαζί άλλη.</p>
+    <p class="note">Οι ώρες ενημερώνονται από το ημερολόγιό μου. Αν μετά την κράτησή σας προκύψει κάποια αλλαγή, θα επικοινωνήσω μαζί σας για να βρούμε άλλη μέρα και ώρα. Αν δεν σας βολεύει καμία από τις ώρες, στείλτε μας email στο info@sphragisai.com και βρίσκουμε μαζί άλλη.</p>
     <div class="status" id="mine" hidden></div>
     <div class="cal-scroll"><div class="cal" id="days"></div></div>
     <div class="cal-legend">
@@ -516,7 +516,7 @@ footer .who{color:var(--ink);font-weight:600}
   function showFallback(){
     state.consentAt=new Date();
     var s=document.getElementById("summary"); s.hidden=false;
-    s.textContent = "Για να ολοκληρωθεί η κράτηση και να καταχωριστεί η συγκατάθεσή σας, αντιγράψτε το παρακάτω κείμενο και στείλτε το με email στο maria@sphragisai.com.\n\n"+summaryText();
+    s.textContent = "Για να ολοκληρωθεί η κράτηση και να καταχωριστεί η συγκατάθεσή σας, αντιγράψτε το παρακάτω κείμενο και στείλτε το με email στο info@sphragisai.com.\n\n"+summaryText();
     var c=document.createElement("button"); c.type="button"; c.className="copy"; c.textContent="Αντιγραφή";
     c.onclick=function(){ copy(summaryText(), c, s); }; s.appendChild(document.createElement("br")); s.appendChild(c);
   }
