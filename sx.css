@@ -1,4 +1,4 @@
-/* sphragisAI site system — shared by home, services and page templates */
+/* SphragisAI site system — shared by home, services and page templates */
 :root{--ink:#0B1020;--paper:#F4F6FA;--white:#FFFFFF;--seal:#C8323A;--slate:#8892AB;--graphite:#1C2440;--amber:#F5A524;
 --line:#D5DAE5;--line2:#C9D0DD;--body:#2A3149;--muted:#475069;--soft:#EEF1F6;
 --f-body:Inter,system-ui,-apple-system,sans-serif;--f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;--f-disp:'Space Grotesk',Inter,sans-serif;

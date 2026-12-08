@@ -1,6 +1,6 @@
 # AI Security Radar — daily refresh (GitHub Actions)
 
-You are running inside a GitHub Actions checkout of the repository `mbartzoka-ui/thetaai.gr`; the current working directory is the repo root. Refresh Maria's PUBLIC "AI Security Radar" — BOTH the Greek page (`radar/index.html`, in GREEK) and the English page (`en/radar/index.html`, in ENGLISH) — by editing the two files in place. Do NOT commit and do NOT push — the workflow validates and commits after you finish. These pages are public and client-facing under the brand "sphragisAI", so favour well-sourced, factual items. Be efficient.
+You are running inside a GitHub Actions checkout of the repository `mbartzoka-ui/thetaai.gr`; the current working directory is the repo root. Refresh Maria's PUBLIC "AI Security Radar" — BOTH the Greek page (`radar/index.html`, in GREEK) and the English page (`en/radar/index.html`, in ENGLISH) — by editing the two files in place. Do NOT commit and do NOT push — the workflow validates and commits after you finish. These pages are public and client-facing under the brand "SphragisAI", so favour well-sourced, factual items. Be efficient.
 
 IMPORTANT — THIS IS A ROLLING ARCHIVE, NOT A FRESH REBUILD. Each run MERGES newly found stories into the existing list already in the files; it does NOT replace it. Stories persist even after they scroll off the source feeds, until they age out of the rolling window.
 
@@ -120,7 +120,7 @@ STEP 7 — DIGEST FOR MARIA.
 
 ΕΛΕΓΧΟΣ ΕΠΑΝΑΛΗΨΗΣ ΣΕ ΚΑΘΕ ΙΣΤΟΡΙΑ ΤΟΥ DIGEST, όχι μόνο στο LinkedIn draft. Πριν μπει ιστορία στο digest, ψάξε το ίδιο ΠΕΡΙΣΤΑΤΙΚΟ στο `knowledge/ai-security-log.md` με λέξεις-κλειδιά της ουσίας. Αν υπάρχει με προγενέστερη ημερομηνία, ΔΕΝ μπαίνει στο digest, όση νέα λεπτομέρεια κι αν προσθέτει. Αυτό αστόχησε στις 08/09/2026: η ανακοίνωση της Anthropic της 31/08 ήταν η απάντηση της εταιρείας στο περιστατικό AISI και Hugging Face, που έχει ΟΚΤΩ τουλάχιστον εγγραφές στο ημερολόγιο, και πέρασε επειδή ο έλεγχος έτρεχε μόνο για το draft.
 
-Write a Greek digest to `/tmp/radar-digest.md` (OUTSIDE the repo — this file must never be committed). Audience: Maria (sphragisAI) — an AI security & compliance consultant in Greece who wants to genuinely understand the market, not just headlines. Content, all in natural Greek (keep tech terms/product names as-is):
+Write a Greek digest to `/tmp/radar-digest.md` (OUTSIDE the repo — this file must never be committed). Audience: Maria (SphragisAI) — an AI security & compliance consultant in Greece who wants to genuinely understand the market, not just headlines. Content, all in natural Greek (keep tech terms/product names as-is):
 - Start with `@mbartzoka-ui` on its own line (guarantees the email notification), then a 2-3 sentence overview of the day's picture.
 - ΔΙΟΡΘΩΣΗ 17/11/2026 — στην επισκόπηση γράψε ΡΗΤΑ πόσα θέματα μπήκαν σήμερα στο radar και πόσα από αυτά παρουσιάζει το digest, π.χ. «Σήμερα μπήκαν 6 θέματα στο radar· εδώ τα 3 φρέσκα, σε διαφορετικά θέματα». ΜΗΝ γράφεις «οι τρεις ιστορίες της ημέρας» σαν να ήταν οι μόνες νέες: στις 17/11 αυτή η διατύπωση έκανε τον ελεγκτή να απορρίψει δύο σωστά digests.
 - Then one section per story you SELECTED for the digest (new AND fresh, not a repeat, one per theme — the rules above). ΥΠΟΧΡΕΩΤΙΚΑ ξεκίνα κάθε ενότητα με τη ΓΡΑΜΜΗ ΗΜΕΡΟΜΗΝΙΑΣ της ιστορίας, σε δική της σειρά, ΠΡΙΝ το κείμενο:

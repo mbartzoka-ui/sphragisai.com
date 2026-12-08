@@ -101,7 +101,7 @@ def read_page(root, rel, sec, label):
     if re.search(r'<meta[^>]+name="robots"[^>]+noindex', html, re.I): return None
     ex = Extract(); ex.feed(html)
     title = (ex.h1 or ex.title).strip()
-    title = re.sub(r"\s*[·|–-]\s*sphragisAI\s*$", "", re.sub(r"\s+", " ", title))
+    title = re.sub(r"\s*[·|–-]\s*[Ss]phragisAI\s*$", "", re.sub(r"\s+", " ", title))
     text = ex.text()
     if len(text) < 200: return None
     url = SITE + "/" + (rel[: -len("index.html")] if rel.endswith("index.html") else rel)

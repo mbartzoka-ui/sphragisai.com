@@ -1,4 +1,4 @@
-/* sphragisAI · βοηθός AI κάτω δεξιά.
+/* SphragisAI · βοηθός AI κάτω δεξιά.
    Δηλώνει ότι είναι AI (Άρθρο 50 AI Act). Οι συζητήσεις κρατιούνται 90 ημέρες χωρίς IP
    για τη βελτίωση των απαντήσεων. Φόρμα επικοινωνίας μόνο με ρητή συγκατάθεση. */
 (function () {
@@ -12,7 +12,7 @@
 
   var T = EN ? {
     open: "Ask the AI assistant", title: "AI assistant", sub: "Automated AI answers · don't share personal data",
-    hi: "Hello. I'm the sphragisAI AI assistant. I can explain our services, the EU AI Act and ISO/IEC 42001. What would you like to know?",
+    hi: "Hello. I'm the SphragisAI AI assistant. I can explain our services, the EU AI Act and ISO/IEC 42001. What would you like to know?",
     chips: ["Does the EU AI Act apply to my chatbot?", "What is ISO/IEC 42001?", "How do we start?"],
     ph: "Write your question…", send: "Send", close: "Close", book: "Free 20′ session", privacy: "Privacy",
     privacyHref: "/en/privacy/", wait: "Thinking…", err: "Something went wrong. Please try again, or email info@sphragisai.com.",
@@ -20,12 +20,12 @@
     note: "Chats are kept for 90 days without your IP address, to improve the answers.",
     fTitle: "Leave your details and Maria will contact you.", fName: "Name", fEmail: "Email", fCompany: "Company (optional)",
     fMsg: "What would you like to discuss?", fSend: "Send", fCancel: "Cancel",
-    fConsent: "I agree that sphragisAI may use these details to contact me about my request.",
+    fConsent: "I agree that SphragisAI may use these details to contact me about my request.",
     fOk: "Thank you. Your message was sent and Maria will contact you by email.", fErr: "Please fill in name, a valid email and the consent box.",
     fFail: "It could not be sent. Please email info@sphragisai.com."
   } : {
     open: "Ρωτήστε τον βοηθό AI", title: "Βοηθός AI", sub: "Αυτόματες απαντήσεις από AI · μη γράφετε προσωπικά δεδομένα",
-    hi: "Γεια σας. Είμαι ο βοηθός AI της sphragisAI. Μπορώ να σας εξηγήσω τις υπηρεσίες μας, τον EU AI Act και το ISO/IEC 42001. Τι θέλετε να μάθετε;",
+    hi: "Γεια σας. Είμαι ο βοηθός AI της SphragisAI. Μπορώ να σας εξηγήσω τις υπηρεσίες μας, τον EU AI Act και το ISO/IEC 42001. Τι θέλετε να μάθετε;",
     chips: ["Με αφορά ο AI Act αν έχω chatbot;", "Τι είναι το ISO/IEC 42001;", "Πώς ξεκινάμε;"],
     ph: "Γράψτε την ερώτησή σας…", send: "Αποστολή", close: "Κλείσιμο", book: "Δωρεάν συνεδρία 20′", privacy: "Απόρρητο",
     privacyHref: "/privacy/", wait: "Σκέφτεται…", err: "Κάτι πήγε στραβά. Δοκιμάστε ξανά ή γράψτε στο info@sphragisai.com.",
@@ -33,7 +33,7 @@
     note: "Οι συζητήσεις κρατιούνται 90 ημέρες χωρίς τη διεύθυνση IP σας, για τη βελτίωση των απαντήσεων.",
     fTitle: "Αφήστε τα στοιχεία σας και η Μαρία θα επικοινωνήσει μαζί σας.", fName: "Όνομα", fEmail: "Email", fCompany: "Εταιρεία (προαιρετικό)",
     fMsg: "Τι θα θέλατε να συζητήσουμε;", fSend: "Αποστολή", fCancel: "Άκυρο",
-    fConsent: "Συμφωνώ η sphragisAI να χρησιμοποιήσει αυτά τα στοιχεία για να επικοινωνήσει μαζί μου για το αίτημά μου.",
+    fConsent: "Συμφωνώ η SphragisAI να χρησιμοποιήσει αυτά τα στοιχεία για να επικοινωνήσει μαζί μου για το αίτημά μου.",
     fOk: "Ευχαριστούμε. Το μήνυμά σας στάλθηκε και η Μαρία θα επικοινωνήσει μαζί σας με email.", fErr: "Συμπληρώστε όνομα, σωστό email και τη συγκατάθεση.",
     fFail: "Δεν στάλθηκε. Γράψτε μας στο info@sphragisai.com."
   };

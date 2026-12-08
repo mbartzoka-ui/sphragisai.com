@@ -38,7 +38,7 @@ PREFIX = {"el": "/radar/", "en": "/en/radar/"}
 REGISTRY = Path("radar/stories.json")
 SITEMAP = Path("sitemap.xml")
 OG_IMAGE = f"{SITE}/og-image-v2.png"
-BRAND = "sphragisAI"
+BRAND = "SphragisAI"
 
 TOPICS = ["AI Act", "AI Security", "Standards", "Incidents", "General"]
 BADGE = {"AI Act": "b-act", "AI Security": "b-sec", "Standards": "b-std",
@@ -64,7 +64,7 @@ T = {
     "el": {
         "sources": "Πηγές", "archive": "Αρχείο", "all_stories": "Όλες οι ιστορίες του radar",
         "archive_title": "Αρχείο AI Security Radar",
-        "archive_desc": "Όλες οι ιστορίες του AI Security Radar της sphragisAI, ανά μήνα: EU AI Act, ασφάλεια AI, περιστατικά και πρότυπα.",
+        "archive_desc": "Όλες οι ιστορίες του AI Security Radar της SphragisAI, ανά μήνα: EU AI Act, ασφάλεια AI, περιστατικά και πρότυπα.",
         "archive_h1": "Αρχείο του AI Security Radar",
         "archive_sub": "Κάθε ιστορία που πέρασε από το radar, με την ημερομηνία και τις πηγές της. Οι πιο πρόσφατες είναι στη σελίδα του radar.",
         "permalink": "Μόνιμος σύνδεσμος", "back": "Όλες οι πρόσφατες ιστορίες",
@@ -76,7 +76,7 @@ T = {
     "en": {
         "sources": "Sources", "archive": "Archive", "all_stories": "All radar stories",
         "archive_title": "AI Security Radar Archive",
-        "archive_desc": "Every story from sphragisAI’s AI Security Radar, by month: EU AI Act, AI security, incidents and standards.",
+        "archive_desc": "Every story from SphragisAI’s AI Security Radar, by month: EU AI Act, AI security, incidents and standards.",
         "archive_h1": "AI Security Radar archive",
         "archive_sub": "Every story that went through the radar, with its date and sources. The latest ones are on the radar page.",
         "permalink": "Permalink", "back": "All recent stories",
@@ -364,7 +364,7 @@ def org():
     # Same @id as the ProfessionalService on the home page, so search and AI
     # engines treat every radar page as published by that one entity.
     return {"@type": "Organization", "@id": SITE + "/#org", "name": BRAND,
-            "alternateName": "sphragisAI", "url": SITE + "/",
+            "alternateName": "SphragisAI", "url": SITE + "/",
             "sameAs": ["https://www.linkedin.com/company/sphragisai/", "https://www.instagram.com/sphragisai/"],
             "logo": {"@type": "ImageObject", "url": OG_IMAGE}}
 

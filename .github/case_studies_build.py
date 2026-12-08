@@ -49,7 +49,7 @@ def chrome(lang):
     b = R(('en/' if lang == 'en' else '') + 'blog/index.html')
     hdr = re.search(r'<header class="sx-top">.*?</header>', b, re.S)[0]
     ftr = re.search(r'<footer class="sx-foot">.*?</footer>\s*<script>document\.addEventListener\("click".*?</script>', b, re.S)[0]
-    ga = re.search(r'(?:<!-- Google tag \(gtag\.js\) -->.*?)?<!-- sphragisAI key events -->\s*<script>.*?</script>', b, re.S)[0]
+    ga = re.search(r'(?:<!-- Google tag \(gtag\.js\) -->.*?)?<!-- SphragisAI key events -->\s*<script>.*?</script>', b, re.S)[0]
     cf = re.search(r'<!-- Cloudflare Web Analytics -->.*?<!-- End Cloudflare Web Analytics -->', b, re.S)[0]
     return b, hdr, ftr, ga, cf
 
@@ -67,18 +67,18 @@ for lang in ('el', 'en'):
     head = b[:b.find('</head>')]
     head = head.replace('/blog/', '/case-studies/')
     if lang == 'el':
-        head = re.sub(r'<title>.*?</title>', '<title>Case studies — Αξιολόγηση συστημάτων AI | sphragisAI</title>', head)
+        head = re.sub(r'<title>.*?</title>', '<title>Case studies — Αξιολόγηση συστημάτων AI | SphragisAI</title>', head)
         desc = 'Πραγματικές αξιολογήσεις συστημάτων AI: κατάταξη κατά τον AI Act, εκτίμηση αντικτύπου, χάρτης κινδύνων και μέτρα κατά ISO/IEC 42001.'
         main = ('<main>\n  <div class="wrap">\n    <div class="v2-hero"><div class="eyebrow">CASE STUDIES</div>\n    <h1>Case studies.</h1>\n'
                 '    <p class="sub">Πραγματικές αξιολογήσεις συστημάτων AI, από την κατάταξη κατά τον AI Act μέχρι τα μέτρα προστασίας, με τη μέθοδο που μεταφέρεται σε κάθε εταιρεία.</p>' + V2VIS[lang] + '</div>\n')
     else:
-        head = re.sub(r'<title>.*?</title>', '<title>Case studies — AI system assessments | sphragisAI</title>', head)
+        head = re.sub(r'<title>.*?</title>', '<title>Case studies — AI system assessments | SphragisAI</title>', head)
         desc = 'Real assessments of AI systems: AI Act classification, impact assessment, risk map and safeguards under ISO/IEC 42001.'
         main = ('<main>\n  <div class="wrap">\n    <div class="v2-hero"><div class="eyebrow">CASE STUDIES</div>\n    <h1>Case studies.</h1>\n'
                 '    <p class="sub">Real assessments of AI systems, from AI Act classification to safeguards, using a method that transfers to any company.</p>' + V2VIS[lang] + '</div>\n')
     head = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m[1] + desc, head)
     head = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m[1] + desc, head)
-    head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m[1] + 'sphragisAI — Case studies', head)
+    head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m[1] + 'SphragisAI — Case studies', head)
     main += '    <section class="topic">\n      <div class="posts">\n        ' + '\n        '.join(card(lang, c) for c in CASES) + '\n      </div>\n    </section>\n  </div>\n</main>'
     page = head + '</head>' + b[b.find('</head>') + 7:]
     page = re.sub(r'<main>.*?</main>', lambda m: main, page, count=1, flags=re.S)
