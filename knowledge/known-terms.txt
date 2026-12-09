@@ -531,3 +531,4 @@ cognitive warfare
 ioc
 indicators of compromise
 δείκτες παραβίασης
+neuralese
