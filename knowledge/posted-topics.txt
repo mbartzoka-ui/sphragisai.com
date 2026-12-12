@@ -128,3 +128,4 @@
 2026-12-09 | microsoft-brad-smith-neuralese-ai-laws | Η Microsoft ζητά επείγουσα νομοθεσία για το AI, λέει ότι η ανθρωπότητα χάνει τον έλεγχο
 2026-12-10 | f5-ai-guardrails-exploited-vs-unemployment-ai-attacks | Η F5 διορθώνει ευπάθειες υπό ενεργή εκμετάλλευση στα δικά της προϊόντα ασφάλειας AI, ανάμεσα σε επιθέσεις AI κατά συστημάτων ανεργίας στις ΗΠΑ
 2026-12-11 | gitlab-hidden-ai-agent-instructions-vendor-controlled-link | Η GitLab έκρυβε επί μήνες οδηγίες για AI agents μέσα στις σελίδες της, με σύνδεσμο σε αρχείο που ελέγχει η ίδια
+2026-12-12 | australia-ai-cyberattack-wave-active-conflict | Η Αυστραλία δέχεται κύμα κυβερνοεπιθέσεων με εργαλεία AI, ο πρωθυπουργός μιλά για «ενεργό σύγκρουση»

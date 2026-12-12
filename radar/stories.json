@@ -1,5 +1,56 @@
 [
  {
+  "slug": "2026-12-12-microsoft-documents-the-artex-ai-attack-framework-hunting-for-asp-net",
+  "urls": [
+   "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+   "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+  ],
+  "first_seen": "2026-12-12",
+  "date": "2026-12-12",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Microsoft καταγράφει το εργαλείο επίθεσης AI ARTEX να ψάχνει κλειδιά ASP.NET μέσα σε 21 λεπτά από νέα ευπάθεια IIS",
+   "summary": "Η Microsoft ανακοίνωσε ότι παρατήρησε απευθείας το ARTEX, ένα αυτόνομο πλαίσιο επίθεσης με AI γνωστό και από προηγούμενα περιστατικά, να χρησιμοποιείται σε πολλές από τις επιθέσεις που εκμεταλλεύονται το CVE-2026-142748, γνωστό ως NemesIIS, μια ευπάθεια σε παλαιότερες εκδόσεις ASP.NET που επιτρέπει εκτέλεση κώδικα με ένα μόνο αίτημα ιστού. Σε έναν από τους διακομιστές που εξέτασε η εταιρεία, ο πρώτος κώδικας έτρεξε περίπου ένα δευτερόλεπτο μετά την παραβίαση και, για τα επόμενα 21 λεπτά, agents του ARTEX έψαξαν ρυθμίσεις για κλειδιά μηχανής, διαπιστευτήρια βάσεων δεδομένων και σημεία ταυτοποίησης στο Azure Arc, ενώ σε άλλους διακομιστές αναζήτησαν αναφορές σε HashiCorp Vault και προσπάθησαν πρόσβαση σε κοινόχρηστους φακέλους domain. Η Bitdefender εξέτασε 655 οργανισμούς σε 62 χώρες και χαρακτήρισε 100 από αυτούς ως πιθανά θύματα αυτόνομης δραστηριότητας, ενώ η Microsoft διευκρινίζει ότι η διόρθωση του Τρίτη δεν αρκεί από μόνη της, αφού ένας επιτιθέμενος που έχει ήδη κλέψει κλειδιά μηχανής διατηρεί πρόσβαση ακόμη και μετά το patch, οπότε συνιστά την αντικατάστασή τους σε κάθε διακομιστή όπου υπάρχει υποψία παραβίασης. Για μια επιχείρηση που τρέχει IIS με παλαιότερο ASP.NET, η λεπτομέρεια ότι ένα AI εργαλείο χαρτογράφησε αυτόματα ολόκληρο το περιβάλλον μέσα σε λίγα λεπτά δείχνει πόσο γρήγορα χρειάζεται να εφαρμοστεί το patch και η αντικατάσταση κλειδιών, όχι μόνο το ένα από τα δύο."
+  },
+  "en": {
+   "title": "Microsoft documents the ARTEX AI attack framework hunting for ASP.NET keys within 21 minutes of a new IIS exploit",
+   "summary": "Microsoft said it directly observed ARTEX, an agentic offensive framework already linked to earlier attacks, being used in many of the campaigns exploiting CVE-2026-142748, known as NemesIIS, a flaw in older versions of classic ASP.NET that lets an attacker run code with a single web request. On one server Microsoft examined, the first injected code ran about a second after the breach, and for the next 21 minutes ARTEX agents searched configuration files for machine keys, queried databases for credentials, and probed a local Azure Arc identity endpoint, while on other servers the agents hunted for HashiCorp Vault references and tried to reach domain file shares. Bitdefender examined 655 organizations across 62 countries and rated 100 of them as showing suspected autonomous attacker activity, and Microsoft stresses that Tuesday's patch alone is not enough, since an attacker who already stole machine keys keeps access after patching, so compromised servers need those keys replaced too. For any business running IIS with older ASP.NET, the detail that an AI tool mapped out the whole environment within minutes is a reminder that patching and key rotation both need to happen quickly, not just one of the two."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+   },
+   {
+    "name": "Dark Reading",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-11-mozilla-used-openai-s-gpt-6-cyber-to-find-146-firefox-bugs-in-three",
+  "urls": [
+   "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  ],
+  "first_seen": "2026-12-12",
+  "date": "2026-12-11",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Mozilla χρησιμοποίησε το GPT-6 Cyber της OpenAI και βρήκε 146 σφάλματα στο Firefox μέσα σε τρεις εβδομάδες",
+   "summary": "Η Mozilla έφτιαξε ροή εργασίας με agents γύρω από το GPT-6 Cyber της OpenAI, μοντέλο ειδικευμένο σε κυβερνοασφάλεια, για να ψάξει για ευπάθειες στον πηγαίο κώδικα του Firefox, ένα πρόγραμμα περιήγησης που η ίδια σκληραίνει εδώ και δεκαετίες. Μέσα σε περίπου τρεις εβδομάδες δοκιμών πάνω στον τρέχοντα κώδικα, η ομάδα βρήκε 146 σφάλματα, 17 από τα οποία σοβαρής βαρύτητας, περίπου οκτώ φορές περισσότερα απ' όσα είχε εντοπίσει το 2025 στο αντίστοιχο διάστημα. Κάθε στόχος πηγαίνει σε ξεχωριστή εικονική μηχανή με πρόσβαση στον κώδικα και στα εργαλεία fuzzing της Mozilla, ένας agent σχηματίζει θεωρία για πιθανή ευπάθεια και τη δοκιμάζει, δεύτερος agent ελέγχει αν το εύρημα είναι έγκυρο, δηλαδή αν δεν προκλήθηκε τεχνητά με αλλαγή του ίδιου του κώδικα, και μόνο τα επιβεβαιωμένα ευρήματα περνούν σε μηχανικούς της Mozilla για τελική επιδιόρθωση και επιπλέον έλεγχο πριν ενσωματωθούν στο πρόγραμμα. Για μια εταιρεία λογισμικού που σκέφτεται να βάλει AI στη διαδικασία ασφάλειας, η περίπτωση δείχνει ότι η αξία δεν βρίσκεται μόνο στο εύρημα του agent, αλλά στο δεύτερο επίπεδο επαλήθευσης και στην ανθρώπινη αναθεώρηση πριν από οποιαδήποτε αλλαγή."
+  },
+  "en": {
+   "title": "Mozilla used OpenAI's GPT-6 Cyber to find 146 Firefox bugs in three weeks",
+   "summary": "Mozilla built an agentic workflow around GPT-6 Cyber, OpenAI's cybersecurity-focused model, to hunt for vulnerabilities in Firefox's source code, a browser it has spent decades hardening. In about three weeks of testing on current code, the team found 146 bugs, 17 of them high-severity, roughly eight times what it found over the same period in 2025. Each target runs in its own virtual machine with access to Firefox's source and Mozilla's fuzzing tools, where one agent forms a theory about a possible vulnerability and tests it, a second agent checks whether the finding is genuine, including whether the first agent altered the code to fake a crash, and only verified findings move to Mozilla engineers for a final patch and a further review before merging into the browser. For a software company weighing whether to put AI into its security process, the case suggests the value lies not just in the agent's raw finding but in the second layer of verification and the human review before any change ships."
+  },
+  "sources": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-11-gitlab-quietly-shipped-hidden-instructions-for-ai-agents-pointing",
   "urls": [
    "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
@@ -19,6 +70,29 @@
    {
     "name": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-11-australia-hit-by-a-wave-of-ai-tool-cyberattacks-on-banks-supermarkets",
+  "urls": [
+   "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+  ],
+  "first_seen": "2026-12-12",
+  "date": "2026-12-11",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η Αυστραλία δέχεται κύμα κυβερνοεπιθέσεων με εργαλεία AI που χτυπά τράπεζες, σούπερ μάρκετ και κυβερνητικά υπουργεία",
+   "summary": "Μέσα σε δύο εβδομάδες, τουλάχιστον 20 εταιρείες και δύο κυβερνητικά υπουργεία της Αυστραλίας δέχθηκαν κυβερνοεπίθεση, με θύματα από την τράπεζα NAB, που έμεινε εκτός λειτουργίας για ώρες την Τετάρτη, μέχρι την αλυσίδα σούπερ μάρκετ Woolworths, την Australia Post, όπου παραβιάστηκαν στοιχεία πέντε εκατομμυρίων πελατών και 335.000 υπαλλήλων, και την κλινική εξωσωματικής γονιμοποίησης Monash IVF, όπου κλάπηκαν δεδομένα υγείας και τραπεζικοί λογαριασμοί ασθενών. Ο υπουργός Tony Burke απέδωσε την αύξηση σε εγκληματικές ομάδες που πλέον διαθέτουν εργαλεία AI, διευκρινίζοντας πως «δεν πρόκειται για AI που ενεργεί μόνο του, είναι AI στα χέρια αυτών των ομάδων», και ανέφερε ως πιο γνωστό εργαλείο το ARTEX, το οποίο κυκλοφόρησε τον Ιούλιο από χρήστη με βάση την Κίνα και επιτρέπει σε AI agents να εντοπίζουν αδυναμίες συστημάτων. Την ίδια εβδομάδα, η αυστραλιανή επιτροπή κεφαλαιαγοράς ASIC προειδοποίησε ότι οι εξελίξεις στην αιχμή της AI και στο quantum computing αυξάνουν τον κίνδυνο για την παραδοσιακή κρυπτογράφηση, ενώ ο πρωθυπουργός Anthony Albanese μίλησε για «ενεργό σύγκρουση» αφού παραβιάστηκε και το ίδιο το υπουργείο δικαιοσύνης. Για μια επιχείρηση που θεωρεί την κυβερνοασφάλεια δευτερεύον κόστος, η κλίμακα του κύματος, είκοσι εταιρείες και δύο υπουργεία μέσα σε δύο εβδομάδες σε μια χώρα με απαρχαιωμένη νομοθεσία προστασίας δεδομένων, δείχνει τι συμβαίνει όταν εργαλεία επίθεσης με AI συναντούν αδύναμες βασικές άμυνες."
+  },
+  "en": {
+   "title": "Australia hit by a wave of AI-tool cyberattacks on banks, supermarkets and government",
+   "summary": "Within a fortnight, at least 20 companies and two Australian government departments were hit by cyberattacks, with victims ranging from National Australia Bank, which was knocked offline for hours on Wednesday, to supermarket chain Woolworths, Australia Post, where the names, addresses and emails of five million customers and 335,000 staff were exposed, and fertility clinic Monash IVF, where patients' health records and bank details were stolen. Industry minister Tony Burke blamed the surge on criminal gangs now equipped with AI tools, saying it is not AI acting on its own but AI in the hands of these gangs, and named ARTEX, released in July by a China-based user, as the most notable of the tools letting AI agents hunt for system weaknesses. The same week, Australia's securities regulator ASIC warned that advances in frontier AI and quantum computing are raising the risk to traditional cryptography, while Prime Minister Anthony Albanese described the country as being in active conflict after the attorney general's department itself was breached. For a business that treats cybersecurity as a secondary cost, the scale of the wave, twenty companies and two ministries in two weeks in a country with outdated data protection laws, shows what happens when AI-powered attack tools meet weak baseline defenses."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
    }
   ]
  },
@@ -46,10 +120,34 @@
   ]
  },
  {
+  "slug": "2026-12-10-meta-s-muse-now-connects-to-hubspot-adobe-and-seven-more-business",
+  "urls": [
+   "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms"
+  ],
+  "first_seen": "2026-12-12",
+  "date": "2026-12-10",
+  "topic": "General",
+  "el": {
+   "title": "Το Muse της Meta συνδέεται πλέον με HubSpot, Adobe και άλλα επτά εργαλεία επιχειρήσεων",
+   "summary": "Η Meta ανακοίνωσε ότι το Muse, ο βοηθός AI της για επιχειρήσεις, συνδέεται πλέον με το HubSpot, εργαλείο διαχείρισης πελατών (CRM), με το λογιστικό πρόγραμμα Xero, με το σύστημα μισθοδοσίας Gusto, καθώς και με Adobe, Airtable, Hootsuite και Zendesk, προστιθέμενα σε όσα ήδη υποστήριζε όπως το Shopify και το Slack. Η εταιρεία λέει ότι στόχος είναι ένας agent με πλήρη εικόνα της λειτουργίας μιας μικρής επιχείρησης να είναι πιο χρήσιμος από ένα απλό chatbot, αφού μπορεί να αντλεί δεδομένα από πολλά εργαλεία ταυτόχρονα και να αναλαμβάνει ολόκληρες ροές εργασίας, από τον εντοπισμό μιας ευκαιρίας μέχρι την εκτέλεσή της. Η Meta διαβεβαιώνει ότι ο χρήστης επιλέγει ποιους λογαριασμούς και ποια στοιχεία θα μοιραστεί, και ότι τίποτα δεν δημοσιεύεται ή πληρώνεται χωρίς έγκριση, όμως η σύνδεση ενός AI agent με λογιστικά και πελατολόγια σημαίνει ότι ένα λάθος ή μια παραβίαση του Muse θα μπορούσε πλέον να εκθέσει ταυτόχρονα οικονομικά στοιχεία, στοιχεία μισθοδοσίας και επαφές πελατών. Για μια μικρή ελληνική επιχείρηση που σκέφτεται να συνδέσει έναν τέτοιο βοηθό με τα δικά της εργαλεία, η έκταση της πρόσβασης που ζητείται αξίζει τουλάχιστον όση προσοχή δίνεται στην ίδια τη χρησιμότητά του."
+  },
+  "en": {
+   "title": "Meta's Muse now connects to HubSpot, Adobe and seven more business tools",
+   "summary": "Meta announced that Muse, its business-facing AI agent, now connects to the CRM (customer relationship management) tool HubSpot, the accounting software Xero, the payroll system Gusto, as well as Adobe, Airtable, Hootsuite and Zendesk, adding to existing integrations like Shopify and Slack. The company says the goal is an agent with full context on a small business's operations that is more useful than a standalone chatbot, since it can pull data from several tools at once and handle entire workflows, from spotting an opportunity to acting on it. Meta says users choose which accounts and information to share and that nothing publishes, sends or spends without approval, but wiring an AI agent into accounting and customer records means a mistake or a breach of Muse could now expose financial data, payroll details and customer contacts all at once. For a small business weighing whether to connect such an assistant to its own tools, the scope of access being requested deserves at least as much scrutiny as the convenience it offers."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-10-f5-patches-actively-exploited-vulnerabilities-in-its-ai-guardrails",
   "urls": [
    "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities",
-   "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+   "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days"
   ],
   "first_seen": "2026-12-10",
   "date": "2026-12-10",
@@ -70,6 +168,10 @@
    {
     "name": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
    }
   ]
  },
@@ -287,7 +389,9 @@
   "urls": [
    "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
    "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says",
-   "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark"
+   "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark",
+   "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+   "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
   ],
   "first_seen": "2026-12-10",
   "date": "2026-12-09",
@@ -312,6 +416,14 @@
    {
     "name": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
+   },
+   {
+    "name": "The Record",
+    "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
    }
   ]
  },
