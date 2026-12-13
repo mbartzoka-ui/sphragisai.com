@@ -28,6 +28,52 @@
   ]
  },
  {
+  "slug": "2026-12-12-ex-openai-and-anthropic-safety-staff-turn-to-lawmakers-to-rein-in",
+  "urls": [
+   "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers"
+  ],
+  "first_seen": "2026-12-13",
+  "date": "2026-12-12",
+  "topic": "AI Act",
+  "el": {
+   "title": "Πρώην στελέχη ασφάλειας της OpenAI και της Anthropic στρέφονται σε νομοθέτες για να περιορίσουν τους πρώην εργοδότες τους",
+   "summary": "Ο Gavin Weinberg, πρώην στέλεχος ασφάλειας της Anthropic, και η Jasmine Wang, πρώην ερευνήτρια ασφάλειας της OpenAI που απολύθηκε νωρίτερα φέτος σε συνθήκες που η ίδια χαρακτήρισε ύποπτες, άφησαν τις εταιρείες τους για να συμβουλεύουν τον μη κερδοσκοπικό οργανισμό Encode πάνω σε ζητήματα πολιτικής για το AI. Ο Weinberg δήλωσε στο TechCrunch ότι οι μεγάλες εταιρείες AI βρίσκονται παγιδευμένες σε μια κούρσα που δεν μπορούν ή δεν θέλουν να σταματήσουν μόνες τους, και ότι μόνο νομοθετική ρύθμιση μπορεί να λύσει αυτό το πρόβλημα συλλογικής δράσης. Ο Encode, που είχε ήδη συνυπογράψει τον καλιφορνέζικο νόμο SB 53 για διαφάνεια στην ασφάλεια των μεγάλων μοντέλων, υποστηρίζει τώρα το νομοσχέδιο SB 27, γνωστό ως Keeping Human Control of AI Act, που θα έδινε στην πολιτεία εργαλεία όπως όριο στην υπολογιστική ισχύ για έρευνα αιχμής, συμπεριλαμβανομένης της λεγόμενης recursive self-improvement, δηλαδή της ικανότητας ενός μοντέλου να βελτιώνει μόνο του την επόμενη γενιά μοντέλων χωρίς τον ίδιο βαθμό ανθρώπινης καθοδήγησης. Ο Weinberg κατηγόρησε ρητά την πρώην εργοδότριά του λέγοντας ότι «η Anthropic τρέχει ανοιχτά και σκόπιμα προς αυτή την κατεύθυνση». Για μια επιχείρηση που σχεδιάζει να βασίσει τη στρατηγική της σε μοντέλα τρίτων, η κίνηση δείχνει ότι ακόμη και άνθρωποι από το εσωτερικό των μεγαλύτερων εργαστηρίων AI δεν εμπιστεύονται πια την αυτορρύθμιση και στρέφονται σε δεσμευτικούς νόμους για να περιορίσουν τον ρυθμό ανάπτυξης."
+  },
+  "en": {
+   "title": "Ex-OpenAI and Anthropic safety staff turn to lawmakers to rein in their former employers",
+   "summary": "Gavin Weinberg, a former Anthropic safety staffer, and Jasmine Wang, a former OpenAI safety researcher who was fired earlier this year under what she called suspicious circumstances, have left their companies to advise the nonprofit Encode on AI policy. Weinberg told TechCrunch that the leading AI labs are locked in a race they cannot or will not stop on their own, and that only legislation can solve this collective action problem. Encode, which already co-sponsored California's SB 53 transparency law for frontier AI safety, is now backing SB 27, dubbed the Keeping Human Control of AI Act, which would let the state cap the computing power available for frontier research, including so-called recursive self-improvement, the ability of a model to improve the next generation of models on its own without the same degree of human oversight. Weinberg directly accused his former employer, saying Anthropic is \"explicitly, intentionally racing toward recursive self-improvement.\" For a business planning its strategy around third-party models, the move shows that even insiders from the top AI labs no longer trust self-regulation and are turning to binding law to slow the pace of development."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-12-ai-is-reshaping-bug-bounty-economics-as-github-pays-out-nearly-1",
+  "urls": [
+   "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million"
+  ],
+  "first_seen": "2026-12-13",
+  "date": "2026-12-12",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η AI αλλάζει την οικονομία των bug bounty, το GitHub πλήρωσε σχεδόν 1 εκατομμύριο δολάρια φέτος",
+   "summary": "Το GitHub πλήρωσε 967.280 δολάρια σε αμοιβές bug bounty από την 1η Ιανουαρίου έως τις 30 Νοεμβρίου φέτος, ξεπερνώντας ήδη τα 756.278 δολάρια που είχε πληρώσει σε ολόκληρο το 2025, ενώ οι υποβολές ξεπέρασαν τις 4.100, υπερδιπλάσιες σε σχέση με πέρυσι. Η ίδια η πλατφόρμα αποδίδει μεγάλο μέρος της αύξησης στη χρήση AI από ερευνητές ασφάλειας για τον εντοπισμό αδυναμιών, λέγοντας ότι το AI αλλάζει τον τρόπο που γίνεται η έρευνα καθώς ο όγκος των υποβολών συνεχίζει να ανεβαίνει. Φέτος καταγράφηκε και η μεγαλύτερη μεμονωμένη αμοιβή στην ιστορία του προγράμματος, 100.000 δολάρια σε ερευνητές της Wiz που εντόπισαν κρίσιμη ευπάθεια απομακρυσμένης εκτέλεσης κώδικα με κωδικό CVE-2026-3854 μέσα στην εσωτερική υποδομή Git του GitHub, σε σημείο που επεξεργάζεται αιτήματα git push και επηρεάζει τόσο το github.com όσο και τις εκδόσεις Enterprise Cloud και Server. Για μια επιχείρηση που διατηρεί δικό της πρόγραμμα bug bounty ή βασίζεται σε πρόγραμμα τρίτου, η εξέλιξη δείχνει ότι τα εργαλεία AI μεγαλώνουν ταυτόχρονα την επιθετική και την αμυντική πλευρά της έρευνας ασφάλειας, κάτι που αλλάζει και το κόστος που πρέπει να προϋπολογίσει κανείς για ένα τέτοιο πρόγραμμα."
+  },
+  "en": {
+   "title": "AI is reshaping bug bounty economics as GitHub pays out nearly $1 million this year",
+   "summary": "GitHub paid out $967,280 in bug bounty rewards between January 1 and November 30 this year, already surpassing the $756,278 it paid across all of 2025, while submissions topped 4,100, more than double last year's volume. The platform attributes much of the surge to security researchers using AI to find vulnerabilities, saying AI is reshaping how research gets done as submission volume keeps climbing. This year also saw the program's largest single reward ever, $100,000 paid to researchers at Wiz who discovered a critical remote code execution flaw, tracked as CVE-2026-3854, in GitHub's internal Git infrastructure, in a pipeline that processes git push operations and affects github.com as well as GitHub Enterprise Cloud and Server. For a business that runs its own bug bounty program or relies on a vendor's, the trend shows AI tools are scaling up both the offensive and defensive sides of security research at once, which changes what such a program should cost to run."
+  },
+  "sources": [
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-11-mozilla-used-openai-s-gpt-6-cyber-to-find-146-firefox-bugs-in-three",
   "urls": [
    "https://openai.com/business/customer-stories/mozilla-firefox-security"
@@ -99,7 +145,9 @@
  {
   "slug": "2026-12-10-tracebit-shows-how-decoy-video-games-can-pull-offensive-ai-agents",
   "urls": [
-   "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+   "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout"
   ],
   "first_seen": "2026-12-11",
   "date": "2026-12-10",
@@ -116,6 +164,14 @@
    {
     "name": "Dark Reading",
     "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+   },
+   {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/"
    }
   ]
  },
