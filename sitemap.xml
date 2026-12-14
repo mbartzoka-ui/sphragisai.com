@@ -468,8 +468,9 @@
     <xhtml:link rel="alternate" hreflang="el" href="https://sphragisai.com/oroi/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://sphragisai.com/en/terms/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://sphragisai.com/oroi/"/>
-    <lastmod>2026-11-25</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>
+    <lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.4</priority>
   </url>
+  <url><loc>https://sphragisai.com/sealbot/oroi/</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url>
     <loc>https://sphragisai.com/en/terms/</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://sphragisai.com/oroi/"/>
