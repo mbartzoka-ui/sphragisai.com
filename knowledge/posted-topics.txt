@@ -130,3 +130,4 @@
 2026-12-11 | gitlab-hidden-ai-agent-instructions-vendor-controlled-link | Η GitLab έκρυβε επί μήνες οδηγίες για AI agents μέσα στις σελίδες της, με σύνδεσμο σε αρχείο που ελέγχει η ίδια
 2026-12-12 | australia-ai-cyberattack-wave-active-conflict | Η Αυστραλία δέχεται κύμα κυβερνοεπιθέσεων με εργαλεία AI, ο πρωθυπουργός μιλά για «ενεργό σύγκρουση»
 2026-12-13 | ex-openai-anthropic-safety-staff-lawmakers-sb27 | Πρώην στελέχη ασφάλειας της OpenAI και της Anthropic στρέφονται σε νομοθέτες της Καλιφόρνια
+2026-12-14 | vite-cve-claude-code-codex-credential-backdoor | Backdoor μέσω ευπάθειας στο Vite στοχεύει τα διαπιστευτήρια του Claude Code και του Codex

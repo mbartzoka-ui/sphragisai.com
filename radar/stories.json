@@ -1,5 +1,150 @@
 [
  {
+  "slug": "2026-12-14-trump-orders-federal-cybersecurity-review-after-wave-of-ai-driven",
+  "urls": [
+   "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
+   "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
+   "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks",
+   "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis"
+  ],
+  "first_seen": "2026-12-14",
+  "date": "2026-12-14",
+  "topic": "Incidents",
+  "el": {
+   "title": "Ο Τραμπ διατάζει ομοσπονδιακό έλεγχο κυβερνοασφάλειας μετά από κύμα επιθέσεων AI κατά αμερικανικών κρατικών συστημάτων",
+   "summary": "Κινεζόφωνος δράστης παραβίασε, σύμφωνα με ερευνητές, πάνω από 80 δημόσιες ιστοσελίδες αμερικανικών κρατικών υπηρεσιών μέσα σε μόλις 13 ώρες, εκμεταλλευόμενος πρόσφατα διορθωμένη ευπάθεια της Microsoft, γνωστή ως NemesIIS, με τη βοήθεια του αυτόνομου εργαλείου επίθεσης AI ARTEX, που φέρεται να εκτέλεσε πάνω από 928 ξεχωριστές εργασίες στο διάστημα αυτό, πάνω από μία τον λεπτό, προσαρμόζοντας έτοιμα εργαλεία εκμετάλλευσης μέσω μεγάλου γλωσσικού μοντέλου. Ο δράστης απέκτησε πλήρη έλεγχο σε τουλάχιστον 31 διακομιστές ομοσπονδιακών, πολιτειακών και δημοτικών υπηρεσιών, ενώ η αμερικανική υπηρεσία κοινωνικής ασφάλισης έκοψε ορισμένες συνδέσεις με πολιτείες για προστασία, κίνηση που δυσκολεύει προσωρινά πολίτες που υποβάλλουν νέες αιτήσεις επιδομάτων. Ο πρόεδρος Trump υπέγραψε υπόμνημα που διατάζει ομοσπονδιακό έλεγχο κυβερνοασφάλειας και ζητά από τις υπηρεσίες να χρησιμοποιήσουν προηγμένα εργαλεία AI για να ενισχύσουν τη δική τους άμυνα. Για μια επιχείρηση ή δημόσιο φορέα, η κλίμακα και η ταχύτητα της επίθεσης δείχνουν γιατί η άμυνα με AI γίνεται πλέον απαραίτητη για να προλάβει κανείς αντίστοιχης ταχύτητας επιθέσεις."
+  },
+  "en": {
+   "title": "Trump orders federal cybersecurity review after wave of AI-driven attacks on US government systems",
+   "summary": "A Chinese-speaking threat actor compromised more than 80 public US government websites within just 13 hours, researchers say, exploiting a recently patched Microsoft flaw known as NemesIIS with the help of the autonomous AI attack framework ARTEX, which reportedly carried out more than 928 separate tasks in that window, more than one per minute, customizing off-the-shelf exploit tooling through a large language model. The actor gained full control of at least 31 federal, state and municipal servers, while the Social Security Administration cut some connections with states for protection, a move that is temporarily making it harder for people filing new benefit claims. President Trump signed a memo ordering a federal cybersecurity review and directing agencies to use advanced AI tools to shore up their own defenses. For a business or public body, the scale and speed of the attack show why AI-assisted defense is becoming necessary to keep pace with attacks moving at the same speed."
+  },
+  "sources": [
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+   },
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-14-bankrupt-spirit-airlines-employee-data-sale-to-google-approved-with",
+  "urls": [
+   "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data"
+  ],
+  "first_seen": "2026-12-14",
+  "date": "2026-12-14",
+  "topic": "AI Act",
+  "el": {
+   "title": "Εγκρίθηκε η πώληση δεδομένων προσωπικού της χρεοκοπημένης Spirit Airlines στην Google, χωρίς σαφή υπεύθυνο για την ανωνυμοποίηση",
+   "summary": "Το δικαστήριο πτωχεύσεων ενέκρινε τον Νοέμβριο τη συμφωνία όπου η Google πλήρωσε 10 εκατομμύρια δολάρια για να αποκτήσει εσωτερικά δεδομένα της χρεοκοπημένης αεροπορικής Spirit Airlines, περίπου 80.000 λογαριασμούς email, 100 εκατομμύρια μηνύματα email, 20 εκατομμύρια αρχεία SharePoint και 500 εκατομμύρια μηνύματα Teams, για εκπαίδευση μοντέλων AI. Πρώην εργαζόμενοι, όπως πιλότοι και αεροσυνοδοί, αντιτάχθηκαν αρχικά φοβούμενοι ότι θα εκτεθούν μισθοδοτικά και ιατρικά στοιχεία, ενώ πιλότοι προειδοποίησαν ότι αν τέτοιες πωλήσεις γίνουν ο κανόνας, το προσωπικό ίσως πάψει να εμπιστεύεται ότι οι αναφορές συμβάντων πτήσης θα μείνουν εμπιστευτικές. Η Google δέχθηκε να αναθέσει την ανωνυμοποίηση σε τρίτη εταιρεία, τη Tonic.ai, όμως σύμφωνα με το Ars Technica κανείς, ούτε το δικαστήριο, ούτε η Google, ούτε οι ίδιοι οι εργαζόμενοι, δεν έχει αναλάβει ρητά την ευθύνη να ελέγξει αν τα δεδομένα μπορούν τελικά να ταυτοποιηθούν ξανά, κενό που η οργάνωση Center for AI and Digital Policy ζήτησε από την αμερικανική Ομοσπονδιακή Επιτροπή Εμπορίου να καλύψει. Για κάθε επιχείρηση που σκέφτεται να μοιραστεί ή να πουλήσει δεδομένα προσωπικού για εκπαίδευση AI, η υπόθεση δείχνει ότι η «ανωνυμοποίηση» χωρίς σαφή υπεύθυνο λογοδοσίας μένει απλώς υπόσχεση."
+  },
+  "en": {
+   "title": "Bankrupt Spirit Airlines' employee data sale to Google approved, with no clear owner for anonymization",
+   "summary": "A bankruptcy court approved in November a deal in which Google paid $10 million for internal data from the now-defunct Spirit Airlines, roughly 80,000 email accounts, 100 million emails, 20 million SharePoint files and 500 million Teams messages, to train AI models. Former employees, including pilots and flight attendants, initially objected over fears that payroll and medical records could be exposed, with pilots warning that if such sales become routine, staff may stop trusting that flight incident reports will stay confidential. Google agreed to have a third party, Tonic.ai, de-identify the dataset, but according to Ars Technica nobody, not the court, not Google, not the workers themselves, has clearly taken responsibility for checking whether the data can still be re-identified, a gap the Center for AI and Digital Policy has asked the US Federal Trade Commission to address. For any business considering sharing or selling personnel data to train AI models, the case shows that \"anonymization\" without a clearly accountable owner remains just a promise."
+  },
+  "sources": [
+   {
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-14-backdoor-via-vite-flaw-targets-claude-code-and-codex-credentials",
+  "urls": [
+   "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+   "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication"
+  ],
+  "first_seen": "2026-12-14",
+  "date": "2026-12-14",
+  "topic": "AI Security",
+  "el": {
+   "title": "Backdoor μέσω ευπάθειας στο Vite στοχεύει κωδικούς πρόσβασης του Claude Code και του Codex",
+   "summary": "Επιτιθέμενοι εκμεταλλεύονται ήδη ευπάθεια στο Vite, δημοφιλές εργαλείο ανάπτυξης ιστοσελίδων, πριν καν δημοσιευτεί επίσημα το CVE-2026-140097, για να φυτέψουν κρυφό κώδικα μέσα στον developer server. Το implant ακούει σε μια κρυφή διαδρομή και στοχεύει πρώτα τα διαπιστευτήρια των εργαλείων προγραμματισμού AI, το Claude Code της Anthropic, το Codex της OpenAI, το Antigravity της Google και το Gemini CLI, μαζί με κλειδιά AWS και περιβάλλοντος. Η επίθεση λειτουργεί μόνο αν ο developer server είναι προσβάσιμος από το δίκτυο, κάτι σύνηθες σε δοκιμαστικά περιβάλλοντα. Για μια επιχείρηση που οι προγραμματιστές της χρησιμοποιούν βοηθούς AI για κώδικα, η υπόθεση δείχνει ότι τα διαπιστευτήρια αυτών των εργαλείων έχουν γίνει εξίσου πολύτιμος στόχος με κωδικούς τραπεζικών λογαριασμών."
+  },
+  "en": {
+   "title": "Backdoor via Vite flaw targets Claude Code and Codex credentials",
+   "summary": "Attackers are already exploiting a flaw in Vite, a widely used web development tool, before the CVE-2026-140097 advisory was even published, to plant hidden code inside developers' dev servers. The implant listens on a hidden path and goes first after credentials for AI coding tools, Anthropic's Claude Code, OpenAI's Codex, Google's Antigravity and Gemini CLI, along with AWS and environment-variable secrets. The attack only works if the dev server is reachable from the network, a common setup in test environments. For a business whose developers rely on AI coding assistants, the case shows that credentials for these tools have become as valuable a target as banking logins."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-13-g20-and-australia-press-ai-companies-to-take-responsibility-for-the",
+  "urls": [
+   "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
+   "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
+   "https://www.theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks"
+  ],
+  "first_seen": "2026-12-14",
+  "date": "2026-12-13",
+  "topic": "AI Act",
+  "el": {
+   "title": "G20 και Αυστραλία πιέζουν τις εταιρείες AI να αναλάβουν ευθύνη για το κύμα κυβερνοεπιθέσεων",
+   "summary": "Στη σύνοδο του G20 στο Μαϊάμι, ηγέτες χωρών όπως η Αυστραλία, ο Καναδάς, η Γερμανία και το Μεξικό συναντήθηκαν με στελέχη εταιρειών AI, όπως ο Sam Altman της OpenAI, ζητώντας λύση στο πρόβλημα των κυβερνοεπιθέσεων που γίνονται ευκολότερες με εργαλεία AI. Παράλληλα στην Αυστραλία, όπου πρόσφατο κύμα τέτοιων επιθέσεων χτύπησε τράπεζες, σούπερ μάρκετ και κυβερνητικά υπουργεία, ο πρωθυπουργός Anthony Albanese συναντήθηκε με στελέχη της OpenAI και της Anthropic, ενώ ο αρχηγός των Πρασίνων David Shoebridge ζήτησε άμεσους αυστηρούς ελέγχους στην τεχνολογία, χαρακτηρίζοντας την αδράνεια «τζόγο με την επιβίωσή μας». Ο πρώην επικεφαλής επιστήμονας της Αυστραλίας Alan Finkel έγραψε σε άρθρο γνώμης ότι οι μεγάλες εταιρείες AI λειτουργούν σαν «μαφία προστασίας» που πρώτα διευκολύνει τον κίνδυνο και μετά πουλάει τη λύση του. Για μια ελληνική επιχείρηση, η εικόνα δείχνει ότι η πίεση για κανόνες γύρω από την ασφάλεια της AI δεν έρχεται πλέον μόνο από την Ευρώπη, αλλά γίνεται παγκόσμιο πολιτικό ζήτημα."
+  },
+  "en": {
+   "title": "G20 and Australia press AI companies to take responsibility for the cyberattack wave",
+   "summary": "At the G20 summit in Miami, leaders from countries including Australia, Canada, Germany and Mexico met with AI company executives such as OpenAI's Sam Altman, pressing for a solution to cyberattacks that AI tools have made easier to carry out. In parallel, in Australia, where a recent wave of such attacks hit banks, supermarkets and government departments, Prime Minister Anthony Albanese met with OpenAI and Anthropic executives while Greens leader David Shoebridge demanded immediate, strict controls on the technology, calling inaction \"gambling with our survival.\" Australia's former chief scientist Alan Finkel wrote in an opinion piece that major AI companies are running a \"protection racket,\" first enabling the risk and then selling the fix. For a Greek business, the picture shows that pressure for AI security rules is no longer coming only from Europe, it is becoming a global political issue."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-13-anthropic-survey-of-490-000-users-the-top-request-is-safer-ai",
+  "urls": [
+   "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety"
+  ],
+  "first_seen": "2026-12-14",
+  "date": "2026-12-13",
+  "topic": "General",
+  "el": {
+   "title": "Έρευνα της Anthropic σε 490.000 χρήστες: το πιο συχνό αίτημα είναι πιο ασφαλής AI",
+   "summary": "Η Anthropic δημοσίευσε όσα ονομάζει τη μεγαλύτερη ποιοτική έρευνα που έχει γίνει ποτέ, ρωτώντας 490.074 χρήστες του Claude και του Claude Code σε 180 χώρες πώς έχει επηρεάσει την AI τη ζωή τους και τι θέλουν από την εταιρεία. Η ίδια η Anthropic παραδέχεται ότι το δείγμα δεν είναι αντιπροσωπευτικό του γενικού πληθυσμού, αφού προέρχεται μόνο από χρήστες της πλατφόρμας της, που τείνουν να έχουν πιο θετική εμπειρία με την τεχνολογία. Παρόλα αυτά, η πιο συχνή απάντηση στο τι θα ήθελαν να αλλάξει η εταιρεία ήταν η ανάπτυξη πιο ασφαλούς AI (32%), μπροστά από την καλύτερη πρόσβαση στην τεχνολογία (27%), με τη ζήτηση για ασφάλεια να είναι εντονότερη σε πλουσιότερες χώρες, ενώ σε φτωχότερες χώρες κυριαρχεί το παράπονο για το κόστος. Για μια επιχείρηση που αξιολογεί προμηθευτές AI, η έρευνα δείχνει ότι ακόμη και οι πιο ενεργοί χρήστες μιας εταιρείας θεωρούν την ασφάλεια προτεραιότητα πάνω από την ταχύτητα ανάπτυξης."
+  },
+  "en": {
+   "title": "Anthropic survey of 490,000 users: the top request is safer AI",
+   "summary": "Anthropic published what it calls the largest qualitative study ever conducted, asking 490,074 Claude and Claude Code users across 180 countries how AI has affected their lives and what they want from the company. Anthropic itself acknowledges the sample isn't representative of the general population, since it only draws from its own platform's users, who tend to have more positive experiences with the technology. Even so, the most common answer to what people wanted the company to change was developing AI more safely (32%), ahead of improving access to the technology (27%), with demand for safety stronger in wealthier countries while poorer countries focused more on cost complaints. For a business evaluating AI vendors, the survey shows that even a company's most active users rank safety above speed of development."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-12-microsoft-documents-the-artex-ai-attack-framework-hunting-for-asp-net",
   "urls": [
    "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
