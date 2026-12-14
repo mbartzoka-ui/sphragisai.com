@@ -472,6 +472,8 @@
   </url>
   <url><loc>https://sphragisai.com/sealbot/oroi/</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://sphragisai.com/sealbot/ypergolavoi/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://sphragisai.com/en/sealbot/terms/</loc><lastmod>2026-12-14</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://sphragisai.com/en/sealbot/subprocessors/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url>
     <loc>https://sphragisai.com/en/terms/</loc>
     <xhtml:link rel="alternate" hreflang="el" href="https://sphragisai.com/oroi/"/>
