@@ -1,5 +1,51 @@
 [
  {
+  "slug": "2026-12-15-google-deepmind-s-chief-privately-pushes-uk-government-to-expand-ai",
+  "urls": [
+   "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
+  ],
+  "first_seen": "2026-12-15",
+  "date": "2026-12-15",
+  "topic": "General",
+  "el": {
+   "title": "Ο επικεφαλής της Google DeepMind πιέζει ιδιωτικά τη βρετανική κυβέρνηση να αυξήσει τη χρήση AI στην άμυνα",
+   "summary": "Σύμφωνα με αποκλειστικό ρεπορτάζ των Guardian, ο Demis Hassabis, συνιδρυτής της Google DeepMind και νομπελίστας, ζήτησε ιδιωτικά από τη Downing Street να επιταχύνει τη χρήση AI στη βρετανική άμυνα, απευθυνόμενος στη γενική γραμματέα του υπουργικού συμβουλίου Antonia Romeo. Υποστήριξε ότι σε μελλοντικές συγκρούσεις το AI θα αποδειχθεί πιο ανθεκτικό στοιχείο άμυνας από συμβατικό εξοπλισμό όπως αεροσκάφη και άρματα, που καταστρέφονται ευκολότερα. Η παρέμβαση έρχεται την ίδια εβδομάδα που η βρετανική κυβέρνηση απέδωσε σε Ρωσία κυβερνοεπίθεση σε ενεργειακή υποδομή τον περασμένο Ιούνιο, ενώ ο αρχηγός των ενόπλων δυνάμεων Richard Knighton δήλωσε ότι ανησυχεί περισσότερο για το προβάδισμα που μπορεί να δώσει το AI σε αντίπαλες χώρες παρά για δικό της καθυστέρημα. Το βρετανικό υπουργείο Άμυνας έχει ήδη δεσμευτεί να διαθέσει τουλάχιστον το 10% του προϋπολογισμού προμηθειών σε αναδυόμενες τεχνολογίες όπως AI, αυτόνομα συστήματα και quantum, και λειτουργεί από τον Ιούνιο ειδική ομάδα με προϋπολογισμό 100 εκατομμυρίων λιρών για να επιταχύνει τη χρήση AI σε αποφάσεις πραγματικού χρόνου. Αναλυτής του Rand Europe σημείωσε πάντως ότι υπάρχει χάσμα ανάμεσα στη φιλοδοξία και στους πόρους που διατίθενται πραγματικά. Για μια ελληνική επιχείρηση ή δημόσια υπηρεσία, η υπόθεση δείχνει ότι η πίεση για ενσωμάτωση AI σε κρίσιμες, ευαίσθητες λειτουργίες δεν αφορά πια μόνο τον ιδιωτικό τομέα αλλά φτάνει στον πυρήνα της εθνικής άμυνας."
+  },
+  "en": {
+   "title": "Google DeepMind's chief privately pushes UK government to expand AI use in defence",
+   "summary": "According to exclusive Guardian reporting, Demis Hassabis, the Nobel prize-winning co-founder of Google DeepMind, privately urged Downing Street to speed up the use of AI in Britain's defence, raising the issue directly with cabinet secretary Antonia Romeo. He argued that in future conflicts AI is likely to prove a more enduring part of national defence than conventional hardware such as planes and tanks, which can be destroyed more easily. The intervention comes the same week the UK government blamed Russia for a cyberattack on national energy infrastructure last June, while the head of the armed forces, Richard Knighton, said he is more worried about the advantage AI could give adversaries than about any risk from moving too fast. The Ministry of Defence has already committed to spending at least 10% of its procurement budget on emerging technologies including AI, autonomous systems and quantum computing, and has run a rapid AI delivery taskforce with a £100m budget since June to speed up real-time decision making. An analyst at Rand Europe noted, however, that there remains a gap between the stated ambition and the resources actually allocated. For a Greek business or public body, the case shows that pressure to embed AI in critical, sensitive functions no longer stops at the private sector but now reaches the core of national defence."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-15-anthropic-disrupts-network-that-used-claude-to-recruit-foreign",
+  "urls": [
+   "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+  ],
+  "first_seen": "2026-12-15",
+  "date": "2026-12-15",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η Anthropic διέκοψε δίκτυο που χρησιμοποιούσε το Claude για στρατολόγηση αλλοδαπών στον ρωσικό στρατό",
+   "summary": "Η Anthropic ανακοίνωσε ότι εντόπισε και διέκοψε δίκτυο που χρησιμοποιούσε το Claude ως «backoffice» για μια απατηλή επιχείρηση στρατολόγησης αλλοδαπών στον ρωσικό στρατό. Οι χειριστές, τουλάχιστον 52 άτομα οργανωμένα σε 12 λογαριασμούς Claude που έμειναν ενεργοί περίπου τρεισήμισι μήνες, προσέγγιζαν κυρίως πολίτες από τη Νότια Αφρική μέσω Facebook, Instagram και WhatsApp, παρουσιάζοντας τον εαυτό τους ως γραφεία εύρεσης εργασίας ή μετεγκατάστασης. Υπόσχονταν μη μαχητικές θέσεις, όπως οδηγούς και υδραυλικούς, με εφάπαξ αμοιβή περίπου 15.000 δολαρίων και μηνιαίο μισθό γύρω στα 2.500, ενώ στην πραγματικότητα σχεδίαζαν να εντάξουν τους υποψηφίους σε ενεργό πολεμικό μέτωπο. Το Claude χρησιμοποιήθηκε για να χτιστεί και να συντηρηθεί λογισμικό παρακολούθησης των υποψηφίων, καθώς και μια εφαρμογή με το όνομα OneClickVisa που παρακολουθούσε την τοποθεσία τους και είχε πρόσβαση στις κλήσεις και τα μηνύματά τους, ενώ οι ίδιοι υπέγραφαν έγγραφα που έδιναν στην επιχείρηση πρόσβαση σε τραπεζικό λογαριασμό στο όνομά τους. Η Anthropic συνεργάστηκε με τη Meta, που αφαίρεσε το δίκτυο από τις δικές της πλατφόρμες, και με την OpenAI, που δημοσίευσε ξεχωριστή αναφορά, ενώ τουλάχιστον 15 άνθρωποι φαίνεται να έφτασαν τελικά στη Ρωσία. Για μια ελληνική επιχείρηση που βασίζεται σε εργαλεία AI, η υπόθεση δείχνει πόσο εύκολα ένα chatbot μπορεί να γίνει αθέατο γρανάζι σε εγκληματική υποδομή όταν κανείς δεν βλέπει το σύνολο της δραστηριότητας, παρά μόνο μεμονωμένα ερωτήματα που φαίνονται αθώα."
+  },
+  "en": {
+   "title": "Anthropic disrupts network that used Claude to recruit foreign nationals into the Russian military",
+   "summary": "Anthropic said it identified and shut down a network that used Claude as the back office for a deceptive recruitment operation targeting foreign nationals for Russia's war in Ukraine. At least 52 operators ran the scheme across 12 Claude accounts that stayed active for roughly three and a half months, reaching mostly South African citizens through Facebook, Instagram and WhatsApp while posing as job placement or relocation agencies. They promised noncombat roles such as drivers and plumbers, with a one-time payment of about $15,000 and a monthly salary near $2,500, even though the records Anthropic reviewed show the operation intended to enlist recruits in active combat once they arrived in Russia. Claude was used to build and maintain software that tracked recruits through the pipeline, including a mobile app called OneClickVisa that monitored their location and pulled their call logs and text messages, while recruits signed documents handing the operation access to a bank account opened in their name. Anthropic coordinated with Meta, which removed the network from its platforms, and with OpenAI, which published its own findings, and says at least 15 people appear to have reached Russia. For any business that relies on AI tools, the case shows how easily a chatbot can become an invisible cog in a criminal supply chain when no single provider can see the whole pattern, only individual prompts that look harmless on their own."
+  },
+  "sources": [
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-14-trump-orders-federal-cybersecurity-review-after-wave-of-ai-driven",
   "urls": [
    "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks",
@@ -34,6 +80,52 @@
    {
     "name": "Infosecurity Magazine",
     "url": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-14-openai-launches-skydive-voice-controlled-computer-use-at-300-clicks-a",
+  "urls": [
+   "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use"
+  ],
+  "first_seen": "2026-12-15",
+  "date": "2026-12-14",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η OpenAI παρουσιάζει το Skydive, φωνητικό έλεγχο υπολογιστή με 300 κλικ το λεπτό",
+   "summary": "Η OpenAI κυκλοφόρησε το Skydive, νέα λειτουργία στην desktop εφαρμογή ChatGPT που επιτρέπει στον χρήστη να ελέγχει ολόκληρο τον υπολογιστή του μιλώντας στο μοντέλο, το οποίο εκτελεί τις εντολές 17 φορές γρηγορότερα από την υπάρχουσα φωνητική λειτουργία της εταιρείας. Στην ταχύτερη λειτουργία του το σύστημα μπορεί να κάνει έως 300 κλικ το λεπτό, περίπου 26 φορές πιο γρήγορα από το μοντέλο Terra που χρησιμοποιεί σήμερα το ChatGPT. Επειδή η λειτουργία δουλεύει σε πραγματικό χρόνο και όχι ερώτηση προς ερώτηση όπως τα παλιότερα εργαλεία, η OpenAI ανέπτυξε νέο σύστημα ασφαλείας δύο σταδίων, μια «probe» που εξετάζει τις εσωτερικές ενεργοποιήσεις του μοντέλου για ύποπτη συμπεριφορά και ένα δεύτερο σύστημα συλλογισμού που επανεξετάζει ό,τι σημειώσει η probe. Το Skydive είναι διαθέσιμο μόνο σε συνδρομητές Pro και καταναλώνει πολλούς υπολογιστικούς πόρους, καθώς ο λογαριασμός των 100 δολαρίων τον μήνα επιτρέπει περίπου 5 ώρες χρήσης την εβδομάδα πριν χρειαστεί επιπλέον χρέωση. Για μια επιχείρηση που εξετάζει agents με πλήρη έλεγχο υπολογιστή, η υπόθεση δείχνει ότι η ταχύτητα αυτόματης δράσης προηγείται κατά πολύ της ικανότητας να την επιβλέπει κανείς βήμα βήμα, κάτι που μετατοπίζει το βάρος της ασφάλειας από τον άνθρωπο στο ίδιο το σύστημα ελέγχου."
+  },
+  "en": {
+   "title": "OpenAI launches Skydive, voice-controlled computer use at 300 clicks a minute",
+   "summary": "OpenAI released Skydive, a new feature in the desktop ChatGPT app that lets users control their entire computer by speaking to the model, which OpenAI says works 17 times faster than its existing voice feature. In its fastest mode the system can click up to 300 times a minute, about 26 times faster than the Terra model ChatGPT currently uses. Because the feature operates in real time rather than prompt by prompt like earlier tools, OpenAI built a new two-stage safety system: a probe that examines the model's internal activations for signs of misbehavior, and a second reasoning system that reviews anything the probe flags. Skydive is limited to Pro subscribers and is compute-intensive, with the $100-a-month plan allowing roughly five hours of use per week before extra charges apply. For a business evaluating agents with full computer control, the case shows that the speed of automated action now outpaces a human's ability to supervise it step by step, shifting the safety burden onto the control system itself."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-14-google-s-new-gemini-agent-connects-to-gmail-calendar-drive-and",
+  "urls": [
+   "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct"
+  ],
+  "first_seen": "2026-12-15",
+  "date": "2026-12-14",
+  "topic": "AI Security",
+  "el": {
+   "title": "Το νέο Gemini agent της Google συνδέεται με Gmail, Calendar, Drive και πληρωμές, ήδη σε τέσσερις χώρες",
+   "summary": "Η Google παρουσίασε το νέο Gemini agent, έναν ενιαίο βοηθό που κρατά το νήμα της συνομιλίας σε μία καρτέλα και συνδέεται απευθείας με το Gmail, το Calendar και το Google Drive. Μέσα από αυτές τις συνδέσεις μπορεί να ψάχνει και να παρακολουθεί προϊόντα, να ολοκληρώνει παραγγελίες μέσω του πρωτοκόλλου Universal Commerce Protocol, να διαβάζει και να απαντά σε email, ακόμη και να καλεί καταστήματα εκ μέρους του χρήστη για να ρωτήσει διαθεσιμότητα ή τιμή και να κλείσει ραντεβού. Στις ΗΠΑ προστίθεται και σύνδεση με τα Google Messages στο Android, ώστε ο agent να διαβάζει μηνύματα, να τα συνοψίζει και να προτείνει απαντήσεις, ενώ συνεχίζει να δουλεύει ακόμη κι όταν ο χρήστης κλειδώσει το κινητό του. Το εργαλείο κυκλοφορεί ήδη σε ΗΠΑ, Καναδά, Αυστραλία και Νότια Κορέα σε Android, iOS, web, macOS και Windows, με σχέδια επέκτασης σε περισσότερες χώρες μέσα στο 2027. Για μια επιχείρηση που σκέφτεται να υιοθετήσει τέτοιου είδους εργαλεία, η ταχύτητα με την οποία ένας μεγάλος πάροχος συνδέει τον agent του με email, ημερολόγιο και πληρωμές σημαίνει ότι το ποιος εγκρίνει τι μπορεί να δει και να κάνει ο agent δεν μπορεί πια να μείνει δεύτερη προτεραιότητα."
+  },
+  "en": {
+   "title": "Google's new Gemini agent connects to Gmail, Calendar, Drive and payments, already live in four countries",
+   "summary": "Google unveiled Gemini agent, a single assistant that keeps one conversation thread across tasks and connects directly to Gmail, Calendar and Google Drive. Through these connections it can research and track products, complete purchases through the Universal Commerce Protocol, read and answer email, and even call businesses on the user's behalf to check availability, get pricing, or book appointments. In the US, Google is also adding a Google Messages connector on Android so the agent can read texts, summarize conversations and draft replies, and it keeps working even after the phone is locked. The tool is rolling out now in the US, Canada, Australia and South Korea across Android, iOS, web, macOS and Windows, with plans to expand to more countries in 2027. For any business weighing these tools, the speed at which a major provider is wiring its agent into email, calendars and payments means the question of who approves what the agent can see and do can no longer sit on the back burner."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
    }
   ]
  },

@@ -541,3 +541,7 @@ cli
 # --- 2026-12-12 ---
 fuzzing
 crm
+
+# --- 2026-12-15 ---
+universal commerce protocol
+ucp
