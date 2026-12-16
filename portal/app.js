@@ -566,10 +566,33 @@ async function viewTime(main) {
 }
 
 // ------------------------------------------------------------ settings
+// Greek vocative of a first name, for the greeting: Αρεταίος → Αρεταίε,
+// Γιώργος → Γιώργο, Γιάννης → Γιάννη, Ηλίας → Ηλία. Women's names and
+// names in Latin letters stay as typed. Maria can still edit the text.
+function vocative(n) {
+  if (!/^[Ͱ-Ͽἀ-῿]+$/.test(n)) return n;
+  const low = n.toLowerCase();
+  if (/(ης|ής)$/.test(low)) return n.slice(0, -1);
+  if (/(ας|άς)$/.test(low)) return n.slice(0, -1);
+  if (!/(ος|ός)$/.test(low)) return n;
+  // syllables: diphthongs count once; an unaccented ι/υ before a vowel glides (Γιώργος = 2)
+  const V = 'αεηιουωάέήίόύώϊϋΐΰ', plain = 'αεηιουω';
+  let syl = 0;
+  for (let i = 0; i < low.length; i++) {
+    const c = low[i], d = low[i + 1] || '';
+    if (!V.includes(c)) continue;
+    if ('αεοη'.includes(c) && 'ιίυύ'.includes(d)) { syl++; i++; continue; }
+    if (c === 'ο' && 'υύ'.includes(d)) { syl++; i++; continue; }
+    if ('ιυ'.includes(c) && V.includes(d) && i > 0) continue;
+    syl++;
+  }
+  return n.slice(0, -2) + (syl <= 2 ? (low.endsWith('ός') ? 'ό' : 'ο') : (low.endsWith('ός') ? 'έ' : 'ε'));
+}
+
 // Starting text for a client invitation; Maria edits it before sending.
 // The first name goes in as typed: the Greek vocative (Αρεταίε) is hers to fix.
 function inviteTemplate(tone, name, project) {
-  const first = (name || '').split(/\s+/)[0] || '';
+  const first = vocative((name || '').split(/\s+/)[0] || '');
   if (tone === 'plur') return {
     subject: `${project}: ο χώρος του έργου στην πύλη της SphragisAI`,
     body: `${first ? `${first}, καλησπέρα σας` : 'Καλησπέρα σας'},
