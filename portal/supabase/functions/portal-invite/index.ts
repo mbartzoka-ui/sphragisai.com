@@ -12,7 +12,8 @@
 //
 // Deploy with JWT verification off (the portal's publishable key is not a
 // JWT); send/resend/revoke check the caller's session here instead.
-// Secrets: RESEND_API_KEY. Optional: PORTAL_URL, MAIL_FROM, REPLY_TO.
+// Secrets: RESEND_API_KEY (Sending access only: delivery status is read in
+// the Resend dashboard, through the stored resend_id). Optional: PORTAL_URL, MAIL_FROM, REPLY_TO.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const PORTAL_URL = Deno.env.get('PORTAL_URL') || 'https://sphragisai.com/portal/';
@@ -64,7 +65,7 @@ async function byToken(token: unknown) {
   if (!data) throw new Fail('Η πρόσκληση δε βρέθηκε.', 404);
   return data;
 }
-const stateOf = (inv: any) => inv.revoked_at ? 'revoked' : inv.accepted_at ? 'accepted' : new Date(inv.expires_at) < new Date() ? 'expired' : 'pending';
+const stateOf = (inv: any) => inv.revoked_at || inv.send_error ? 'revoked' : inv.accepted_at ? 'accepted' : new Date(inv.expires_at) < new Date() ? 'expired' : 'pending';
 
 function mailHtml(body: string, project: string, link: string) {
   const paras = body.trim().split(/\n{2,}/).map((p) => `<p style="margin:0 0 14px">${esc(p).replace(/\n/g, '<br>')}</p>`).join('');
@@ -92,6 +93,18 @@ async function mail(inv: any, project: string, token: string, replyTo: string) {
     }),
   });
   if (!r.ok) throw new Fail(`Η αποστολή απέτυχε (${r.status}): ${(await r.text()).slice(0, 200)}`, 502);
+  return ((await r.json().catch(() => ({}))) as { id?: string }).id || null;
+}
+
+// Send, and record the outcome on the invitation either way.
+async function mailAndRecord(inv: any, project: string, token: string) {
+  try {
+    const id = await mail(inv, project, token, REPLY_TO);
+    await admin.from('invitations').update({ resend_id: id, send_error: null }).eq('id', inv.id);
+  } catch (e) {
+    await admin.from('invitations').update({ send_error: (e as Error).message.slice(0, 500) }).eq('id', inv.id);
+    throw e;
+  }
 }
 
 async function handle(req: Request, a: any) {
@@ -107,7 +120,7 @@ async function handle(req: Request, a: any) {
       const { data: p } = await admin.from('projects').select('id, name').eq('id', a.project_id).maybeSingle();
       if (!p) throw new Fail('Το έργο δε βρέθηκε.', 404);
       await admin.from('invitations').update({ revoked_at: new Date().toISOString() })
-        .eq('project_id', p.id).eq('email', email).is('accepted_at', null).is('revoked_at', null);
+        .eq('project_id', p.id).eq('email', email).is('accepted_at', null).is('revoked_at', null).is('send_error', null);
       const token = newToken();
       const { data: inv, error } = await admin.from('invitations').insert({
         project_id: p.id, email, name: String(a.name || '').trim().slice(0, 200), subject, body,
@@ -115,8 +128,7 @@ async function handle(req: Request, a: any) {
         expires_at: new Date(Date.now() + DAYS * 864e5).toISOString(),
       }).select().single();
       if (error) throw new Fail(error.message, 500);
-      try { await mail(inv, p.name, token, REPLY_TO); }
-      catch (e) { await admin.from('invitations').update({ revoked_at: new Date().toISOString() }).eq('id', inv.id); throw e; }
+      await mailAndRecord(inv, p.name, token);
       return { sent: email, id: inv.id };
     }
     case 'resend': {
@@ -125,9 +137,9 @@ async function handle(req: Request, a: any) {
       if (!inv) throw new Fail('Η πρόσκληση δε βρέθηκε.', 404);
       if (inv.accepted_at) throw new Fail('Ο πελάτης την έχει ήδη αποδεχτεί.');
       const token = newToken();
-      await admin.from('invitations').update({ token_hash: await hash(token), revoked_at: null, sent_at: new Date().toISOString(),
+      await admin.from('invitations').update({ token_hash: await hash(token), revoked_at: null, send_error: null, sent_at: new Date().toISOString(),
         expires_at: new Date(Date.now() + DAYS * 864e5).toISOString() }).eq('id', inv.id);
-      await mail(inv, inv.projects?.name || '', token, REPLY_TO);
+      await mailAndRecord(inv, inv.projects?.name || '', token);
       return { sent: inv.email };
     }
     case 'revoke': {

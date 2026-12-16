@@ -619,10 +619,16 @@ async function tabSettings(pc, p) {
       <p class="muted" style="margin:0 0 12px;font-size:13px">Ο πελάτης μπαίνει με πρόσκληση από εδώ, χωρίς κωδικό, και βλέπει μόνο αυτό το έργο: τα tasks που σημειώνετε «Βλέπει ο πελάτης», τη συζήτηση και τα αρχεία. Δε βλέπει εσωτερικά tasks, εσωτερικές σημειώσεις ή χρόνο.</p>
       ${members.length ? `<table class="t" style="margin-bottom:12px"><tbody>${members.map((m) => `<tr><td><b>${esc(m.name || '')}</b> <span class="muted">${esc(m.email)}</span></td><td class="muted">από ${esc(fmtDate(m.invited_at))}</td>
         <td class="r"><button class="btn ghost sm rmm" data-email="${esc(m.email)}">Αφαίρεση</button></td></tr>`).join('')}</tbody></table>` : ''}
-      ${invites.filter((i) => !i.accepted_at).length ? `<table class="t" style="margin-bottom:12px"><tbody>${invites.filter((i) => !i.accepted_at).map((i) => {
-        const st = i.revoked_at ? 'Ακυρώθηκε' : new Date(i.expires_at) < new Date() ? 'Έληξε' : `Στάλθηκε ${fmtDate(i.sent_at)}, περιμένει αποδοχή`;
-        return `<tr><td><b>${esc(i.name || '')}</b> <span class="muted">${esc(i.email)}</span></td><td class="muted">${esc(st)}</td>
-          <td class="r" style="white-space:nowrap"><button class="btn ghost sm rsi" data-id="${esc(i.id)}">Ξαναστείλε</button>${i.revoked_at ? '' : ` <button class="btn ghost sm rvi" data-id="${esc(i.id)}">Ακύρωση</button>`}</td></tr>`;
+      ${invites.length ? `<div class="label" style="margin:4px 0 6px">Ιστορικό προσκλήσεων</div>
+      <table class="t" style="margin-bottom:12px"><tbody>${invites.map((i) => {
+        const st = i.accepted_at ? `Αποδέχτηκε ${fmtDate(i.accepted_at)}` : i.send_error ? 'Απέτυχε η αποστολή' : i.revoked_at ? 'Ακυρώθηκε'
+          : new Date(i.expires_at) < new Date() ? 'Έληξε' : 'Περιμένει αποδοχή';
+        const open = !i.accepted_at;
+        return `<tr><td><b>${esc(i.name || '')}</b> <span class="muted">${esc(i.email)}</span>
+            <details style="margin-top:4px"><summary class="muted" style="cursor:pointer;font-size:12.5px">${esc(i.subject || 'Κείμενο')}</summary>
+            <div style="white-space:pre-wrap;font-size:13px;margin-top:6px;padding:10px;background:var(--soft);border-radius:8px">${esc(i.body || '')}</div></details></td>
+          <td class="muted" style="white-space:nowrap">Στάλθηκε ${esc(fmtWhen(i.sent_at))}<br><span class="${i.send_error ? 'late' : ''}">${esc(st)}</span></td>
+          <td class="r" style="white-space:nowrap">${i.resend_id ? `<a class="btn ghost sm" target="_blank" rel="noopener" href="https://resend.com/emails/${encodeURIComponent(i.resend_id)}" title="Η κατάσταση παράδοσης στο Resend">Παράδοση ↗</a>` : ''}${open ? ` <button class="btn ghost sm rsi" data-id="${esc(i.id)}">Ξαναστείλε</button>` : ''}${open && !i.revoked_at && !i.send_error ? ` <button class="btn ghost sm rvi" data-id="${esc(i.id)}">Ακύρωση</button>` : ''}</td></tr>`;
       }).join('')}</tbody></table>` : ''}
       <form id="invf" style="display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:14px">
         <div class="label">Νέα πρόσκληση</div>
