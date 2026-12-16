@@ -28,3 +28,8 @@ console.log('notif', (await w.fetch(new Request('https://h/mcp/tok123', { method
 console.log('minutes', parseMinutes('1.5h'), parseMinutes(90), parseMinutes('45m'), parseMinutes('2'));
 console.log('writes', calls.filter(c => c[0] !== 'GET' && !c[1].includes('auth')).map(c => c[1].split('/rest/v1/')[1]));
 // client-visible task edits and project edits with members need confirm
+// hourly rate comes from project_rates (staff-only), not from projects
+calls.length = 0;
+await tc('update_project', { project: '42001', hourly_rate: 70 });
+console.log('rate upsert', calls.filter(c => c[0] === 'POST' && c[1].includes('project_rates')).length === 1,
+  calls.some(c => c[0] === 'PATCH' && c[1].includes('/projects?')) === false);

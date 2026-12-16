@@ -47,6 +47,7 @@ async function db(env, method, path, body, prefer) {
   return text ? JSON.parse(text) : null;
 }
 const get = (env, path) => db(env, 'GET', path);
+const rateOf = (p) => { const r = p.project_rates; return (Array.isArray(r) ? r[0] : r)?.hourly_rate ?? null; };
 const insert = async (env, table, row) => (await db(env, 'POST', table, row, 'return=representation'))[0];
 const patch = async (env, table, filter, row) => (await db(env, 'PATCH', `${table}?${filter}`, row, 'return=representation'))[0];
 const q = encodeURIComponent;
@@ -116,8 +117,8 @@ const TOOLS = [
     annotations: { readOnlyHint: true },
     async run(env, a) {
       const st = a.status && a.status !== 'all' ? `&status=eq.${a.status}` : a.status === 'all' ? '' : '&status=eq.active';
-      const ps = await get(env, `projects?select=id,name,client_name,status,hourly_rate,tasks(done),project_members(email)&order=created_at.desc${st}`);
-      return ps.map((p) => ({ id: p.id, name: p.name, client: p.client_name, status: p.status, hourly_rate: p.hourly_rate,
+      const ps = await get(env, `projects?select=id,name,client_name,status,project_rates(hourly_rate),tasks(done),project_members(email)&order=created_at.desc${st}`);
+      return ps.map((p) => ({ id: p.id, name: p.name, client: p.client_name, status: p.status, hourly_rate: rateOf(p),
         open_tasks: p.tasks.filter((t) => !t.done).length, client_access: p.project_members.map((m) => m.email) }));
     },
   },
@@ -143,7 +144,8 @@ const TOOLS = [
     description: 'Νέο έργο (χωρίς πρόσβαση πελάτη· αυτή μπαίνει με invite_client). Φτιάχνει τις λίστες «Προς υλοποίηση» και «Σε εξέλιξη».',
     inputSchema: S({ name: str('Όνομα έργου'), client_name: str('Πελάτης'), description: str('Σύντομη περιγραφή'), hourly_rate: { type: 'number', description: '€ ανά ώρα' } }, ['name']),
     async run(env, a) {
-      const p = await insert(env, 'projects', { name: a.name, client_name: a.client_name || '', description: a.description || '', hourly_rate: a.hourly_rate ?? null });
+      const p = await insert(env, 'projects', { name: a.name, client_name: a.client_name || '', description: a.description || '' });
+      if (a.hourly_rate != null) await insert(env, 'project_rates', { project_id: p.id, hourly_rate: a.hourly_rate });
       await insert(env, 'task_lists', { project_id: p.id, name: 'Προς υλοποίηση', position: 0 });
       await insert(env, 'task_lists', { project_id: p.id, name: 'Σε εξέλιξη', position: 1 });
       return { created: p };
@@ -156,12 +158,18 @@ const TOOLS = [
     async run(env, a) {
       const p = await findProject(env, a.project);
       const row = {};
-      for (const k of ['name', 'client_name', 'description', 'status', 'hourly_rate']) if (a[k] !== undefined) row[k] = a[k];
+      for (const k of ['name', 'client_name', 'description', 'status']) if (a[k] !== undefined) row[k] = a[k];
       const members = await get(env, `project_members?project_id=eq.${p.id}&select=email`);
       const seen = ['name', 'client_name', 'description', 'status'].some((k) => k in row);
       if (members.length && seen && a.confirm !== true)
         return { needs_confirmation: true, note: CLIENT_VISIBLE_NOTE, project: p.name, client_sees_changes: row };
-      return { updated: await patch(env, 'projects', `id=eq.${p.id}`, row) };
+      let rate;
+      if (a.hourly_rate === null) { await db(env, 'DELETE', `project_rates?project_id=eq.${p.id}`); rate = [{ hourly_rate: null }]; }
+      else if (a.hourly_rate !== undefined) {
+        rate = await db(env, 'POST', 'project_rates?on_conflict=project_id', { project_id: p.id, hourly_rate: a.hourly_rate }, 'resolution=merge-duplicates,return=representation');
+      }
+      const updated = Object.keys(row).length ? await patch(env, 'projects', `id=eq.${p.id}`, row) : p;
+      return { updated: { ...updated, hourly_rate: rate ? rate[0]?.hourly_rate : undefined } };
     },
   },
   {
@@ -229,11 +237,11 @@ const TOOLS = [
     async run(env, a) {
       const from = a.from || today().slice(0, 8) + '01', to = a.to || today();
       const p = a.project ? await findProject(env, a.project) : null;
-      const rows = await get(env, `time_entries?work_date=gte.${from}&work_date=lte.${to}${p ? `&project_id=eq.${p.id}` : ''}&or=(ended_at.not.is.null,started_at.is.null)&order=work_date&select=minutes,billable,work_date,note,projects(name,hourly_rate),tasks(number,title)`);
+      const rows = await get(env, `time_entries?work_date=gte.${from}&work_date=lte.${to}${p ? `&project_id=eq.${p.id}` : ''}&or=(ended_at.not.is.null,started_at.is.null)&order=work_date&select=minutes,billable,work_date,note,projects(name,project_rates(hourly_rate)),tasks(number,title)`);
       const by = {};
       for (const e of rows) {
         const k = e.projects?.name || '?';
-        by[k] ??= { total_min: 0, billable_min: 0, rate: e.projects?.hourly_rate };
+        by[k] ??= { total_min: 0, billable_min: 0, rate: e.projects ? rateOf(e.projects) : null };
         by[k].total_min += e.minutes; if (e.billable) by[k].billable_min += e.minutes;
       }
       return { from, to, projects: Object.entries(by).map(([name, v]) => ({ name, total: hm(v.total_min), billable: hm(v.billable_min),

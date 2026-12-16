@@ -17,6 +17,7 @@ SphragisAI / Πελάτης.
 1. Λογαριασμός και νέο project στο supabase.com (το δωρεάν πλάνο αρκεί).
    Περιοχή: Frankfurt (eu-central-1), για δεδομένα στην ΕΕ.
 2. SQL Editor: τρέξτε `supabase/schema.sql` και μετά `supabase/storage.sql`.
+   Βάση που στήθηκε πριν από τις 16/12/2026 18:00: τρέξτε μία φορά και το `supabase/migrate-002-rates.sql` (μεταφέρει τη χρέωση ανά ώρα σε πίνακα που βλέπει μόνο η SphragisAI).
 3. Στο ίδιο SQL Editor, δηλώστε τον εαυτό σας ως διαχειρίστρια:
    `insert into public.staff(email) values ('maria@sphragisai.com');`
 4. Authentication → URL Configuration: Site URL `https://sphragisai.com/portal/`

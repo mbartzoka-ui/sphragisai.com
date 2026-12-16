@@ -7,6 +7,7 @@ export function supabaseStore(cfg) {
   const sb = createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, {
     auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' },
   });
+  const withRate = ({ project_rates: r, ...p }) => ({ ...p, hourly_rate: (Array.isArray(r) ? r[0] : r)?.hourly_rate ?? null });
   const ok = ({ data, error }) => { if (error) throw new Error(error.message); return data; };
   let me = null;
 
@@ -28,16 +29,29 @@ export function supabaseStore(cfg) {
     async signOut() { await sb.auth.signOut(); me = null; },
 
     // projects
-    async listProjects() { return ok(await sb.from('projects').select('*').order('created_at', { ascending: false })); },
-    async getProject(id) { return ok(await sb.from('projects').select('*').eq('id', id).maybeSingle()); },
-    async saveProject(p) {
-      if (p.id) return ok(await sb.from('projects').update(p).eq('id', p.id).select().single());
-      const proj = ok(await sb.from('projects').insert(p).select().single());
-      await sb.from('task_lists').insert([
-        { project_id: proj.id, name: 'Προς υλοποίηση', position: 0 },
-        { project_id: proj.id, name: 'Σε εξέλιξη', position: 1 },
-      ]);
-      return proj;
+    // The hourly rate sits in project_rates, which only staff can read.
+    async listProjects() {
+      return ok(await sb.from('projects').select('*, project_rates(hourly_rate)').order('created_at', { ascending: false })).map(withRate);
+    },
+    async getProject(id) {
+      const p = ok(await sb.from('projects').select('*, project_rates(hourly_rate)').eq('id', id).maybeSingle());
+      return p && withRate(p);
+    },
+    async saveProject(input) {
+      const { hourly_rate, ...p } = input;
+      let proj;
+      if (p.id) proj = ok(await sb.from('projects').update(p).eq('id', p.id).select().single());
+      else {
+        proj = ok(await sb.from('projects').insert(p).select().single());
+        await sb.from('task_lists').insert([
+          { project_id: proj.id, name: 'Προς υλοποίηση', position: 0 },
+          { project_id: proj.id, name: 'Σε εξέλιξη', position: 1 },
+        ]);
+      }
+      if (hourly_rate === undefined) return proj;
+      if (hourly_rate === null) ok(await sb.from('project_rates').delete().eq('project_id', proj.id));
+      else ok(await sb.from('project_rates').upsert({ project_id: proj.id, hourly_rate }));
+      return { ...proj, hourly_rate };
     },
     async deleteProject(id) { ok(await sb.from('projects').delete().eq('id', id)); },
 
