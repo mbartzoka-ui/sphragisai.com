@@ -26,7 +26,7 @@ MCP over HTTP (JSON responses), no dependencies.
 
 list_projects, get_project, create_project, update_project, create_tasks,
 update_task, log_time, time_report, list_requests, update_request,
-read_channel, post_message, invite_client.
+read_channel, post_message, invite_client (στέλνει πρόσκληση μέσω της Edge Function portal-invite· πρόσβαση μόνο με αποδοχή).
 
 ## Setup (once)
 

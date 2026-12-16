@@ -113,7 +113,7 @@ export function demoStore() {
     async resendInvite(id) { needStaff(); const i = db.invites.find((x) => x.id === id); i.token = uid() + uid(); i.revoked_at = null; i.sent_at = iso(new Date()); save(); return { sent: i.email, demo_link: location.pathname + '#/invite/' + i.token }; },
     async revokeInvite(id) { needStaff(); const i = db.invites.find((x) => x.id === id); if (!i.accepted_at) i.revoked_at = iso(new Date()); save(); },
     async peekInvite(token) {
-      const i = (db.invites || []).find((x) => x.token === token); if (!i) throw new Error('Η πρόσκληση δεν βρέθηκε.');
+      const i = (db.invites || []).find((x) => x.token === token); if (!i) throw new Error('Η πρόσκληση δε βρέθηκε.');
       const state = i.revoked_at ? 'revoked' : i.accepted_at ? 'accepted' : 'pending';
       return { state, project: pname(i.project_id)?.name || '', name: i.name, email: i.email, expires_at: i.expires_at };
     },

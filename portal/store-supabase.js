@@ -7,6 +7,8 @@ export function supabaseStore(cfg) {
   const sb = createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, {
     auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' },
   });
+  // Until migrate-002-rates.sql has run, project_rates does not exist: read without it.
+  const withRates = async (q) => { const r = await q('*, project_rates(hourly_rate)'); return r.error ? q('*') : r; };
   const withRate = ({ project_rates: r, ...p }) => ({ ...p, hourly_rate: (Array.isArray(r) ? r[0] : r)?.hourly_rate ?? null });
   const ok = ({ data, error }) => { if (error) throw new Error(error.message); return data; };
   let me = null;
@@ -38,10 +40,10 @@ export function supabaseStore(cfg) {
     // projects
     // The hourly rate sits in project_rates, which only staff can read.
     async listProjects() {
-      return ok(await sb.from('projects').select('*, project_rates(hourly_rate)').order('created_at', { ascending: false })).map(withRate);
+      return ok(await withRates((sel) => sb.from('projects').select(sel).order('created_at', { ascending: false }))).map(withRate);
     },
     async getProject(id) {
-      const p = ok(await sb.from('projects').select('*, project_rates(hourly_rate)').eq('id', id).maybeSingle());
+      const p = ok(await withRates((sel) => sb.from('projects').select(sel).eq('id', id).maybeSingle()));
       return p && withRate(p);
     },
     async saveProject(input) {

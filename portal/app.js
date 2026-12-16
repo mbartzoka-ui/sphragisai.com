@@ -89,7 +89,7 @@ async function renderInvite(token) {
   root.innerHTML = shell('<p class="muted">Φόρτωση πρόσκλησης…</p>');
   let inv;
   try { inv = await store.peekInvite(token); }
-  catch (e) { root.innerHTML = shell(`<h1>Η πρόσκληση δεν βρέθηκε</h1><p class="muted" style="margin:0">${esc(e.message)}</p><a class="btn" href="#/">Σελίδα σύνδεσης</a>`); return; }
+  catch (e) { root.innerHTML = shell(`<h1>Η πρόσκληση δε βρέθηκε</h1><p class="muted" style="margin:0">${esc(e.message)}</p><a class="btn" href="#/">Σελίδα σύνδεσης</a>`); return; }
   const stop = { revoked: 'Η πρόσκληση ακυρώθηκε. Ζητήστε νέα από τη SphragisAI.', expired: 'Η πρόσκληση έληξε. Ζητήστε νέα από τη SphragisAI.' }[inv.state];
   if (stop) { root.innerHTML = shell(`<h1>${esc(inv.project)}</h1><p style="margin:0">${esc(stop)}</p>`); return; }
   if (inv.state === 'accepted') {
@@ -118,7 +118,7 @@ function renderLogin(sent) {
     <span class="sx-logo dark" style="font-size:22px"><span class="br"><i>{</i><span class="sig">Σ</span><i>}</i></span><span class="wm">sphragis<span class="ai2">AI</span></span><span class="cur"></span></span>
     <h1>Πύλη πελατών</h1>
     ${sent ? `<p>Σας στείλαμε σύνδεσμο σύνδεσης στο <b>${esc(sent)}</b>. Ανοίξτε τον από αυτή τη συσκευή.</p>`
-      : `<p class="muted" style="margin:0">Γράψτε το email σας και θα λάβετε σύνδεσμο σύνδεσης. Δεν χρειάζεται κωδικός.</p>
+      : `<p class="muted" style="margin:0">Γράψτε το email σας και θα λάβετε σύνδεσμο σύνδεσης. Δε χρειάζεται κωδικός.</p>
     <label class="f">Email<input type="email" name="email" required autocomplete="email"></label>
     <button class="btn">Αποστολή συνδέσμου</button>`}
   </form></div>`;
@@ -156,7 +156,7 @@ async function render() {
     $$('[data-role]').forEach((b) => (b.onclick = () => { store.setRole(b.dataset.role); location.hash = '#/'; boot(); }));
     $('[data-reset]').onclick = () => { store.reset(); location.hash = '#/'; boot(); };
   }
-  $('#logout').onclick = async () => { await store.signOut(); me = null; if (store.demo) return toast('Στη δοκιμαστική λειτουργία δεν γίνεται αποσύνδεση.'), boot(); renderLogin(); };
+  $('#logout').onclick = async () => { await store.signOut(); me = null; if (store.demo) return toast('Στη δοκιμαστική λειτουργία δε γίνεται αποσύνδεση.'), boot(); renderLogin(); };
   const main = $('#main');
   if (r.view === 'project') await viewProject(main, r);
   else if (r.view === 'projects') await viewProjects(main);
@@ -294,7 +294,7 @@ async function viewProjects(main) {
 
 async function viewProject(main, r) {
   const p = await guard(() => store.getProject(r.id));
-  if (!p) { main.innerHTML = topbar('Δεν βρέθηκε') + '<div class="content"><div class="card empty">Το έργο δεν υπάρχει ή δεν έχετε πρόσβαση.</div></div>'; return; }
+  if (!p) { main.innerHTML = topbar('Δε βρέθηκε') + '<div class="content"><div class="card empty">Το έργο δεν υπάρχει ή δεν έχετε πρόσβαση.</div></div>'; return; }
   const tabs = [['tasks', 'Tasks'], ['channel', me.isStaff ? 'Συζήτηση με πελάτη' : 'Συζήτηση'], ['files', 'Αρχεία']];
   if (me.isStaff) tabs.push(['time', 'Χρόνος'], ['settings', 'Ρυθμίσεις & πρόσβαση']);
   main.innerHTML = topbar(esc(p.name), `<a href="#/projects">Έργα</a> · ${esc(p.client_name || '')}`) +
@@ -361,7 +361,7 @@ function bindTaskRows(scope) {
 
 async function openTaskPanel(p, taskId, lists) {
   const t = await guard(() => store.getTask(taskId));
-  if (!t) return toast('Το task δεν βρέθηκε.');
+  if (!t) return toast('Το task δε βρέθηκε.');
   const [msgs, time] = await Promise.all([guard(() => store.listMessages(p.id, t.id)), me.isStaff ? guard(() => store.listTime({ pid: p.id })) : []]);
   const tTime = (time || []).filter((e) => e.task_id === t.id);
   const total = tTime.reduce((s, e) => s + e.minutes, 0);
@@ -376,7 +376,7 @@ async function openTaskPanel(p, taskId, lists) {
       ${S ? `<label class="f" style="margin-top:12px">Περιγραφή<textarea id="tdesc" rows="5">${esc(t.description)}</textarea></label>`
         : t.description ? `<div class="desc">${esc(t.description)}</div>` : ''}
       <h2 class="sec" style="margin-top:26px">Συζήτηση</h2>
-      ${S && t.visibility === 'internal' ? '<p class="muted" style="font-size:12.5px;margin:0">Το task είναι εσωτερικό: ο πελάτης δεν βλέπει ούτε το task ούτε τη συζήτησή του.</p>' : ''}
+      ${S && t.visibility === 'internal' ? '<p class="muted" style="font-size:12.5px;margin:0">Το task είναι εσωτερικό: ο πελάτης δε βλέπει ούτε το task ούτε τη συζήτησή του.</p>' : ''}
       <div id="tmsgs">${msgList(msgs || [])}</div>
       ${composeHtml(false)}
     </div>
@@ -576,7 +576,7 @@ function inviteTemplate(tone, name, project) {
 
 σας άνοιξα χώρο για το έργο «${project}» στην πύλη πελατών της SphragisAI.
 
-Από εδώ και πέρα, ό,τι επιπλέον χρειάζεστε για το έργο, μια αλλαγή, μια ιδέα ή κάτι που δεν δουλεύει όπως περιμένατε, γράψτε το εκεί. Έτσι όλα μένουν σε ένα σημείο και δεν χάνονται στα email.
+Από εδώ και πέρα, ό,τι επιπλέον χρειάζεστε για το έργο, μια αλλαγή, μια ιδέα ή κάτι που δε δουλεύει όπως περιμένατε, γράψτε το εκεί. Έτσι όλα μένουν σε ένα σημείο και δε χάνονται στα email.
 
 Στη «Συζήτηση» γράφετε αυτό που θέλετε και σημειώνετε «Αίτημα», για να ξέρω ότι περιμένετε κάτι από μένα. Φωτογραφίες και έγγραφα τα ανεβάζετε στα «Αρχεία».
 
@@ -592,7 +592,7 @@ SphragisAI`,
 
 σου άνοιξα χώρο για το έργο «${project}» στην πύλη πελατών της SphragisAI.
 
-Από εδώ και πέρα, ό,τι επιπλέον χρειάζεσαι, μια αλλαγή, μια ιδέα ή κάτι που δεν δουλεύει όπως το περίμενες, γράψ' το μου εκεί. Έτσι όλα μένουν σε ένα σημείο και δεν χάνονται στα email.
+Από εδώ και πέρα, ό,τι επιπλέον χρειάζεσαι, μια αλλαγή, μια ιδέα ή κάτι που δε δουλεύει όπως το περίμενες, γράψ' το μου εκεί. Έτσι όλα μένουν σε ένα σημείο και δε χάνονται στα email.
 
 Στη «Συζήτηση» γράφεις αυτό που θέλεις και σημειώνεις «Αίτημα», για να ξέρω ότι περιμένεις κάτι από μένα. Φωτογραφίες και έγγραφα τα ανεβάζεις στα «Αρχεία».
 
@@ -616,7 +616,7 @@ async function tabSettings(pc, p) {
       <div><button class="btn">Αποθήκευση</button></div></form>
     <div class="card pad">
       <h2 class="sec" style="margin:0 0 4px">Πρόσβαση πελάτη</h2>
-      <p class="muted" style="margin:0 0 12px;font-size:13px">Ο πελάτης μπαίνει με πρόσκληση από εδώ, χωρίς κωδικό, και βλέπει μόνο αυτό το έργο: τα tasks που σημειώνετε «Βλέπει ο πελάτης», τη συζήτηση και τα αρχεία. Δεν βλέπει εσωτερικά tasks, εσωτερικές σημειώσεις ή χρόνο.</p>
+      <p class="muted" style="margin:0 0 12px;font-size:13px">Ο πελάτης μπαίνει με πρόσκληση από εδώ, χωρίς κωδικό, και βλέπει μόνο αυτό το έργο: τα tasks που σημειώνετε «Βλέπει ο πελάτης», τη συζήτηση και τα αρχεία. Δε βλέπει εσωτερικά tasks, εσωτερικές σημειώσεις ή χρόνο.</p>
       ${members.length ? `<table class="t" style="margin-bottom:12px"><tbody>${members.map((m) => `<tr><td><b>${esc(m.name || '')}</b> <span class="muted">${esc(m.email)}</span></td><td class="muted">από ${esc(fmtDate(m.invited_at))}</td>
         <td class="r"><button class="btn ghost sm rmm" data-email="${esc(m.email)}">Αφαίρεση</button></td></tr>`).join('')}</tbody></table>` : ''}
       ${invites.filter((i) => !i.accepted_at).length ? `<table class="t" style="margin-bottom:12px"><tbody>${invites.filter((i) => !i.accepted_at).map((i) => {

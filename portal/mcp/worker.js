@@ -58,13 +58,13 @@ async function findProject(env, ref) {
   if (!ref) throw new Error('Λείπει το έργο (project).');
   if (UUID.test(ref)) {
     const [p] = await get(env, `projects?id=eq.${ref}&select=*`);
-    if (!p) throw new Error('Δεν βρέθηκε έργο με αυτό το id.');
+    if (!p) throw new Error('Δε βρέθηκε έργο με αυτό το id.');
     return p;
   }
   const term = q(String(ref).replace(/[(),*%]/g, ' ').trim());
   const rows = await get(env, `projects?or=(name.ilike.*${term}*,client_name.ilike.*${term}*)&select=*`);
   if (rows.length === 1) return rows[0];
-  if (!rows.length) throw new Error(`Δεν βρέθηκε έργο για «${ref}».`);
+  if (!rows.length) throw new Error(`Δε βρέθηκε έργο για «${ref}».`);
   throw new Error(`Ταιριάζουν ${rows.length} έργα: ${rows.map((p) => `${p.name} (${p.id})`).join('; ')}. Δώσε το id.`);
 }
 
@@ -72,13 +72,13 @@ async function findTask(env, project, ref) {
   if (ref === undefined || ref === null || ref === '') return null;
   if (UUID.test(String(ref))) {
     const [t] = await get(env, `tasks?id=eq.${ref}&select=*`);
-    if (!t) throw new Error('Δεν βρέθηκε task με αυτό το id.');
+    if (!t) throw new Error('Δε βρέθηκε task με αυτό το id.');
     return t;
   }
   const num = String(ref).replace(/^#/, '');
   if (!project) throw new Error('Για task με αριθμό (#3) χρειάζεται και το έργο.');
   const [t] = await get(env, `tasks?project_id=eq.${project.id}&number=eq.${q(num)}&select=*`);
-  if (!t) throw new Error(`Δεν βρέθηκε το task #${num} στο έργο «${project.name}».`);
+  if (!t) throw new Error(`Δε βρέθηκε το task #${num} στο έργο «${project.name}».`);
   return t;
 }
 
@@ -266,7 +266,7 @@ const TOOLS = [
     inputSchema: S({ request_id: str('id του αιτήματος'), status: { type: 'string', enum: ['open', 'in_progress', 'closed'] }, make_task: bool('Φτιάξε task (ορατό στον πελάτη) από το αίτημα'), confirm: CONFIRM }, ['request_id']),
     async run(env, a) {
       const [m] = await get(env, `messages?id=eq.${a.request_id}&kind=eq.request&select=*`);
-      if (!m) throw new Error('Δεν βρέθηκε αίτημα με αυτό το id.');
+      if (!m) throw new Error('Δε βρέθηκε αίτημα με αυτό το id.');
       if (a.confirm !== true) return { needs_confirmation: true, note: CLIENT_VISIBLE_NOTE, request: m.body.slice(0, 200), status: a.status, make_task: !!a.make_task };
       const row = {};
       if (a.make_task && !m.linked_task_id) {
@@ -306,15 +306,22 @@ const TOOLS = [
   },
   {
     name: 'invite_client',
-    description: 'Δίνει πρόσβαση σε πελάτη σε ένα έργο (με το email του). Θέλει confirm. Δεν στέλνει email: η Μαρία στέλνει την πρόσκληση.',
-    inputSchema: S({ project: PROJECT, email: str('Email πελάτη'), name: str('Όνομα'), confirm: CONFIRM }, ['project', 'email']),
+    description: 'Στέλνει πρόσκληση σε πελάτη για ένα έργο, όπως η φόρμα «Ρυθμίσεις & πρόσβαση»: email από noreply@sphragisai.com με το κείμενο της Μαρίας και κουμπί αποδοχής. Ο πελάτης παίρνει πρόσβαση μόνο όταν αποδεχτεί. Θέλει confirm, αφού η Μαρία εγκρίνει παραλήπτη, θέμα και κείμενο.',
+    inputSchema: S({ project: PROJECT, email: str('Email πελάτη'), name: str('Όνομα'), subject: str('Θέμα email'), body: str('Κείμενο πρόσκλησης, όπως το ενέκρινε η Μαρία'), confirm: CONFIRM }, ['project', 'email', 'name', 'body']),
     async run(env, a) {
       const p = await findProject(env, a.project);
       const email = String(a.email).trim().toLowerCase();
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) throw new Error('Μη έγκυρο email.');
-      if (a.confirm !== true) return { needs_confirmation: true, note: CLIENT_VISIBLE_NOTE, project: p.name, email, sees: 'tasks «Βλέπει ο πελάτης», συζήτηση, αρχεία του έργου' };
-      await insert(env, 'project_members', { project_id: p.id, email, name: a.name || '' });
-      return { invited: email, project: p.name, login: 'https://sphragisai.com/portal/' };
+      const subject = a.subject || `${p.name}: ο χώρος του έργου στην πύλη της SphragisAI`;
+      if (a.confirm !== true) return { needs_confirmation: true, note: CLIENT_VISIBLE_NOTE, project: p.name, to: email, subject, body: a.body, after_accept_sees: 'tasks «Βλέπει ο πελάτης», συζήτηση, αρχεία του έργου' };
+      const r = await fetch(`${env.SUPABASE_URL}/functions/v1/portal-invite`, {
+        method: 'POST',
+        headers: { apikey: env.SUPABASE_PUBLISHABLE_KEY, authorization: `Bearer ${await token(env)}`, 'content-type': 'application/json' },
+        body: JSON.stringify({ action: 'send', project_id: p.id, email, name: a.name, subject, body: a.body }),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(j.error || `Η πρόσκληση δεν εστάλη (${r.status}).`);
+      return { invitation_sent: email, project: p.name, note: 'Πρόσβαση μόλις ο πελάτης πατήσει «Αποδοχή».' };
     },
   },
 ];
@@ -339,7 +346,7 @@ async function handle(msg, env) {
       protocolVersion: params?.protocolVersion || '2025-06-18',
       capabilities: { tools: { listChanged: false } },
       serverInfo: { name: 'sphragis-portal', version: '1.0.0' },
-      instructions: 'Πύλη πελατών SphragisAI. Γράφε στα ελληνικά. Ό,τι φτάνει στον πελάτη θέλει ρητή έγκριση της Μαρίας πριν σταλεί confirm: true. Διαγραφές δεν γίνονται από εδώ.',
+      instructions: 'Πύλη πελατών SphragisAI. Γράφε στα ελληνικά. Ό,τι φτάνει στον πελάτη θέλει ρητή έγκριση της Μαρίας πριν σταλεί confirm: true. Διαγραφές δε γίνονται από εδώ.',
     });
   }
   if (method === 'ping') return rpcResult(id, {});

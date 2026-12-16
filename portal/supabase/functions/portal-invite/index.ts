@@ -12,12 +12,14 @@
 //
 // Deploy with JWT verification off (the portal's publishable key is not a
 // JWT); send/resend/revoke check the caller's session here instead.
-// Secrets: RESEND_API_KEY. Optional: PORTAL_URL, MAIL_FROM.
+// Secrets: RESEND_API_KEY. Optional: PORTAL_URL, MAIL_FROM, REPLY_TO.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const PORTAL_URL = Deno.env.get('PORTAL_URL') || 'https://sphragisai.com/portal/';
 const MAIL_FROM = Deno.env.get('MAIL_FROM') || 'SphragisAI <noreply@sphragisai.com>';
 const DAYS = 14;
+// Client replies go to Maria, also when Claude (the agent account) sends.
+const REPLY_TO = Deno.env.get('REPLY_TO') || 'maria@sphragisai.com';
 
 function secretKey(): string {
   const keys = Deno.env.get('SUPABASE_SECRET_KEYS');
@@ -59,7 +61,7 @@ async function staffCaller(req: Request) {
 async function byToken(token: unknown) {
   if (typeof token !== 'string' || token.length < 20 || token.length > 100) throw new Fail('Μη έγκυρος σύνδεσμος.', 404);
   const { data } = await admin.from('invitations').select('*, projects(name)').eq('token_hash', await hash(token)).maybeSingle();
-  if (!data) throw new Fail('Η πρόσκληση δεν βρέθηκε.', 404);
+  if (!data) throw new Fail('Η πρόσκληση δε βρέθηκε.', 404);
   return data;
 }
 const stateOf = (inv: any) => inv.revoked_at ? 'revoked' : inv.accepted_at ? 'accepted' : new Date(inv.expires_at) < new Date() ? 'expired' : 'pending';
@@ -103,7 +105,7 @@ async function handle(req: Request, a: any) {
       if (!body.trim() || body.length > 5000) throw new Fail('Το κείμενο πρέπει να έχει από 1 έως 5.000 χαρακτήρες.');
       if (subject.length > 200) throw new Fail('Το θέμα είναι πολύ μεγάλο.');
       const { data: p } = await admin.from('projects').select('id, name').eq('id', a.project_id).maybeSingle();
-      if (!p) throw new Fail('Το έργο δεν βρέθηκε.', 404);
+      if (!p) throw new Fail('Το έργο δε βρέθηκε.', 404);
       await admin.from('invitations').update({ revoked_at: new Date().toISOString() })
         .eq('project_id', p.id).eq('email', email).is('accepted_at', null).is('revoked_at', null);
       const token = newToken();
@@ -113,19 +115,19 @@ async function handle(req: Request, a: any) {
         expires_at: new Date(Date.now() + DAYS * 864e5).toISOString(),
       }).select().single();
       if (error) throw new Fail(error.message, 500);
-      try { await mail(inv, p.name, token, who.email); }
+      try { await mail(inv, p.name, token, REPLY_TO); }
       catch (e) { await admin.from('invitations').update({ revoked_at: new Date().toISOString() }).eq('id', inv.id); throw e; }
       return { sent: email, id: inv.id };
     }
     case 'resend': {
       const who = await staffCaller(req);
       const { data: inv } = await admin.from('invitations').select('*, projects(name)').eq('id', a.id).maybeSingle();
-      if (!inv) throw new Fail('Η πρόσκληση δεν βρέθηκε.', 404);
+      if (!inv) throw new Fail('Η πρόσκληση δε βρέθηκε.', 404);
       if (inv.accepted_at) throw new Fail('Ο πελάτης την έχει ήδη αποδεχτεί.');
       const token = newToken();
       await admin.from('invitations').update({ token_hash: await hash(token), revoked_at: null, sent_at: new Date().toISOString(),
         expires_at: new Date(Date.now() + DAYS * 864e5).toISOString() }).eq('id', inv.id);
-      await mail(inv, inv.projects?.name || '', token, who.email);
+      await mail(inv, inv.projects?.name || '', token, REPLY_TO);
       return { sent: inv.email };
     }
     case 'revoke': {
