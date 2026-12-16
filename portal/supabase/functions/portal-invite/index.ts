@@ -3,7 +3,6 @@
 //   send    staff only: stores the invitation, emails the text through Resend
 //   resend  staff only: new link for a pending invitation, emails it again
 //   revoke  staff only: cancels a pending invitation
-//   status  staff only: delivery status of the last email, from Resend
 //   peek    anyone with the link: project name and who invited, for the page
 //   accept  anyone with the link: grants access, returns a one-time sign-in
 //
@@ -13,7 +12,8 @@
 //
 // Deploy with JWT verification off (the portal's publishable key is not a
 // JWT); send/resend/revoke check the caller's session here instead.
-// Secrets: RESEND_API_KEY. Optional: PORTAL_URL, MAIL_FROM, REPLY_TO.
+// Secrets: RESEND_API_KEY (Sending access only: delivery status is read in
+// the Resend dashboard, through the stored resend_id). Optional: PORTAL_URL, MAIL_FROM, REPLY_TO.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const PORTAL_URL = Deno.env.get('PORTAL_URL') || 'https://sphragisai.com/portal/';
@@ -146,17 +146,6 @@ async function handle(req: Request, a: any) {
       await staffCaller(req);
       await admin.from('invitations').update({ revoked_at: new Date().toISOString() }).eq('id', a.id).is('accepted_at', null);
       return { revoked: true };
-    }
-    case 'status': {
-      await staffCaller(req);
-      const { data: inv } = await admin.from('invitations').select('resend_id, send_error').eq('id', a.id).maybeSingle();
-      if (!inv) throw new Fail('Η πρόσκληση δε βρέθηκε.', 404);
-      if (inv.send_error) return { status: 'failed', detail: inv.send_error };
-      if (!inv.resend_id) return { status: 'unknown' };
-      const r = await fetch(`https://api.resend.com/emails/${encodeURIComponent(inv.resend_id)}`, { headers: { authorization: `Bearer ${Deno.env.get('RESEND_API_KEY')}` } });
-      if (!r.ok) return { status: 'unknown' };
-      const j = await r.json();
-      return { status: j.last_event || 'unknown' };
     }
     case 'peek': {
       const inv = await byToken(a.token);
