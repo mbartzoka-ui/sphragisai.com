@@ -1,6 +1,7 @@
 // Data layer on Supabase. Every rule about who sees what lives in the
 // database (supabase/schema.sql, row level security); this file only asks.
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.120.1';
+// supabase-js 2.120.1 (MIT), served from this site: vendor/, loaded in index.html.
+const { createClient } = window.supabase;
 
 export function supabaseStore(cfg) {
   const sb = createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, {
