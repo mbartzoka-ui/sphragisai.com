@@ -12,7 +12,11 @@ MCP over HTTP (JSON responses), no dependencies.
 - Anything a client would see needs `confirm: true`, which Claude sends only
   after Maria approves that exact action: a message in the client channel,
   a task made client-visible, changing a request, inviting a client. Without
-  it the tool changes nothing and returns a preview.
+  it the tool changes nothing and returns a preview. This also covers any
+  edit to a task the client already sees, and edits to the name, client,
+  description or status of a project that has client members.
+- `confirm` is sent by Claude itself, so it is a guard, not a lock. In
+  claude.ai, keep the write tools of this connector on "ask before use".
 - No delete tools.
 - Endpoint is `/mcp/<MCP_PATH_TOKEN>`; every other path returns 404. Treat
   the full URL as a secret. To revoke: set a new `MCP_PATH_TOKEN`, or remove
@@ -35,7 +39,8 @@ read_channel, post_message, invite_client.
    npx wrangler secret put AGENT_PASSWORD      # paste the password from step 1
    npx wrangler secret put MCP_PATH_TOKEN      # a long random string
    ```
-4. claude.ai → Settings → Connectors → Add custom connector:
+4. Keep the connector URL out of synced folders (e.g. not in Google Drive).
+   claude.ai → Settings → Connectors → Add custom connector:
    `https://sphragis-portal-mcp.<account>.workers.dev/mcp/<MCP_PATH_TOKEN>`
 
 ## Test

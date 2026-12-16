@@ -27,3 +27,4 @@ console.log('invite no confirm', (await tc('invite_client', { project: '42001', 
 console.log('notif', (await w.fetch(new Request('https://h/mcp/tok123', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }) }), env)).status);
 console.log('minutes', parseMinutes('1.5h'), parseMinutes(90), parseMinutes('45m'), parseMinutes('2'));
 console.log('writes', calls.filter(c => c[0] !== 'GET' && !c[1].includes('auth')).map(c => c[1].split('/rest/v1/')[1]));
+// client-visible task edits and project edits with members need confirm

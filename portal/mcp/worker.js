@@ -151,12 +151,16 @@ const TOOLS = [
   },
   {
     name: 'update_project',
-    description: 'Αλλαγή ονόματος, πελάτη, περιγραφής, κατάστασης ή χρέωσης ανά ώρα ενός έργου.',
-    inputSchema: S({ project: PROJECT, name: str(''), client_name: str(''), description: str(''), status: { type: 'string', enum: ['active', 'paused', 'done'] }, hourly_rate: { type: 'number' } }, ['project']),
+    description: 'Αλλαγή ονόματος, πελάτη, περιγραφής, κατάστασης ή χρέωσης ανά ώρα ενός έργου. Αν το έργο έχει πελάτη με πρόσβαση, ό,τι βλέπει ο πελάτης θέλει confirm.',
+    inputSchema: S({ project: PROJECT, name: str(''), client_name: str(''), description: str(''), status: { type: 'string', enum: ['active', 'paused', 'done'] }, hourly_rate: { type: 'number' }, confirm: CONFIRM }, ['project']),
     async run(env, a) {
       const p = await findProject(env, a.project);
       const row = {};
       for (const k of ['name', 'client_name', 'description', 'status', 'hourly_rate']) if (a[k] !== undefined) row[k] = a[k];
+      const members = await get(env, `project_members?project_id=eq.${p.id}&select=email`);
+      const seen = ['name', 'client_name', 'description', 'status'].some((k) => k in row);
+      if (members.length && seen && a.confirm !== true)
+        return { needs_confirmation: true, note: CLIENT_VISIBLE_NOTE, project: p.name, client_sees_changes: row };
       return { updated: await patch(env, 'projects', `id=eq.${p.id}`, row) };
     },
   },
@@ -183,14 +187,17 @@ const TOOLS = [
   },
   {
     name: 'update_task',
-    description: 'Αλλαγή task: τίτλος, περιγραφή, λίστα, προθεσμία, ολοκλήρωση, χρεώσιμο, ορατότητα. Ορατότητα "client" θέλει confirm.',
+    description: 'Αλλαγή task: τίτλος, περιγραφή, λίστα, προθεσμία, ολοκλήρωση, χρεώσιμο, ορατότητα. Κάθε αλλαγή σε task που βλέπει ο πελάτης, ή που γίνεται ορατό στον πελάτη, θέλει confirm.',
     inputSchema: S({ project: PROJECT, task: str('Αριθμός (#3) ή id'), title: str(''), description: str(''), list: str(''), due_date: str('YYYY-MM-DD ή κενό'),
       done: bool(''), billable: bool(''), visibility: { type: 'string', enum: ['internal', 'client'] }, confirm: CONFIRM }, ['task']),
     async run(env, a) {
       const p = a.project ? await findProject(env, a.project) : null;
       const t = await findTask(env, p, a.task);
-      if (a.visibility === 'client' && t.visibility !== 'client' && a.confirm !== true)
-        return { needs_confirmation: true, note: CLIENT_VISIBLE_NOTE, task: `#${t.number} ${t.title}`, change: 'θα το βλέπει ο πελάτης, μαζί με τη συζήτησή του' };
+      const becomesVisible = a.visibility === 'client' && t.visibility !== 'client';
+      const alreadyVisible = t.visibility === 'client';
+      if ((becomesVisible || alreadyVisible) && a.confirm !== true)
+        return { needs_confirmation: true, note: CLIENT_VISIBLE_NOTE, task: `#${t.number} ${t.title}`,
+          change: becomesVisible ? 'θα το βλέπει ο πελάτης, μαζί με τη συζήτησή του' : 'ο πελάτης βλέπει ήδη αυτό το task και θα δει την αλλαγή' };
       const row = {};
       for (const k of ['title', 'description', 'billable', 'visibility']) if (a[k] !== undefined) row[k] = a[k];
       if (a.due_date !== undefined) row.due_date = a.due_date || null;
