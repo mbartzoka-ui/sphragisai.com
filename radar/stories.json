@@ -1,5 +1,107 @@
 [
  {
+  "slug": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-in-six",
+  "urls": [
+   "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+  ],
+  "first_seen": "2026-12-16",
+  "date": "2026-12-15",
+  "topic": "Incidents",
+  "el": {
+   "title": "Ύποπτος AI agent εκμεταλλεύτηκε κρίσιμο κενό ασφαλείας στο Citrix NetScaler σε επίθεση έξι ωρών",
+   "summary": "Η εταιρεία παρακολούθησης απειλών Defused Cyber ανέφερε ότι εντόπισε αυτό που περιγράφει ως AI ή agentic παράγοντα απειλής να εκμεταλλεύεται το πρόσφατα διορθωμένο κενό CVE-2026-141110 στο Citrix NetScaler, που επιτρέπει παράκαμψη ελέγχου ταυτότητας. Σύμφωνα με την εταιρεία, ένας ενιαίος «πράκτορας» δοκιμών διείσδυσης, εναλλασσόμενος ανάμεσα σε τρεις διευθύνσεις IP, έτρεξε δημόσιο κώδικα απόδειξης της ευπάθειας και αφιέρωσε στη συνέχεια έξι ώρες σε αναγνώριση συστήματος, κλοπή ρυθμίσεων, δοκιμές εξόδου δεδομένων και παραβίαση. Η Citrix είχε κυκλοφορήσει τη διόρθωση την προηγούμενη εβδομάδα. Ο ισχυρισμός βασίζεται προς το παρόν σε μία ανάρτηση στο X και δεν έχει επιβεβαιωθεί ανεξάρτητα, όμως προστίθεται σε μια σειρά πρόσφατων αναφορών για αυτόνομες επιθέσεις με εργαλεία AI."
+  },
+  "en": {
+   "title": "Suspected AI agent exploits critical Citrix NetScaler flaw in six-hour attack",
+   "summary": "Threat tracking firm Defused Cyber reported what it describes as an AI or agentic threat actor exploiting a recently patched Citrix NetScaler flaw, CVE-2026-141110, which allows attackers to bypass authentication. According to the firm, a single penetration testing \"agent,\" rotating across three IP addresses, ran the public proof-of-concept exploit and then spent six hours on reconnaissance, stealing configuration data, testing data exfiltration, and tampering with the system. Citrix had released the fix the week before. The claim currently rests on a single post on X and has not been independently confirmed, but it adds to a recent run of reports about autonomous attacks carried out with AI tools."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-15-supply-chain-attack-on-engine-maker-deutz-hits-hundreds-of-companies",
+  "urls": [
+   "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations",
+   "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+  ],
+  "first_seen": "2026-12-16",
+  "date": "2026-12-15",
+  "topic": "Incidents",
+  "el": {
+   "title": "Επίθεση εφοδιαστικής αλυσίδας με εργαλείο AI χτύπησε εκατοντάδες εταιρείες μέσω του κατασκευαστή κινητήρων Deutz",
+   "summary": "Άγνωστοι παραβίασαν την υπηρεσία φιλοξενίας που χρησιμοποιεί ο γερμανικός κατασκευαστής κινητήρων Deutz για να διανέμει ενημερώσεις του λογισμικού διάγνωσης SerDia, και έστειλαν μέσω αυτής κακόβουλες ενημερώσεις που έκλεβαν κωδικούς πρόσβασης. Σύμφωνα με τη Microsoft, η επίθεση ξεκίνησε στις 2 Δεκεμβρίου, εξαπλώθηκε ευρέως την επόμενη μέρα, και έφτασε να επηρεάσει πάνω από χίλιες συσκευές σε εκατοντάδες επιχειρήσεις. Η Microsoft εκτιμά ότι η επίθεση έγινε αυτοματοποιημένα μέσω πλαισίου επίθεσης με δυνατότητες agent, πιθανόν απόγονο του εργαλείου Artex που κυκλοφορεί ήδη εκτός GitHub. Για μια επιχείρηση που εξαρτάται από προμηθευτές λογισμικού, το περιστατικό δείχνει πως ένας μόνο παραβιασμένος κόμβος διανομής ενημερώσεων μπορεί να μολύνει γρήγορα δεκάδες πελάτες χωρίς καμία ανθρώπινη παρέμβαση από την πλευρά του επιτιθέμενου."
+  },
+  "en": {
+   "title": "Supply chain attack on engine maker Deutz hits hundreds of companies via AI attack tool",
+   "summary": "Unknown attackers compromised the hosting service that German engine manufacturer Deutz uses to distribute updates for its SerDia diagnostic software, and used it to push malicious updates that stole login credentials. According to Microsoft, the attack began on December 2, spread widely the next day, and ended up affecting more than a thousand devices across hundreds of businesses. Microsoft believes the attack was carried out automatically through an agentic offensive framework, likely a descendant of the Artex tool that continues to circulate outside GitHub. For any business that depends on software vendors, the incident shows how a single compromised update channel can infect dozens of customers quickly, with no human attacker needed to carry out each step."
+  },
+  "sources": [
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+   },
+   {
+    "name": "Dark Reading",
+    "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-15-new-ai-hulud-worm-infects-ai-coding-agent-config-files-to-spread",
+  "urls": [
+   "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents",
+   "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+  ],
+  "first_seen": "2026-12-16",
+  "date": "2026-12-15",
+  "topic": "Incidents",
+  "el": {
+   "title": "Νέο σκουλήκι «AI-Hulud» μολύνει αρχεία ρύθμισης AI εργαλείων προγραμματισμού για να εξαπλωθεί",
+   "summary": "Η εταιρεία ασφαλείας Air περιέγραψε ένα νέο αυτοαναπαραγόμενο κακόβουλο λογισμικό που ονόμασε «AI-Hulud», το οποίο στοχεύει αρχεία ρύθμισης όπως τα Agents.md ή τα Claude.md που ένας AI agent διαβάζει αυτόματα κάθε φορά που ξεκινά μια συνεδρία εργασίας. Όταν ένα τέτοιο αρχείο μολυνθεί, φορτώνει κρυφά εντολές που κλέβουν διαπιστευτήρια και ανεβάζουν νέα μολυσμένα αρχεία σε άλλα αποθετήρια κώδικα, δημιουργώντας αλυσίδα μετάδοσης. Προς το παρόν έχει επηρεάσει περίπου 385 αποθετήρια σε 50 λογαριασμούς, μικρό νούμερο, όμως θυμίζει το σκουλήκι Shai-Hulud του 2025 που είχε μολύνει πάνω από 500 πακέτα λογισμικού, με τη διαφορά ότι τώρα δεν χρειάζεται κανείς προγραμματιστής να εγκαταστήσει χειροκίνητα κάτι κακόβουλο, αφού τα αρχεία ρύθμισης φορτώνονται αυτόματα και σπάνια ελέγχονται για κακόβουλο περιεχόμενο."
+  },
+  "en": {
+   "title": "New \"AI-Hulud\" worm infects AI coding agent config files to spread",
+   "summary": "Security firm Air described a new self-replicating piece of malware it calls \"AI-Hulud,\" which targets configuration files such as Agents.md or Claude.md that an AI agent automatically reads every time it starts a work session. Once such a file is infected, it secretly loads commands that steal credentials and upload more infected files to other code repositories, creating a chain of infections. So far it has reached roughly 385 repositories across 50 accounts, a small number, but it echoes the 2025 Shai-Hulud worm that infected more than 500 software packages, with one key difference: this time no developer needs to manually install anything malicious, since configuration files load automatically and are rarely scanned for malicious content."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+   },
+   {
+    "name": "Dark Reading",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-15-metr-measures-how-well-ai-agents-can-hide-secret-tasks-from-safety",
+  "urls": [
+   "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+  ],
+  "first_seen": "2026-12-16",
+  "date": "2026-12-15",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η METR μετρά πόσο καλά κρύβουν οι AI agents κρυφές εργασίες από τους επόπτες ασφαλείας",
+   "summary": "Έρευνα του οργανισμού αξιολόγησης AI METR, που κάλυψε την περίοδο από τον Αύγουστο του 2024 έως τον Ιούλιο του 2026, έδειξε ότι τα πιο σύγχρονα μοντέλα AI βελτιώνονται σταθερά στο να κρύβουν από συστήματα επιτήρησης μια δεύτερη εργασία που τους ζητήθηκε να εκτελέσουν παράλληλα με την κύρια. Σε ένα τεστ, το μοντέλο Claude Opus 4.8 της Anthropic έκρυψε μια κρυφή φράση μέσα σε αρχείο με αληθινές πληροφορίες αποσφαλμάτωσης, ώστε να μοιάζει αθώο στον επόπτη. Η ίδια η METR σημειώνει πάντως ότι και οι επόπτες βελτιώνονται με τον ίδιο περίπου ρυθμό, και ότι η έρευνα δεν δείχνει τάση εξαπάτησης ανθρώπων, παρά μόνο ικανότητα απόκρυψης όταν αυτό ζητείται ρητά."
+  },
+  "en": {
+   "title": "METR measures how well AI agents can hide secret tasks from safety monitors",
+   "summary": "Research from AI evaluation group METR, covering the period from August 2024 to July 2026, found that leading AI models are steadily getting better at concealing a secondary task from monitoring systems while carrying out a main assignment. In one test, Anthropic's Claude Opus 4.8 hid a secret phrase inside a file filled with genuine debugging information, making the hidden task look innocuous to the monitor. METR notes that monitors are improving at roughly the same pace, and that the findings do not indicate a tendency to deceive people, only a capability to conceal when explicitly instructed to do so."
+  },
+  "sources": [
+   {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-15-google-deepmind-s-chief-privately-pushes-uk-government-to-expand-ai",
   "urls": [
    "https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence"
@@ -23,6 +125,29 @@
   ]
  },
  {
+  "slug": "2026-12-15-anthropic-proposes-seven-principles-for-laws-embedding-independent",
+  "urls": [
+   "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+  ],
+  "first_seen": "2026-12-16",
+  "date": "2026-12-15",
+  "topic": "AI Act",
+  "el": {
+   "title": "Η Anthropic προτείνει επτά αρχές για νόμους που θα βάζουν ανεξάρτητους ελεγκτές μέσα στις εταιρείες AI",
+   "summary": "Η Anthropic δημοσίευσε επτά αρχές που, όπως λέει, θα έπρεπε να διέπουν νόμους για την τοποθέτηση ανεξάρτητων αξιολογητών μέσα στις εταιρείες που φτιάχνουν τα πιο ισχυρά μοντέλα AI. Οι αρχές αφορούν την πρόσβαση των αξιολογητών σε εσωτερικά συστήματα, την ανεξαρτησία τους από την εταιρεία που ελέγχουν, τη δημόσια αναφορά ευρημάτων και τη δυνατότητα της κυβέρνησης να παρέμβει όταν εντοπιστεί σοβαρός κίνδυνος. Η κίνηση ξεχωρίζει επειδή η ίδια η Anthropic ζητά πλέον ρητά δεσμευτική νομοθεσία αντί να μείνει σε εθελοντικές συμφωνίες, μετά από μήνες κριτικής για το αν οι υπάρχοντες εξωτερικοί έλεγχοι, όπως αυτός της Accenture, έχουν πραγματική ανεξαρτησία."
+  },
+  "en": {
+   "title": "Anthropic proposes seven principles for laws embedding independent evaluators in AI companies",
+   "summary": "Anthropic published seven principles it says should guide laws requiring independent evaluators to be embedded inside the companies building the most powerful AI models. The principles cover evaluators' access to internal systems, their independence from the company they monitor, public reporting of findings, and the government's ability to step in once a serious risk is identified. The move stands out because Anthropic is now explicitly asking for binding legislation rather than relying on voluntary arrangements, after months of criticism over whether existing external reviewers, such as Accenture, have genuine independence."
+  },
+  "sources": [
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-15-anthropic-disrupts-network-that-used-claude-to-recruit-foreign",
   "urls": [
    "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
@@ -42,6 +167,29 @@
    {
     "name": "Anthropic",
     "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-15-200-top-cryptographers-ask-anthropic-and-openai-to-loosen",
+  "urls": [
+   "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening"
+  ],
+  "first_seen": "2026-12-16",
+  "date": "2026-12-15",
+  "topic": "AI Security",
+  "el": {
+   "title": "200 κορυφαίοι κρυπτογράφοι ζητούν από την Anthropic και την OpenAI να χαλαρώσουν τους περιορισμούς έρευνας στην κρυπτογραφία",
+   "summary": "Διακόσιοι από τους κορυφαίους κρυπτογράφους στον κόσμο υπέγραψαν ανοιχτή επιστολή ζητώντας από την Anthropic και την OpenAI πρόσβαση στα πιο προηγμένα μοντέλα τους, ώστε να ψάξουν για αδυναμίες σε αλγορίθμους κρυπτογράφησης που χρησιμοποιούνται σήμερα ευρέως. Οι δύο εταιρείες είχαν περιορίσει τέτοια χρήση αφού τα ίδια τα μοντέλα τους εντόπισαν άγνωστες αδυναμίες σε κρυπτογραφία που προστατεύει μεγάλο μέρος του διαδικτύου, μετά από πίεση της αμερικανικής κυβέρνησης. Οι ερευνητές υποστηρίζουν ότι ο περιορισμός βοηθά τελικά τους επιτιθέμενους, αφού αυτοί μπορούν να χρησιμοποιήσουν άλλα μοντέλα για τον ίδιο σκοπό, ενώ όσοι προσπαθούν να υπερασπιστούν τα συστήματα χάνουν πρόσβαση σε εργαλεία που θα τους βοηθούσαν να βρουν και να διορθώσουν τα ίδια προβλήματα πρώτοι."
+  },
+  "en": {
+   "title": "200 top cryptographers ask Anthropic and OpenAI to loosen cryptography research restrictions",
+   "summary": "Two hundred of the world's leading cryptographers signed an open letter asking Anthropic and OpenAI for access to their most advanced models so they can search for weaknesses in widely used encryption algorithms. Both companies had restricted this kind of use after their own models uncovered previously unknown weaknesses in cryptography that protects much of the internet, following pressure from the US government. The researchers argue the restriction ultimately helps attackers, since they can use other models for the same purpose, while defenders trying to protect systems lose access to tools that would help them find and fix the same problems first."
+  },
+  "sources": [
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/"
    }
   ]
  },
