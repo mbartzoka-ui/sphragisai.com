@@ -15,7 +15,7 @@ export function supabaseStore(cfg) {
   const invite = async (body) => {
     const { data, error } = await sb.functions.invoke('portal-invite', { body });
     if (!error) return data;
-    let msg = error.message;
+    let msg = /Failed to send a request/i.test(error.message) ? 'Η υπηρεσία προσκλήσεων δεν είναι ακόμη ενεργή. Δε στάλθηκε τίποτα.' : error.message;
     try { msg = (await error.context.json()).error || msg; } catch { /* keep generic message */ }
     throw new Error(msg);
   };
@@ -70,10 +70,11 @@ export function supabaseStore(cfg) {
     async removeMember(pid, email) { ok(await sb.from('project_members').delete().eq('project_id', pid).eq('email', email)); },
 
     // invitations: sent and accepted through the portal-invite Edge Function
-    async listInvites(pid) { return ok(await sb.from('invitations').select('id,email,name,sent_at,expires_at,accepted_at,revoked_at').eq('project_id', pid).order('sent_at', { ascending: false })); },
+    async listInvites(pid) { return ok(await sb.from('invitations').select('id,email,name,subject,body,sent_at,expires_at,accepted_at,revoked_at,send_error').eq('project_id', pid).order('sent_at', { ascending: false })); },
     async sendInvite(inv) { return invite({ action: 'send', ...inv }); },
     async resendInvite(id) { return invite({ action: 'resend', id }); },
     async revokeInvite(id) { return invite({ action: 'revoke', id }); },
+    async inviteStatus(id) { return invite({ action: 'status', id }); },
     async peekInvite(token) { return invite({ action: 'peek', token }); },
     async acceptInvite(token) {
       const r = await invite({ action: 'accept', token });

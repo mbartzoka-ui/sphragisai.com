@@ -283,7 +283,9 @@ create table if not exists public.invitations (
   sent_at timestamptz not null default now(),
   expires_at timestamptz not null,
   accepted_at timestamptz,
-  revoked_at timestamptz
+  revoked_at timestamptz,
+  send_error text,          -- set when the mail provider refused the message
+  resend_id text            -- the provider's id, to look up delivery
 );
 create index if not exists invitations_project on public.invitations(project_id);
 alter table public.invitations enable row level security;

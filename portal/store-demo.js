@@ -111,6 +111,7 @@ export function demoStore() {
       save(); return { sent: email, demo_link: location.pathname + '#/invite/' + token };
     },
     async resendInvite(id) { needStaff(); const i = db.invites.find((x) => x.id === id); i.token = uid() + uid(); i.revoked_at = null; i.sent_at = iso(new Date()); save(); return { sent: i.email, demo_link: location.pathname + '#/invite/' + i.token }; },
+    async inviteStatus() { return { status: 'delivered' }; },
     async revokeInvite(id) { needStaff(); const i = db.invites.find((x) => x.id === id); if (!i.accepted_at) i.revoked_at = iso(new Date()); save(); },
     async peekInvite(token) {
       const i = (db.invites || []).find((x) => x.token === token); if (!i) throw new Error('Η πρόσκληση δε βρέθηκε.');

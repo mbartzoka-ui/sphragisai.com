@@ -619,10 +619,16 @@ async function tabSettings(pc, p) {
       <p class="muted" style="margin:0 0 12px;font-size:13px">Ο πελάτης μπαίνει με πρόσκληση από εδώ, χωρίς κωδικό, και βλέπει μόνο αυτό το έργο: τα tasks που σημειώνετε «Βλέπει ο πελάτης», τη συζήτηση και τα αρχεία. Δε βλέπει εσωτερικά tasks, εσωτερικές σημειώσεις ή χρόνο.</p>
       ${members.length ? `<table class="t" style="margin-bottom:12px"><tbody>${members.map((m) => `<tr><td><b>${esc(m.name || '')}</b> <span class="muted">${esc(m.email)}</span></td><td class="muted">από ${esc(fmtDate(m.invited_at))}</td>
         <td class="r"><button class="btn ghost sm rmm" data-email="${esc(m.email)}">Αφαίρεση</button></td></tr>`).join('')}</tbody></table>` : ''}
-      ${invites.filter((i) => !i.accepted_at).length ? `<table class="t" style="margin-bottom:12px"><tbody>${invites.filter((i) => !i.accepted_at).map((i) => {
-        const st = i.revoked_at ? 'Ακυρώθηκε' : new Date(i.expires_at) < new Date() ? 'Έληξε' : `Στάλθηκε ${fmtDate(i.sent_at)}, περιμένει αποδοχή`;
-        return `<tr><td><b>${esc(i.name || '')}</b> <span class="muted">${esc(i.email)}</span></td><td class="muted">${esc(st)}</td>
-          <td class="r" style="white-space:nowrap"><button class="btn ghost sm rsi" data-id="${esc(i.id)}">Ξαναστείλε</button>${i.revoked_at ? '' : ` <button class="btn ghost sm rvi" data-id="${esc(i.id)}">Ακύρωση</button>`}</td></tr>`;
+      ${invites.length ? `<div class="label" style="margin:4px 0 6px">Ιστορικό προσκλήσεων</div>
+      <table class="t" style="margin-bottom:12px"><tbody>${invites.map((i) => {
+        const st = i.accepted_at ? `Αποδέχτηκε ${fmtDate(i.accepted_at)}` : i.send_error ? 'Απέτυχε η αποστολή' : i.revoked_at ? 'Ακυρώθηκε'
+          : new Date(i.expires_at) < new Date() ? 'Έληξε' : 'Περιμένει αποδοχή';
+        const open = !i.accepted_at;
+        return `<tr><td><b>${esc(i.name || '')}</b> <span class="muted">${esc(i.email)}</span>
+            <details style="margin-top:4px"><summary class="muted" style="cursor:pointer;font-size:12.5px">${esc(i.subject || 'Κείμενο')}</summary>
+            <div style="white-space:pre-wrap;font-size:13px;margin-top:6px;padding:10px;background:var(--soft);border-radius:8px">${esc(i.body || '')}</div></details></td>
+          <td class="muted" style="white-space:nowrap">Στάλθηκε ${esc(fmtWhen(i.sent_at))}<br><span class="${i.send_error ? 'late' : ''}">${esc(st)}</span></td>
+          <td class="r" style="white-space:nowrap"><button class="btn ghost sm dli" data-id="${esc(i.id)}">Παράδοση;</button>${open ? ` <button class="btn ghost sm rsi" data-id="${esc(i.id)}">Ξαναστείλε</button>` : ''}${open && !i.revoked_at && !i.send_error ? ` <button class="btn ghost sm rvi" data-id="${esc(i.id)}">Ακύρωση</button>` : ''}</td></tr>`;
       }).join('')}</tbody></table>` : ''}
       <form id="invf" style="display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:14px">
         <div class="label">Νέα πρόσκληση</div>
@@ -669,6 +675,10 @@ async function tabSettings(pc, p) {
     btn.disabled = false;
   };
   $$('.rsi', pc).forEach((b) => (b.onclick = async () => { await guard(async () => { const r = await store.resendInvite(b.dataset.id); toast(`Στάλθηκε ξανά στο ${r.sent}.`); render(); }); }));
+  const delivery = { delivered: 'Παραδόθηκε στον παραλήπτη.', sent: 'Στάλθηκε, δεν έχει επιβεβαιωθεί ακόμη η παράδοση.', queued: 'Σε αναμονή αποστολής.', scheduled: 'Σε αναμονή αποστολής.',
+    opened: 'Παραδόθηκε και ανοίχτηκε.', clicked: 'Παραδόθηκε και πατήθηκε ο σύνδεσμος.', bounced: 'Επέστρεψε: η διεύθυνση δεν το δέχτηκε.', complained: 'Σημειώθηκε ως ανεπιθύμητο.',
+    delivery_delayed: 'Καθυστέρηση στην παράδοση.', failed: 'Απέτυχε η αποστολή.', unknown: 'Δεν υπάρχει ακόμη πληροφορία παράδοσης.' };
+  $$('.dli', pc).forEach((b) => (b.onclick = async () => { await guard(async () => { const r = await store.inviteStatus(b.dataset.id); toast(delivery[r.status] || r.status); }); }));
   $$('.rvi', pc).forEach((b) => (b.onclick = async () => { if (confirm('Ακύρωση της πρόσκλησης; Ο σύνδεσμος θα σταματήσει να ισχύει.')) { await guard(() => store.revokeInvite(b.dataset.id)); render(); } }));  $('#delp', pc).onclick = async () => {
     if (prompt(`Για διαγραφή γράψτε το όνομα του έργου: ${p.name}`) !== p.name) return;
     await guard(async () => { await store.deleteProject(p.id); projects = await store.listProjects(); location.hash = '#/projects'; });
