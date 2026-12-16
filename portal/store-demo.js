@@ -101,6 +101,28 @@ export function demoStore() {
     },
     async removeMember(pid, email) { needStaff(); db.members = db.members.filter((m) => !(m.project_id === pid && m.email === email)); save(); },
 
+    // invitations: in the demo nothing is emailed; the link is shown instead
+    async listInvites(pid) { needStaff(); return clone((db.invites || []).filter((i) => i.project_id === pid).map(({ token, ...i }) => i)); },
+    async sendInvite({ project_id, email, name, subject, body }) {
+      needStaff(); email = email.toLowerCase().trim(); db.invites ||= [];
+      db.invites.forEach((i) => { if (i.project_id === project_id && i.email === email && !i.accepted_at) i.revoked_at ||= iso(new Date()); });
+      const token = uid() + uid();
+      db.invites.unshift({ id: uid(), token, project_id, email, name, subject, body, sent_at: iso(new Date()), expires_at: iso(new Date(Date.now() + 14 * 864e5)), accepted_at: null, revoked_at: null });
+      save(); return { sent: email, demo_link: location.pathname + '#/invite/' + token };
+    },
+    async resendInvite(id) { needStaff(); const i = db.invites.find((x) => x.id === id); i.token = uid() + uid(); i.revoked_at = null; i.sent_at = iso(new Date()); save(); return { sent: i.email, demo_link: location.pathname + '#/invite/' + i.token }; },
+    async revokeInvite(id) { needStaff(); const i = db.invites.find((x) => x.id === id); if (!i.accepted_at) i.revoked_at = iso(new Date()); save(); },
+    async peekInvite(token) {
+      const i = (db.invites || []).find((x) => x.token === token); if (!i) throw new Error('Η πρόσκληση δε βρέθηκε.');
+      const state = i.revoked_at ? 'revoked' : i.accepted_at ? 'accepted' : 'pending';
+      return { state, project: pname(i.project_id)?.name || '', name: i.name, email: i.email, expires_at: i.expires_at };
+    },
+    async acceptInvite(token) {
+      const i = (db.invites || []).find((x) => x.token === token); if (!i || i.revoked_at) throw new Error('Η πρόσκληση ακυρώθηκε.');
+      if (!i.accepted_at) { i.accepted_at = iso(new Date()); if (!db.members.some((m) => m.project_id === i.project_id && m.email === i.email)) db.members.push({ project_id: i.project_id, email: i.email, name: i.name, invited_at: iso(new Date()) }); save(); }
+      return { accepted: true, email: i.email, project_id: i.project_id };
+    },
+
     async listLists(pid) { return canProject(pid) ? clone(db.lists.filter((l) => l.project_id === pid).sort((a, b) => a.position - b.position)) : []; },
     async saveList(l) { needStaff(); if (l.id) Object.assign(db.lists.find((x) => x.id === l.id), l); else db.lists.push((l = { id: uid(), ...l })); save(); return clone(l); },
     async deleteList(id) { needStaff(); db.lists = db.lists.filter((l) => l.id !== id); db.tasks.forEach((t) => { if (t.list_id === id) t.list_id = null; }); save(); },

@@ -23,8 +23,14 @@ create table if not exists public.projects (
   client_name text not null default '',
   description text not null default '',
   status text not null default 'active' check (status in ('active','paused','done')),
-  hourly_rate numeric(10,2),
   created_at timestamptz not null default now()
+);
+
+-- Hourly rate lives apart from projects: clients can read their project's
+-- row, so anything they must not see cannot be a column there.
+create table if not exists public.project_rates (
+  project_id uuid primary key references public.projects(id) on delete cascade,
+  hourly_rate numeric(10,2) not null check (hourly_rate >= 0)
 );
 
 create table if not exists public.project_members (
@@ -177,6 +183,7 @@ create trigger members_lower before insert or update on public.project_members
 alter table public.staff enable row level security;
 alter table public.projects enable row level security;
 alter table public.project_members enable row level security;
+alter table public.project_rates enable row level security;
 alter table public.task_lists enable row level security;
 alter table public.tasks enable row level security;
 alter table public.messages enable row level security;
@@ -192,6 +199,10 @@ create policy projects_read on public.projects for select to authenticated
   using (public.is_staff() or public.is_member(id));
 drop policy if exists projects_write on public.projects;
 create policy projects_write on public.projects for all to authenticated
+  using (public.is_staff()) with check (public.is_staff());
+
+drop policy if exists rates_staff on public.project_rates;
+create policy rates_staff on public.project_rates for all to authenticated
   using (public.is_staff()) with check (public.is_staff());
 
 drop policy if exists members_read on public.project_members;
@@ -256,3 +267,34 @@ grant select, insert, update, delete on all tables in schema public to authentic
 revoke execute on all functions in schema public from anon, public;
 grant execute on function public.current_email(), public.is_staff(), public.is_member(uuid),
   public.task_visible_to_client(uuid) to authenticated;
+
+-- Client invitations. Written only by the portal-invite Edge Function
+-- (secret key); staff can read them to see who was invited and when.
+create table if not exists public.invitations (
+  id uuid primary key default gen_random_uuid(),
+  project_id uuid not null references public.projects(id) on delete cascade,
+  email text not null check (email = lower(email) and email like '%_@_%'),
+  name text not null default '',
+  subject text not null default '',
+  body text not null,
+  token_hash text not null unique,
+  invited_by text not null,
+  created_at timestamptz not null default now(),
+  sent_at timestamptz not null default now(),
+  expires_at timestamptz not null,
+  accepted_at timestamptz,
+  revoked_at timestamptz
+);
+create index if not exists invitations_project on public.invitations(project_id);
+alter table public.invitations enable row level security;
+drop policy if exists invitations_staff_read on public.invitations;
+create policy invitations_staff_read on public.invitations for select to authenticated
+  using (public.is_staff());
+revoke all on public.invitations from anon, authenticated;
+grant select on public.invitations to authenticated;
+-- The Edge Function uses the secret key (role service_role): it bypasses row
+-- level security but still needs table privileges.
+grant usage on schema public to service_role;
+grant select, insert, update on public.invitations to service_role;
+grant select on public.projects, public.staff to service_role;
+grant select, insert, update on public.project_members to service_role;

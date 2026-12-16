@@ -7,8 +7,18 @@ export function supabaseStore(cfg) {
   const sb = createClient(cfg.supabaseUrl, cfg.supabaseAnonKey, {
     auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: 'pkce' },
   });
+  // Until migrate-002-rates.sql has run, project_rates does not exist: read without it.
+  const withRates = async (q) => { const r = await q('*, project_rates(hourly_rate)'); return r.error ? q('*') : r; };
+  const withRate = ({ project_rates: r, ...p }) => ({ ...p, hourly_rate: (Array.isArray(r) ? r[0] : r)?.hourly_rate ?? null });
   const ok = ({ data, error }) => { if (error) throw new Error(error.message); return data; };
   let me = null;
+  const invite = async (body) => {
+    const { data, error } = await sb.functions.invoke('portal-invite', { body });
+    if (!error) return data;
+    let msg = error.message;
+    try { msg = (await error.context.json()).error || msg; } catch { /* keep generic message */ }
+    throw new Error(msg);
+  };
 
   return {
     demo: false,
@@ -28,16 +38,29 @@ export function supabaseStore(cfg) {
     async signOut() { await sb.auth.signOut(); me = null; },
 
     // projects
-    async listProjects() { return ok(await sb.from('projects').select('*').order('created_at', { ascending: false })); },
-    async getProject(id) { return ok(await sb.from('projects').select('*').eq('id', id).maybeSingle()); },
-    async saveProject(p) {
-      if (p.id) return ok(await sb.from('projects').update(p).eq('id', p.id).select().single());
-      const proj = ok(await sb.from('projects').insert(p).select().single());
-      await sb.from('task_lists').insert([
-        { project_id: proj.id, name: 'Προς υλοποίηση', position: 0 },
-        { project_id: proj.id, name: 'Σε εξέλιξη', position: 1 },
-      ]);
-      return proj;
+    // The hourly rate sits in project_rates, which only staff can read.
+    async listProjects() {
+      return ok(await withRates((sel) => sb.from('projects').select(sel).order('created_at', { ascending: false }))).map(withRate);
+    },
+    async getProject(id) {
+      const p = ok(await withRates((sel) => sb.from('projects').select(sel).eq('id', id).maybeSingle()));
+      return p && withRate(p);
+    },
+    async saveProject(input) {
+      const { hourly_rate, ...p } = input;
+      let proj;
+      if (p.id) proj = ok(await sb.from('projects').update(p).eq('id', p.id).select().single());
+      else {
+        proj = ok(await sb.from('projects').insert(p).select().single());
+        await sb.from('task_lists').insert([
+          { project_id: proj.id, name: 'Προς υλοποίηση', position: 0 },
+          { project_id: proj.id, name: 'Σε εξέλιξη', position: 1 },
+        ]);
+      }
+      if (hourly_rate === undefined) return proj;
+      if (hourly_rate === null) ok(await sb.from('project_rates').delete().eq('project_id', proj.id));
+      else ok(await sb.from('project_rates').upsert({ project_id: proj.id, hourly_rate }));
+      return { ...proj, hourly_rate };
     },
     async deleteProject(id) { ok(await sb.from('projects').delete().eq('id', id)); },
 
@@ -45,6 +68,18 @@ export function supabaseStore(cfg) {
     async listMembers(pid) { return ok(await sb.from('project_members').select('*').eq('project_id', pid).order('invited_at')); },
     async addMember(pid, email, name) { ok(await sb.from('project_members').insert({ project_id: pid, email: email.toLowerCase().trim(), name })); },
     async removeMember(pid, email) { ok(await sb.from('project_members').delete().eq('project_id', pid).eq('email', email)); },
+
+    // invitations: sent and accepted through the portal-invite Edge Function
+    async listInvites(pid) { return ok(await sb.from('invitations').select('id,email,name,sent_at,expires_at,accepted_at,revoked_at').eq('project_id', pid).order('sent_at', { ascending: false })); },
+    async sendInvite(inv) { return invite({ action: 'send', ...inv }); },
+    async resendInvite(id) { return invite({ action: 'resend', id }); },
+    async revokeInvite(id) { return invite({ action: 'revoke', id }); },
+    async peekInvite(token) { return invite({ action: 'peek', token }); },
+    async acceptInvite(token) {
+      const r = await invite({ action: 'accept', token });
+      if (r.token_hash) ok(await sb.auth.verifyOtp({ token_hash: r.token_hash, type: 'magiclink' }));
+      return r;
+    },
 
     // lists and tasks
     async listLists(pid) { return ok(await sb.from('task_lists').select('*').eq('project_id', pid).order('position')); },

@@ -1,0 +1,12 @@
+name = "sphragis-portal-mcp"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+SUPABASE_URL = "https://vdpoylogoxldjbajiasg.supabase.co"
+SUPABASE_PUBLISHABLE_KEY = "sb_publishable_mejmFPwDjVLWIrOCdmTRTw_ovQw_NNs"
+AGENT_EMAIL = "claude-agent@sphragisai.com"
+
+# Secrets (set with `npx wrangler secret put NAME`, never in this file):
+#   AGENT_PASSWORD   password of the agent's portal account
+#   MCP_PATH_TOKEN   long random string; the connector URL is /mcp/<MCP_PATH_TOKEN>
