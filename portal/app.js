@@ -566,10 +566,33 @@ async function viewTime(main) {
 }
 
 // ------------------------------------------------------------ settings
+// Greek vocative of a first name, for the greeting: Αρεταίος → Αρεταίε,
+// Γιώργος → Γιώργο, Γιάννης → Γιάννη, Ηλίας → Ηλία. Women's names and
+// names in Latin letters stay as typed. Maria can still edit the text.
+function vocative(n) {
+  if (!/^[Ͱ-Ͽἀ-῿]+$/.test(n)) return n;
+  const low = n.toLowerCase();
+  if (/(ης|ής)$/.test(low)) return n.slice(0, -1);
+  if (/(ας|άς)$/.test(low)) return n.slice(0, -1);
+  if (!/(ος|ός)$/.test(low)) return n;
+  // syllables: diphthongs count once; an unaccented ι/υ before a vowel glides (Γιώργος = 2)
+  const V = 'αεηιουωάέήίόύώϊϋΐΰ', plain = 'αεηιουω';
+  let syl = 0;
+  for (let i = 0; i < low.length; i++) {
+    const c = low[i], d = low[i + 1] || '';
+    if (!V.includes(c)) continue;
+    if ('αεοη'.includes(c) && 'ιίυύ'.includes(d)) { syl++; i++; continue; }
+    if (c === 'ο' && 'υύ'.includes(d)) { syl++; i++; continue; }
+    if ('ιυ'.includes(c) && V.includes(d) && i > 0) continue;
+    syl++;
+  }
+  return n.slice(0, -2) + (syl <= 2 ? (low.endsWith('ός') ? 'ό' : 'ο') : (low.endsWith('ός') ? 'έ' : 'ε'));
+}
+
 // Starting text for a client invitation; Maria edits it before sending.
 // The first name goes in as typed: the Greek vocative (Αρεταίε) is hers to fix.
 function inviteTemplate(tone, name, project) {
-  const first = (name || '').split(/\s+/)[0] || '';
+  const first = vocative((name || '').split(/\s+/)[0] || '');
   if (tone === 'plur') return {
     subject: `${project}: ο χώρος του έργου στην πύλη της SphragisAI`,
     body: `${first ? `${first}, καλησπέρα σας` : 'Καλησπέρα σας'},
@@ -621,14 +644,14 @@ async function tabSettings(pc, p) {
         <td class="r"><button class="btn ghost sm rmm" data-email="${esc(m.email)}">Αφαίρεση</button></td></tr>`).join('')}</tbody></table>` : ''}
       ${invites.length ? `<div class="label" style="margin:4px 0 6px">Ιστορικό προσκλήσεων</div>
       <table class="t" style="margin-bottom:12px"><tbody>${invites.map((i) => {
-        const st = i.accepted_at ? `Αποδέχτηκε ${fmtDate(i.accepted_at)}` : i.send_error ? 'Απέτυχε η αποστολή' : i.revoked_at ? 'Ακυρώθηκε'
+        const st = i.accepted_at ? `Αποδέχτηκε ${fmtDate(i.accepted_at)}` : i.send_error ? 'Απέτυχε η αποστολή' : i.revoked_at ? 'Ακυρώθηκε, ο σύνδεσμος δεν ισχύει'
           : new Date(i.expires_at) < new Date() ? 'Έληξε' : 'Περιμένει αποδοχή';
         const open = !i.accepted_at;
         return `<tr><td><b>${esc(i.name || '')}</b> <span class="muted">${esc(i.email)}</span>
             <details style="margin-top:4px"><summary class="muted" style="cursor:pointer;font-size:12.5px">${esc(i.subject || 'Κείμενο')}</summary>
             <div style="white-space:pre-wrap;font-size:13px;margin-top:6px;padding:10px;background:var(--soft);border-radius:8px">${esc(i.body || '')}</div></details></td>
           <td class="muted" style="white-space:nowrap">Στάλθηκε ${esc(fmtWhen(i.sent_at))}<br><span class="${i.send_error ? 'late' : ''}">${esc(st)}</span></td>
-          <td class="r" style="white-space:nowrap">${i.resend_id ? `<a class="btn ghost sm" target="_blank" rel="noopener" href="https://resend.com/emails/${encodeURIComponent(i.resend_id)}" title="Η κατάσταση παράδοσης στο Resend">Παράδοση ↗</a>` : ''}${open ? ` <button class="btn ghost sm rsi" data-id="${esc(i.id)}">Ξαναστείλε</button>` : ''}${open && !i.revoked_at && !i.send_error ? ` <button class="btn ghost sm rvi" data-id="${esc(i.id)}">Ακύρωση</button>` : ''}</td></tr>`;
+          <td class="r" style="white-space:nowrap">${i.resend_id ? `<a class="btn ghost sm" target="_blank" rel="noopener" href="https://resend.com/emails/${encodeURIComponent(i.resend_id)}" title="Η κατάσταση παράδοσης στο Resend">Παράδοση ↗</a>` : ''}${open ? ` <button class="btn ghost sm rsi" data-id="${esc(i.id)}" title="Ανοίγει το κείμενο στη φόρμα για διόρθωση πριν σταλεί">Ξαναστείλε…</button>` : ''}${open && !i.revoked_at && !i.send_error ? ` <button class="btn ghost sm rvi" data-id="${esc(i.id)}" style="color:var(--seal)">Ακύρωση</button>` : ''}</td></tr>`;
       }).join('')}</tbody></table>` : ''}
       <form id="invf" style="display:flex;flex-direction:column;gap:10px;border-top:1px solid var(--line);padding-top:14px">
         <div class="label">Νέα πρόσκληση</div>
@@ -674,8 +697,15 @@ async function tabSettings(pc, p) {
     });
     btn.disabled = false;
   };
-  $$('.rsi', pc).forEach((b) => (b.onclick = async () => { await guard(async () => { const r = await store.resendInvite(b.dataset.id); toast(`Στάλθηκε ξανά στο ${r.sent}.`); render(); }); }));
-  $$('.rvi', pc).forEach((b) => (b.onclick = async () => { if (confirm('Ακύρωση της πρόσκλησης; Ο σύνδεσμος θα σταματήσει να ισχύει.')) { await guard(() => store.revokeInvite(b.dataset.id)); render(); } }));  $('#delp', pc).onclick = async () => {
+  $$('.rsi', pc).forEach((b) => (b.onclick = () => {
+    const i = invites.find((x) => x.id === b.dataset.id); if (!i) return;
+    f.elements.name.value = i.name || ''; f.email.value = i.email; f.subject.value = i.subject || ''; f.body.value = i.body || '';
+    edited = true;
+    f.scrollIntoView({ behavior: 'smooth', block: 'start' }); f.body.focus();
+    toast('Το κείμενο είναι στη φόρμα. Διορθώστε το και πατήστε «Αποστολή πρόσκλησης». Η παλιά πρόσκληση θα ακυρωθεί.');
+  }));
+  $$('.rvi', pc).forEach((b) => (b.onclick = async () => { const i = invites.find((x) => x.id === b.dataset.id); if (confirm(`Ακύρωση της πρόσκλησης προς ${i?.email || ''};\n\nΟ σύνδεσμος που έχει ήδη στο email του θα σταματήσει να ισχύει και δε θα μπορεί να μπει.`)) { await guard(() => store.revokeInvite(b.dataset.id)); render(); } }));
+  $('#delp', pc).onclick = async () => {
     if (prompt(`Για διαγραφή γράψτε το όνομα του έργου: ${p.name}`) !== p.name) return;
     await guard(async () => { await store.deleteProject(p.id); projects = await store.listProjects(); location.hash = '#/projects'; });
   };
