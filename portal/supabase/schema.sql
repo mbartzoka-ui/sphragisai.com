@@ -248,6 +248,11 @@ drop policy if exists files_delete on public.files;
 create policy files_delete on public.files for delete to authenticated
   using (public.is_staff());
 
--- Anonymous users get nothing.
+-- Explicit grants, so this works whether or not the project grants API
+-- access to new tables automatically. Anonymous users get nothing.
+grant usage on schema public to authenticated;
 revoke all on all tables in schema public from anon;
 grant select, insert, update, delete on all tables in schema public to authenticated;
+revoke execute on all functions in schema public from anon, public;
+grant execute on function public.current_email(), public.is_staff(), public.is_member(uuid),
+  public.task_visible_to_client(uuid) to authenticated;
