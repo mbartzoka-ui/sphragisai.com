@@ -19,7 +19,7 @@ BATCH = 4
 
 SECTIONS = {               # φάκελος -> ετικέτα
     "blog": "Blog", "radar": "AI Security Radar", "ypiresies": "Υπηρεσίες", "case-studies": "Case studies",
-    "ergaleia": "Εργαλεία", "odigos": "Οδηγός", "odigoi": "Οδηγοί", "iso-42001": "ISO/IEC 42001",
+    "ergaleia": "Εργαλεία", "odigos": "Οδηγός", "odigoi": "Οδηγοί", "iso-42001": "ISO/IEC 42001", "sealbot": "Sealbot",
 }
 SKIP_TAGS = {"head", "script", "style", "nav", "header", "footer", "form", "noscript", "svg", "button", "aside", "template", "dialog", "select"}
 BLOCK_TAGS = {"p", "div", "section", "article", "li", "ul", "ol", "h1", "h2", "h3", "h4", "h5", "h6", "tr", "table", "br", "blockquote", "pre", "dd", "dt", "figcaption", "details", "summary"}
@@ -99,6 +99,7 @@ def pages(root):
 def read_page(root, rel, sec, label):
     html = open(os.path.join(root, rel), encoding="utf-8", errors="replace").read()
     if re.search(r'<meta[^>]+name="robots"[^>]+noindex', html, re.I): return None
+    html = re.sub(r'<div class="pa-stage".*?</section>', '</section>', html, flags=re.S)   # η ψεύτικη συνομιλία της σελίδας Sealbot
     ex = Extract(); ex.feed(html)
     title = (ex.h1 or ex.title).strip()
     title = re.sub(r"\s*[·|–-]\s*[Ss]phragisAI\s*$", "", re.sub(r"\s+", " ", title))
