@@ -31,6 +31,8 @@ delete from messages;
 insert into project_members(project_id,email) values ('22222222-2222-2222-2222-222222222222','client@a.gr');
 insert into files(project_id,path,name) values ('11111111-1111-1111-1111-111111111111','11111111-1111-1111-1111-111111111111/x','x');
 insert into files(project_id,path,name) values ('11111111-1111-1111-1111-111111111111','22222222-2222-2222-2222-222222222222/y','y');
+insert into files(project_id,path,name,uploaded_by_email) values ('11111111-1111-1111-1111-111111111111','11111111-1111-1111-1111-111111111111/z','z','maria@sphragisai.com');
+select 'C file z uploader (expect client@a.gr)', uploaded_by_email from files where name='z';
 -- stranger
 select set_config('request.jwt.claims','{"sub":"00000000-0000-0000-0000-000000000003","email":"x@y.gr"}',false);
 select 'S projects', count(*) from projects; select 'S msgs', count(*) from messages; select 'S files', count(*) from files;
