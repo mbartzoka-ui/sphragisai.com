@@ -30,19 +30,25 @@ const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 async function isStaff(email: string) {
-  const { data } = await admin.from('staff').select('email').eq('email', (email || '').toLowerCase()).maybeSingle();
+  const { data, error } = await admin.from('staff').select('email').eq('email', (email || '').toLowerCase()).maybeSingle();
+  if (error) throw error;
   return !!data;
 }
 
 // Mark the row as notified; only the first caller gets true.
 async function claim(table: string, id: string) {
-  const { data } = await admin.from(table).update({ notified_at: new Date().toISOString() }).eq('id', id).is('notified_at', null).select('id');
+  const { data, error } = await admin.from(table).update({ notified_at: new Date().toISOString() }).eq('id', id).is('notified_at', null).select('id');
+  if (error) throw error;
   return !!data?.length;
 }
 
-// Keep the reason when the mail provider refuses, so it can be looked up.
+// Keep a short code when sending fails (clients can read their own rows);
+// the full reason goes to the function logs only.
+class SendError extends Error { constructor(public code: string, detail: string) { super(detail); } }
 async function fail(table: string, id: string, e: unknown) {
-  await admin.from(table).update({ notify_error: String((e as Error)?.message || e).slice(0, 500) }).eq('id', id);
+  console.error(e);
+  const code = e instanceof SendError ? e.code : 'send failed';
+  await admin.from(table).update({ notify_error: code }).eq('id', id);
 }
 
 function html(title: string, who: string, quote: string, link: string, linkText: string) {
@@ -59,7 +65,7 @@ function html(title: string, who: string, quote: string, link: string, linkText:
 
 async function send(subject: string, title: string, who: string, quote: string, link: string, linkText: string) {
   const key = Deno.env.get('RESEND_API_KEY');
-  if (!key) throw new Error('RESEND_API_KEY missing');
+  if (!key) throw new SendError('no key', 'RESEND_API_KEY missing');
   const r = await fetch('https://api.resend.com/emails', {
     method: 'POST',
     headers: { authorization: `Bearer ${key}`, 'content-type': 'application/json' },
@@ -69,7 +75,7 @@ async function send(subject: string, title: string, who: string, quote: string, 
       text: `${title}\n${who}\n\n${quote}\n\n${linkText}: ${link}`,
     }),
   });
-  if (!r.ok) throw new Error(`Resend ${r.status}: ${(await r.text()).slice(0, 200)}`);
+  if (!r.ok) throw new SendError(`resend ${r.status}`, `Resend ${r.status}: ${(await r.text()).slice(0, 300)}`);
 }
 
 const clip = (s: string, n: number) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
@@ -79,7 +85,8 @@ async function handle(a: { table?: string; id?: string }) {
   if (!a.id || !UUID.test(a.id)) return { skipped: 'bad id' };
 
   if (a.table === 'messages') {
-    const { data: m } = await admin.from('messages').select('*, projects(name), tasks!messages_task_id_fkey(number,title)').eq('id', a.id).maybeSingle();
+    const { data: m, error: mErr } = await admin.from('messages').select('*, projects(name), tasks!messages_task_id_fkey(number,title)').eq('id', a.id).maybeSingle();
+    if (mErr) throw mErr;
     if (!m) return { skipped: 'not found' };
     if (m.internal || m.notified_at || !recent(m.created_at) || await isStaff(m.author_email)) return { skipped: 'not a new client message' };
     if (!await claim('messages', m.id)) return { skipped: 'already notified' };
@@ -95,7 +102,8 @@ async function handle(a: { table?: string; id?: string }) {
   }
 
   if (a.table === 'files') {
-    const { data: f } = await admin.from('files').select('*, projects(name)').eq('id', a.id).maybeSingle();
+    const { data: f, error: fErr } = await admin.from('files').select('*, projects(name)').eq('id', a.id).maybeSingle();
+    if (fErr) throw fErr;
     if (!f) return { skipped: 'not found' };
     if (f.notified_at || !recent(f.created_at) || await isStaff(f.uploaded_by_email)) return { skipped: 'not a new client file' };
     if (!await claim('files', f.id)) return { skipped: 'already notified' };
