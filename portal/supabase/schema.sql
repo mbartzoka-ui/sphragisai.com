@@ -306,6 +306,8 @@ create extension if not exists pg_net with schema extensions;
 
 alter table public.messages add column if not exists notified_at timestamptz;
 alter table public.files add column if not exists notified_at timestamptz;
+alter table public.messages add column if not exists notify_error text;
+alter table public.files add column if not exists notify_error text;
 
 create or replace function public.notify_staff() returns trigger
 language plpgsql security definer set search_path = public, extensions as $$
@@ -340,4 +342,4 @@ create trigger files_notify_staff after insert on public.files
 -- portal-notify reads with the secret key (role service_role).
 grant usage on schema public to service_role;
 grant select on public.messages, public.files, public.tasks, public.projects, public.staff to service_role;
-grant update (notified_at) on public.messages, public.files to service_role;
+grant update (notified_at, notify_error) on public.messages, public.files to service_role;

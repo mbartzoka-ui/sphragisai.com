@@ -40,6 +40,11 @@ async function claim(table: string, id: string) {
   return !!data?.length;
 }
 
+// Keep the reason when the mail provider refuses, so it can be looked up.
+async function fail(table: string, id: string, e: unknown) {
+  await admin.from(table).update({ notify_error: String((e as Error)?.message || e).slice(0, 500) }).eq('id', id);
+}
+
 function html(title: string, who: string, quote: string, link: string, linkText: string) {
   const q = quote ? `<div style="margin:14px 0 0;padding:12px 14px;background:#EEF1F6;border-left:3px solid #C8323A;border-radius:6px;white-space:pre-wrap">${esc(quote)}</div>` : '';
   return `<!doctype html><html><body style="margin:0;background:#F4F6FA;padding:24px 12px;font-family:Inter,Segoe UI,Arial,sans-serif;color:#2A3149">
@@ -48,7 +53,7 @@ function html(title: string, who: string, quote: string, link: string, linkText:
 <tr><td style="padding:18px 26px;border-bottom:1px solid #D5DAE5;font-weight:700;font-size:16px;color:#0B1020"><span style="color:#8892AB">{</span>Σ<span style="color:#8892AB">}</span> sphragis<span style="color:#8892AB">AI</span> · πύλη πελατών</td></tr>
 <tr><td style="padding:20px 26px 6px;font-size:15px;line-height:1.55"><b>${esc(title)}</b><br><span style="color:#475069">${esc(who)}</span>${q}</td></tr>
 <tr><td style="padding:14px 26px 24px"><a href="${esc(link)}" style="display:inline-block;background:#0B1020;color:#fff;text-decoration:none;padding:11px 18px;border-radius:8px;font-weight:600">${esc(linkText)}</a>
-<p style="margin:12px 0 0;font-size:12px;color:#475069">Απάντησε από το portal, για να το δει ο πελάτης εκεί.</p></td></tr>
+<p style="margin:12px 0 0;font-size:12px;color:#475069">Απάντησε από το portal, όχι σε αυτό το e-mail, για να μείνουν όλα στο ίδιο σημείο.</p></td></tr>
 </table></td></tr></table></body></html>`;
 }
 
@@ -83,7 +88,9 @@ async function handle(a: { table?: string; id?: string }) {
     const what = m.kind === 'request' ? 'Νέο αίτημα' : m.task_id ? 'Νέο σχόλιο σε task' : 'Νέο μήνυμα';
     const where = m.task_id && m.tasks ? ` στο #${m.tasks.number} ${m.tasks.title}` : '';
     const link = m.task_id ? `${PORTAL_URL}#/p/${m.project_id}/t/${m.task_id}` : `${PORTAL_URL}#/p/${m.project_id}/channel`;
-    await send(`${project}: ${what.toLowerCase()} από ${m.author_name || m.author_email}`, `${what}${where} · ${project}`, who, clip(m.body, 3000), link, 'Άνοιγμα στο portal');
+    try {
+      await send(`${m.author_name || m.author_email}: ${what.toLowerCase()} στο ${project}`, `${what}${where} · ${project}`, who, clip(m.body, 3000), link, 'Απάντησε στο portal');
+    } catch (e) { await fail('messages', m.id, e); throw e; }
     return { notified: 'message' };
   }
 
@@ -93,7 +100,9 @@ async function handle(a: { table?: string; id?: string }) {
     if (f.notified_at || !recent(f.created_at) || await isStaff(f.uploaded_by_email)) return { skipped: 'not a new client file' };
     if (!await claim('files', f.id)) return { skipped: 'already notified' };
     const project = f.projects?.name || 'Έργο';
-    await send(`${project}: νέο αρχείο από ${f.uploaded_by_email}`, `Νέο αρχείο · ${project}`, f.uploaded_by_email, f.name, `${PORTAL_URL}#/p/${f.project_id}/files`, 'Άνοιγμα στα Αρχεία');
+    try {
+      await send(`${f.uploaded_by_email}: νέο αρχείο στο ${project}`, `Νέο αρχείο · ${project}`, f.uploaded_by_email, f.name, `${PORTAL_URL}#/p/${f.project_id}/files`, 'Άνοιγμα στα Αρχεία');
+    } catch (e) { await fail('files', f.id, e); throw e; }
     return { notified: 'file' };
   }
 
