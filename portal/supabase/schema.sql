@@ -300,3 +300,43 @@ grant usage on schema public to service_role;
 grant select, insert, update on public.invitations to service_role;
 grant select on public.projects, public.staff to service_role;
 grant select, insert, update on public.project_members to service_role;
+
+-- Email alerts on new posts (same as migrate-004-notify.sql).
+create extension if not exists pg_net with schema extensions;
+
+alter table public.messages add column if not exists notified_at timestamptz;
+alter table public.files add column if not exists notified_at timestamptz;
+alter table public.messages add column if not exists notify_error text;
+alter table public.files add column if not exists notify_error text;
+
+create or replace function public.notify_new_post() returns trigger
+language plpgsql security definer set search_path = public, extensions as $$
+begin
+  if tg_table_name = 'messages' then
+    if new.internal then
+      return new;                     -- internal note: staff only
+    end if;
+  end if;
+  perform net.http_post(
+    url := 'https://vdpoylogoxldjbajiasg.supabase.co/functions/v1/portal-notify',
+    body := jsonb_build_object('table', tg_table_name, 'id', new.id),
+    headers := '{"content-type":"application/json"}'::jsonb);
+  return new;
+exception when others then
+  return new;                         -- never block a client's post
+end $$;
+
+revoke execute on function public.notify_new_post() from anon, public, authenticated;
+
+drop trigger if exists messages_notify_new_post on public.messages;
+create trigger messages_notify_new_post after insert on public.messages
+  for each row execute function public.notify_new_post();
+
+drop trigger if exists files_notify_new_post on public.files;
+create trigger files_notify_new_post after insert on public.files
+  for each row execute function public.notify_new_post();
+
+-- portal-notify reads with the secret key (role service_role).
+grant usage on schema public to service_role;
+grant select on public.messages, public.files, public.tasks, public.projects, public.staff to service_role;
+grant update (notified_at, notify_error) on public.messages, public.files to service_role;
