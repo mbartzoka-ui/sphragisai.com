@@ -84,9 +84,13 @@ async function send(m: Mail) {
 }
 
 // One email per member, so clients never see each other's addresses.
+// Tries every recipient; records the first error at the end.
 async function sendAll(table: string, id: string, mails: Mail[]) {
-  try { for (const m of mails) await send(m); }
-  catch (e) { await fail(table, id, e); throw e; }
+  let first: unknown = null;
+  for (const m of mails) {
+    try { await send(m); } catch (e) { console.error(e); first ??= e; }
+  }
+  if (first) { await fail(table, id, first); throw first; }
 }
 
 async function members(projectId: string): Promise<string[]> {

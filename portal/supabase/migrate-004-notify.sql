@@ -17,6 +17,24 @@ alter table public.files add column if not exists notified_at timestamptz;
 alter table public.messages add column if not exists notify_error text;
 alter table public.files add column if not exists notify_error text;
 
+-- Files: a client cannot claim to be someone else (the alert names the
+-- uploader and treats staff uploads differently).
+create or replace function public.guard_file() returns trigger
+language plpgsql set search_path = public as $$
+begin
+  if not public.is_staff() then
+    new.uploaded_by := auth.uid();
+    new.uploaded_by_email := public.current_email();
+    new.created_at := now();
+    new.notified_at := null;
+    new.notify_error := null;
+  end if;
+  return new;
+end $$;
+drop trigger if exists files_guard on public.files;
+create trigger files_guard before insert on public.files
+  for each row execute function public.guard_file();
+
 create or replace function public.notify_new_post() returns trigger
 language plpgsql security definer set search_path = public, extensions as $$
 begin
