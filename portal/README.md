@@ -47,11 +47,13 @@ SphragisAI / Πελάτης.
    Εναλλακτικά: `supabase functions deploy portal-invite --no-verify-jwt`.
 4. Δοκιμή: πρόσκληση σε ένα δεύτερο δικό σας email, αποδοχή από ιδιωτικό παράθυρο.
 
-## Ειδοποίηση με email όταν γράφει πελάτης (Edge Function `portal-notify`)
+## Ειδοποιήσεις με email (Edge Function `portal-notify`)
 
 Όταν ο πελάτης γράφει μήνυμα, ανοίγει αίτημα, σχολιάζει σε task ή ανεβάζει
 αρχείο, έρχεται email στο maria@sphragisai.com με το κείμενο και σύνδεσμο στο
-σημείο. Οι δικές σας αναρτήσεις και οι εσωτερικές σημειώσεις δε στέλνουν email.
+σημείο. Όταν γράφετε εσείς (ή το Claude μέσω του connector) μη εσωτερικό
+μήνυμα, σχόλιο σε task που βλέπει ο πελάτης, ή ανεβάζετε αρχείο, κάθε μέλος
+του έργου παίρνει δικό του email. Οι εσωτερικές σημειώσεις δε στέλνουν email.
 
 1. Supabase → Edge Functions → Deploy a new function → Via Editor, όνομα
    `portal-notify`, επικόλληση του `supabase/functions/portal-notify/index.ts`.

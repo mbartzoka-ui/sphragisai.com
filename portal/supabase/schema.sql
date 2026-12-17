@@ -301,7 +301,7 @@ grant select, insert, update on public.invitations to service_role;
 grant select on public.projects, public.staff to service_role;
 grant select, insert, update on public.project_members to service_role;
 
--- Email alert to staff when a client writes (same as migrate-004-notify.sql).
+-- Email alerts on new posts (same as migrate-004-notify.sql).
 create extension if not exists pg_net with schema extensions;
 
 alter table public.messages add column if not exists notified_at timestamptz;
@@ -309,12 +309,9 @@ alter table public.files add column if not exists notified_at timestamptz;
 alter table public.messages add column if not exists notify_error text;
 alter table public.files add column if not exists notify_error text;
 
-create or replace function public.notify_staff() returns trigger
+create or replace function public.notify_new_post() returns trigger
 language plpgsql security definer set search_path = public, extensions as $$
 begin
-  if public.is_staff() then
-    return new;                       -- staff posts: no email
-  end if;
   if tg_table_name = 'messages' then
     if new.internal then
       return new;                     -- internal note: staff only
@@ -329,15 +326,15 @@ exception when others then
   return new;                         -- never block a client's post
 end $$;
 
-revoke execute on function public.notify_staff() from anon, public, authenticated;
+revoke execute on function public.notify_new_post() from anon, public, authenticated;
 
-drop trigger if exists messages_notify_staff on public.messages;
-create trigger messages_notify_staff after insert on public.messages
-  for each row execute function public.notify_staff();
+drop trigger if exists messages_notify_new_post on public.messages;
+create trigger messages_notify_new_post after insert on public.messages
+  for each row execute function public.notify_new_post();
 
-drop trigger if exists files_notify_staff on public.files;
-create trigger files_notify_staff after insert on public.files
-  for each row execute function public.notify_staff();
+drop trigger if exists files_notify_new_post on public.files;
+create trigger files_notify_new_post after insert on public.files
+  for each row execute function public.notify_new_post();
 
 -- portal-notify reads with the secret key (role service_role).
 grant usage on schema public to service_role;
