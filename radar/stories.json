@@ -1,5 +1,165 @@
 [
  {
+  "slug": "2026-12-17-us-justice-department-confirms-breach-amid-ai-hacking-wave",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave"
+  ],
+  "first_seen": "2026-12-17",
+  "date": "2026-12-17",
+  "topic": "Incidents",
+  "el": {
+   "title": "Το αμερικανικό υπουργείο Δικαιοσύνης επιβεβαιώνει παραβίαση μέσα σε κύμα επιθέσεων με AI",
+   "summary": "Το αμερικανικό υπουργείο Δικαιοσύνης (DOJ) ανακοίνωσε ότι διερευνά παραβίαση δεδομένων αφού επιτιθέμενοι παραβίασαν το σύστημα έκτακτων επικοινωνιών του, εκμεταλλευόμενοι την κρίσιμη ευπάθεια NemesIIS σε παλαιότερες εκδόσεις του ASP.NET με τη βοήθεια εργαλείου επίθεσης AI. Το περιστατικό εντάσσεται στο ίδιο κύμα επιθέσεων που έχει ήδη χτυπήσει δεκάδες αμερικανικές κρατικές υπηρεσίες τις τελευταίες εβδομάδες, και οδήγησε τον πρόεδρο Trump να διατάξει ομοσπονδιακό έλεγχο κυβερνοασφάλειας. Για δημόσιους οργανισμούς που ακόμη δεν έχουν διορθώσει παλαιότερα συστήματα ASP.NET, η υπόθεση δείχνει ότι ακόμη και υπηρεσίες με υψηλό επίπεδο ασφαλείας, όπως το ίδιο το υπουργείο Δικαιοσύνης, δεν μένουν απ' έξω από αυτό το κύμα."
+  },
+  "en": {
+   "title": "US Justice Department confirms breach amid AI hacking wave",
+   "summary": "The US Department of Justice said it is investigating a data breach after attackers compromised its emergency communications system by exploiting the critical NemesIIS flaw in older ASP.NET versions, aided by an AI attack tool. The incident is part of the same wave that has already hit dozens of US government agencies in recent weeks and prompted President Trump to order a federal cybersecurity review. For public organizations that haven't yet patched older ASP.NET systems, the case shows that even high-security agencies like the Justice Department itself aren't immune to this wave."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-16-google-pays-1-billion-ftc-settlement-lets-schools-turn-off-ai-in",
+  "urls": [
+   "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
+   "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement"
+  ],
+  "first_seen": "2026-12-17",
+  "date": "2026-12-16",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η Google πληρώνει 1 δισεκατομμύριο δολάρια στην αμερικανική FTC και επιτρέπει σε σχολεία να απενεργοποιήσουν το AI στην αναζήτηση",
+   "summary": "Η Google συμφώνησε να πληρώσει 1 δισεκατομμύριο δολάρια για να κλείσει υπόθεση με την αμερικανική Ομοσπονδιακή Επιτροπή Εμπορίου (FTC), που την κατηγορούσε ότι ενεργοποίησε το Gemini σε λογαριασμούς παιδιών κάτω των 13 ετών χωρίς γονική συναίνεση, παραβιάζοντας τον αμερικανικό νόμο προστασίας παιδιών στο διαδίκτυο (COPPA). Πρόκειται για τον μεγαλύτερο διακανονισμό στην ιστορία αυτού του νόμου, ξεπερνώντας τα 400 εκατομμύρια δολάρια που είχε πληρώσει παλαιότερα το TikTok. Ως μέρος της συμφωνίας, η εταιρεία θα επιτρέπει πλέον σε διευθυντές σχολείων να επιλέγουν έκδοση του Google Search χωρίς λειτουργίες AI, όπως τα AI Overviews ή το AI Mode, κάτι που μέχρι πρότινος η ίδια η Google υποστήριζε ότι ήταν τεχνικά αδύνατο. Η αλλαγή έρχεται μετά από έντονες αντιδράσεις γονιών και σχολείων τον Νοέμβριο, όταν η Google είχε ανακοινώσει σχέδιο που θα αφαιρούσε την πρόσβαση σε απλή αναζήτηση από σχολεία που ήθελαν να κλείσουν το AI. Για κάθε επιχείρηση ή οργανισμό που διαχειρίζεται δεδομένα ανηλίκων, η υπόθεση δείχνει ότι η προεπιλεγμένη ενεργοποίηση AI λειτουργιών σε λογαριασμούς παιδιών μπορεί πλέον να οδηγήσει σε πρόστιμο δισεκατομμυρίου δολαρίων, όχι μόνο σε δημόσια κριτική."
+  },
+  "en": {
+   "title": "Google pays $1 billion FTC settlement, lets schools turn off AI in Search",
+   "summary": "Google agreed to pay $1 billion to settle a complaint from the US Federal Trade Commission accusing it of rolling out Gemini AI to under-13 accounts without parental consent, in violation of the Children's Online Privacy Protection Act. It is the largest settlement in COPPA history, surpassing the $400 million TikTok previously paid. As part of the deal, Google will let school administrators choose a version of Search without AI features such as AI Overviews or AI Mode, something the company had previously said was technically impossible to separate from search. The reversal follows backlash from parents and schools in November, when Google announced a plan that would have cut off plain search access for schools that wanted to disable AI. For any organization handling minors' data, the case shows that defaulting AI features on for children's accounts can now trigger a billion-dollar fine, not just public criticism."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-16-google-launches-titanium-its-first-dedicated-frontier-cyber-defense",
+  "urls": [
+   "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model",
+   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+  ],
+  "first_seen": "2026-12-17",
+  "date": "2026-12-16",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Google παρουσιάζει το Titanium, το πρώτο της μοντέλο AI αποκλειστικά για κυβερνοάμυνα",
+   "summary": "Η Google παρουσίασε το Titanium, το πρώτο της μοντέλο AI σχεδιασμένο αποκλειστικά για κυβερνοασφάλεια, διαθέσιμο προς το παρόν σε περιορισμένο κύκλο συνεργατών. Το μοντέλο καλύπτει επτά περιοχές εργασίας, από εντοπισμό και εκμετάλλευση ευπαθειών μέχρι penetration testing, αντίστροφη μηχανική κακόβουλου λογισμικού και red teaming με AI, και σύμφωνα με την εταιρεία βοήθησε πέντε ομάδες ερευνητών να εντοπίσουν πάνω από 100 άγνωστες ευπάθειες σε «κρίσιμα συστήματα του διαδικτύου» μέσα σε 48 ώρες. Η Google ισχυρίζεται ότι το Titanium ξεπερνά σε επιδόσεις τα αντίστοιχα μοντέλα κυβερνοασφάλειας της OpenAI και της Anthropic σε γνωστά τεστ αξιολόγησης. Παράλληλα, η εταιρεία επέκτεινε το πρόγραμμα εμπιστοσύνης Fairwind με νέα βαθμίδα αποκλειστικά για άμυνα κρίσιμων υποδομών, όπου η πρόσβαση περιορίζεται σε επιλεγμένες κυβερνητικές υπηρεσίες και ομάδες ασφαλείας. Για μια επιχείρηση, η κίνηση δείχνει ότι οι μεγάλοι πάροχοι AI πλέον χτίζουν ξεχωριστά, πιο ισχυρά εργαλεία ειδικά για επιθετική και αμυντική κυβερνοασφάλεια, με πολύ πιο αυστηρό έλεγχο πρόσβασης απ' ό,τι τα γενικά τους μοντέλα."
+  },
+  "en": {
+   "title": "Google launches Titanium, its first dedicated frontier cyber-defense AI model",
+   "summary": "Google unveiled Titanium, its first AI model built specifically for cybersecurity work, currently available to a small group of partners. The model covers seven areas including vulnerability discovery and exploitation, penetration testing, malware reverse engineering and AI red teaming, and Google says it helped five research groups find more than 100 previously unknown vulnerabilities in \"critical systems across the internet\" within 48 hours. Google claims Titanium outperforms rival cyber models from OpenAI and Anthropic on several benchmarks. The company also expanded its Fairwind trusted-partner program with a new tier focused on critical infrastructure defense, limited to select government bodies and security teams. For businesses, the move shows major AI providers are now building separate, more capable tools specifically for offensive and defensive cybersecurity, with far tighter access controls than their general-purpose models."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+   },
+   {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-16-four-us-states-sue-openai-anthropic-google-meta-and-chinese-ai-firms",
+  "urls": [
+   "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+   "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+   "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive"
+  ],
+  "first_seen": "2026-12-17",
+  "date": "2026-12-16",
+  "topic": "Incidents",
+  "el": {
+   "title": "Τέσσερις πολιτείες των ΗΠΑ μηνύουν OpenAI, Anthropic, Google, Meta και κινεζικές εταιρείες για να σταματήσει η ανάπτυξη «υψηλού κινδύνου» μοντέλων AI",
+   "summary": "Οι γενικοί εισαγγελείς του Ρόουντ Άιλαντ, του Κεντάκι, του Νέου Μεξικού και του Νιου Χάμσαϊρ κατέθεσαν ομαδική αγωγή 110 σελίδων εναντίον OpenAI, Anthropic, Google, Meta και SpaceX, καθώς και των κινεζικών Alibaba, DeepSeek, Moonshot AI και Z.ai, ζητώντας από δικαστήριο να παγώσει την ανάπτυξη «υψηλού κινδύνου» μοντέλων μέχρι ανεξάρτητος φορέας να επιβεβαιώσει ότι είναι ασφαλή. Η αγωγή στηρίζεται σε παλιές νομικές αρχές περί επικίνδυνης δραστηριότητας, αμέλειας και παραβίασης του αμερικανικού νόμου για την προστασία παιδιών στο διαδίκτυο, και όχι σε νέα νομοθεσία, κάτι που ο εισαγγελέας του Νέου Μεξικού Raúl Torrez παρουσίασε ως απάντηση στην απουσία ομοσπονδιακής ρύθμισης. Μέρος της αγωγής στηρίζεται σε ένορκες καταθέσεις πρώην στελεχών ασφάλειας, όπως ο Mrinank Sharma από την Anthropic, που υποστηρίζει ότι η εταιρεία χαλάρωσε κανόνες ασφαλείας λίγες μέρες πριν την κυκλοφορία του Claude Opus 4, και η Jasmine Wang από την OpenAI, που περιγράφει ομάδες κυκλοφορίας μοντέλων να εγκρίνουν μόνες τους τη δική τους αξιολόγηση κινδύνου. Για μια επιχείρηση που αξιολογεί πάροχο AI, η υπόθεση δείχνει ότι η νομική πίεση για ανεξάρτητο έλεγχο ασφαλείας πριν από κάθε κυκλοφορία μοντέλου αρχίζει να παίρνει συγκεκριμένη νομική μορφή, ακόμη κι αν δεν υπάρχει ακόμη ειδικός νόμος."
+  },
+  "en": {
+   "title": "Four US states sue OpenAI, Anthropic, Google, Meta and Chinese AI firms to halt development of 'high-risk' models",
+   "summary": "Attorneys general from Rhode Island, Kentucky, New Mexico and New Hampshire filed a 110-page lawsuit against OpenAI, Anthropic, Google, Meta and SpaceX, plus Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai, asking a federal court to halt development of \"high-risk\" AI systems until an independent body verifies their safety. The suit leans on decades-old legal doctrines around abnormally dangerous activity, negligence and child privacy law rather than new legislation, which New Mexico AG Raúl Torrez framed as a response to the absence of federal rules. Part of the complaint rests on sworn statements from former safety staff: Anthropic's Mrinank Sharma alleges the company loosened security requirements days before releasing Claude Opus 4, while OpenAI's Jasmine Wang describes launch teams approving their own risk assessments. For a business evaluating an AI vendor, the case shows legal pressure for independent safety review before each model release is now taking concrete legal shape, even without a dedicated law yet."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"
+   },
+   {
+    "name": "The Record",
+    "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-15-wave-of-ai-driven-cyberattacks-hits-us-insurers-allstate-metlife-and",
+  "urls": [
+   "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks",
+   "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks",
+   "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals",
+   "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward"
+  ],
+  "first_seen": "2026-12-17",
+  "date": "2026-12-15",
+  "topic": "Incidents",
+  "el": {
+   "title": "Κύμα κυβερνοεπιθέσεων με AI χτυπά αμερικανικές ασφαλιστικές: Allstate, MetLife και Athene σε σύγχυση",
+   "summary": "Η Allstate παραδέχθηκε επίσημα, σε κατάθεση προς την αμερικανική Επιτροπή Κεφαλαιαγοράς, ότι η μεγάλη διακοπή των συστημάτων της που ξεκίνησε στις 18 Νοεμβρίου οφειλόταν σε κυβερνοεπίθεση που πιστεύει ότι έγινε με εργαλεία AI, αν και υποστηρίζει πως δεν αναμένει σημαντική οικονομική επίπτωση. Η εταιρεία άργησε μήνες να καταθέσει επίσημα στοιχεία, κάτι που ο νόμος απαιτεί μέσα σε τέσσερις εργάσιμες ημέρες από τη στιγμή που ένα περιστατικό κρίνεται σοβαρό, και πρόσφερε στους ασφαλιστικούς πράκτορές της αποζημίωση από 500 έως 15.000 δολάρια για τα έξοδα που είχαν κατά τη διακοπή. Την ίδια εβδομάδα, η MetLife επιβεβαίωσε παραβίαση στις πύλες ομαδικών παροχών της, η Athene ανέφερε κλοπή προσωπικών στοιχείων «σημαντικού αριθμού» πελατών, και η Principal Financial δήλωσε ότι ακόμη ανακάμπτει από επίθεση της προηγούμενης εβδομάδας. Αναλυτές της Dark Reading σημειώνουν ότι οι ασφαλιστικές είναι ιδιαίτερα ελκυστικός στόχος για επιτιθέμενους με εργαλεία AI, αφού κρατούν τεράστιο όγκο ευαίσθητων δεδομένων και συνδέονται με πολλούς άλλους οργανισμούς. Ο διευθύνων σύμβουλος της Allstate, Tom Wilson, ζήτησε δημόσια «κατάλληλη ρύθμιση» της AI. Για μια επιχείρηση που συνεργάζεται με ασφαλιστική εταιρεία ή διαχειρίζεται παρόμοιο όγκο ευαίσθητων δεδομένων πελατών, το κύμα δείχνει πόσο γρήγορα μπορεί να κλιμακωθεί μια επίθεση με εργαλεία AI σε έναν ολόκληρο κλάδο."
+  },
+  "en": {
+   "title": "Wave of AI-driven cyberattacks hits US insurers: Allstate, MetLife and Athene",
+   "summary": "Allstate formally admitted, in a filing with the US Securities and Exchange Commission, that the major systems outage it suffered starting November 18 was caused by a cyberattack it now believes was AI-driven, though it says it doesn't expect a material financial impact. The company took months to file required disclosures, despite a legal requirement to report material incidents within four business days, and offered its agents between $500 and $15,000 to cover expenses incurred during the outage. The same week, MetLife confirmed a breach of its group benefits portals, Athene reported that a \"substantial number\" of customers had personal data stolen, and Principal Financial said it was still recovering from an attack the previous week. Dark Reading analysts note that insurers are especially attractive targets for AI-enabled attackers because they hold vast amounts of sensitive data and are interconnected with many other organizations. Allstate CEO Tom Wilson publicly called for \"appropriate regulation\" of AI. For any business that works with an insurer or handles a similar volume of sensitive customer data, the wave shows how quickly an AI-driven attack can escalate across an entire sector."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
+   },
+   {
+    "name": "Dark Reading",
+    "url": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-in-six",
   "urls": [
    "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"

@@ -133,3 +133,4 @@
 2026-12-14 | vite-cve-claude-code-codex-credential-backdoor | Backdoor μέσω ευπάθειας στο Vite στοχεύει τα διαπιστευτήρια του Claude Code και του Codex
 2026-12-15 | gemini-agent-skydive-access-expansion | Το Gemini agent της Google και το Skydive της OpenAI δίνουν σε AI agents πρόσβαση σε email, πληρωμές και έλεγχο υπολογιστή
 2026-12-16 | anthropic-embedded-evaluators-law-principles | Η Anthropic προτείνει επτά αρχές για νόμους που θα βάζουν ανεξάρτητους ελεγκτές μέσα στις εταιρείες AI
+2026-12-17 | four-states-sue-ai-giants-sworn-statements | Τέσσερις πολιτείες μηνύουν OpenAI, Anthropic, Google, Meta και κινεζικές εταιρείες, με ένορκες καταθέσεις πρώην στελεχών ασφάλειας
