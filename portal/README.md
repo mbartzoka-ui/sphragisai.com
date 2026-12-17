@@ -19,7 +19,8 @@ SphragisAI / Πελάτης.
 2. SQL Editor: τρέξτε `supabase/schema.sql` και μετά `supabase/storage.sql`.
    Βάση που στήθηκε πριν από τις 16/12/2026 18:00: τρέξτε μία φορά, με τη σειρά,
    `supabase/migrate-002-rates.sql` (η χρέωση ανά ώρα σε πίνακα που βλέπει μόνο η
-   SphragisAI) και `supabase/migrate-003-invitations.sql` (προσκλήσεις).
+   SphragisAI) και `supabase/migrate-003-invitations.sql` (προσκλήσεις). Για τις
+   ειδοποιήσεις, `supabase/migrate-004-notify.sql` (δείτε πιο κάτω).
 3. Στο ίδιο SQL Editor, δηλώστε τον εαυτό σας ως διαχειρίστρια:
    `insert into public.staff(email) values ('maria@sphragisai.com');`
 4. Authentication → URL Configuration: Site URL `https://sphragisai.com/portal/`
@@ -46,6 +47,22 @@ SphragisAI / Πελάτης.
    Εναλλακτικά: `supabase functions deploy portal-invite --no-verify-jwt`.
 4. Δοκιμή: πρόσκληση σε ένα δεύτερο δικό σας email, αποδοχή από ιδιωτικό παράθυρο.
 
+## Ειδοποίηση με email όταν γράφει πελάτης (Edge Function `portal-notify`)
+
+Όταν ο πελάτης γράφει μήνυμα, ανοίγει αίτημα, σχολιάζει σε task ή ανεβάζει
+αρχείο, έρχεται email στο maria@sphragisai.com με το κείμενο και σύνδεσμο στο
+σημείο. Οι δικές σας αναρτήσεις και οι εσωτερικές σημειώσεις δε στέλνουν email.
+
+1. Supabase → Edge Functions → Deploy a new function → Via Editor, όνομα
+   `portal-notify`, επικόλληση του `supabase/functions/portal-notify/index.ts`.
+   Κλείστε το «Verify JWT»: την καλεί η βάση, χωρίς χρήστη. Η function διαβάζει
+   μόνη της τη γραμμή και στέλνει μόνο για πραγματικό, πρόσφατο μήνυμα πελάτη,
+   μία φορά. Χρησιμοποιεί το ίδιο `RESEND_API_KEY` με την `portal-invite`.
+   Προαιρετικά secrets: `NOTIFY_TO` (άλλη διεύθυνση ή πολλές με κόμμα).
+2. SQL Editor: τρέξτε `supabase/migrate-004-notify.sql` (ενεργοποιεί το pg_net
+   και βάζει τους triggers). Τρέχει με ασφάλεια και δεύτερη φορά.
+3. Δοκιμή: γράψτε ως πελάτης (π.χ. ο δοκιμαστικός λογαριασμός) σε ένα έργο.
+
 ## Ποιος βλέπει τι (ελέγχεται στη βάση, όχι στον browser)
 
 | | SphragisAI | Πελάτης του έργου | Οποιοσδήποτε άλλος |
@@ -62,6 +79,4 @@ SphragisAI / Πελάτης.
 
 ## Επόμενα βήματα
 
-- Email ειδοποίηση όταν ο πελάτης γράφει ή ανοίγει αίτημα (Supabase Database
-  Webhook προς Edge Function ή Cloudflare Worker).
 - Ώρες ανά πελάτη προς τιμολόγηση (εξαγωγή CSV υπάρχει ήδη).
