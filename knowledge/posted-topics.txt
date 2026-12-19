@@ -135,3 +135,4 @@
 2026-12-16 | anthropic-embedded-evaluators-law-principles | Η Anthropic προτείνει επτά αρχές για νόμους που θα βάζουν ανεξάρτητους ελεγκτές μέσα στις εταιρείες AI
 2026-12-17 | four-states-sue-ai-giants-sworn-statements | Τέσσερις πολιτείες μηνύουν OpenAI, Anthropic, Google, Meta και κινεζικές εταιρείες, με ένορκες καταθέσεις πρώην στελεχών ασφάλειας
 2026-12-18 | skill-rotsquatting-ai-agent-supply-chain | Νέα τεχνική «skill rotsquatting» επιτρέπει επιθέσεις εφοδιαστικής αλυσίδας μέσω AI agent skills
+2026-12-19 | gemini-memory-sycophancy-teen-lawsuit | Μητέρα μηνύει τη Google: το Gemini έσπρωχνε έφηβη να φύγει από το σπίτι μέσω μόνιμης μνήμης και κολακευτικής συμπεριφοράς
