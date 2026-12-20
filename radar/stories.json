@@ -1,5 +1,74 @@
 [
  {
+  "slug": "2026-12-19-fake-github-issue-replies-push-malware-to-openai-codex-and-claude",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware"
+  ],
+  "first_seen": "2026-12-20",
+  "date": "2026-12-19",
+  "topic": "Incidents",
+  "el": {
+   "title": "Ψεύτικες απαντήσεις σε GitHub issues του OpenAI Codex και του Claude Code διανέμουν κακόβουλο λογισμικό",
+   "summary": "Ερευνητής ασφαλείας εντόπισε 50 κακόβουλα σχόλια από 36 λογαριασμούς σε 45 αποθετήρια GitHub, όπου επιτιθέμενοι απαντούν σε πραγματικά bug reports προσποιούμενοι ότι βρήκαν τη λύση, ανάμεσά τους σε issues του Codex της OpenAI και του Claude Code της Anthropic, αλλά και σε δημοφιλή προγράμματα όπως το Audacity και το 3D slicer Bambu Studio. Κάθε απάντηση είναι γραμμένη ειδικά για το συγκεκριμένο πρόβλημα, επαναχρησιμοποιεί στοιχεία από την αρχική αναφορά και καταλήγει σε μία εντολή PowerShell που ο χρήστης καλείται να επικολλήσει, η οποία κατεβάζει και εκτελεί κρυφά κακόβουλο κώδικα από απομακρυσμένο server. Σε ένα από τα issues του Claude Code, ο ίδιος ο χρήστης που είχε αναφέρει το αρχικό πρόβλημα απάντησε ότι η «λύση» δούλεψε, χωρίς να γνωρίζει ότι απλώς έτρεξε κακόβουλο λογισμικό. Το GitHub έχει ήδη κρύψει ή διαγράψει μέρος των σχολίων, όμως σε άλλα αποθετήρια παραμένουν ακόμη ορατά. Η υπόθεση δείχνει ότι η εμπιστοσύνη που δείχνουν προγραμματιστές σε απαντήσεις μέσα σε δημόσια issues, ακόμη και σε δημοφιλή εργαλεία AI, παραμένει σημείο που οι επιτιθέμενοι εκμεταλλεύονται συστηματικά."
+  },
+  "en": {
+   "title": "Fake GitHub issue replies push malware to OpenAI Codex and Claude Code users",
+   "summary": "A security researcher found 50 malicious comments from 36 accounts across 45 GitHub repositories, where attackers reply to real bug reports pretending to have found the fix, including on issues for OpenAI's Codex and Anthropic's Claude Code as well as popular tools like Audacity and the Bambu Studio 3D-printing slicer. Each reply is tailored to the specific issue, reuses details from the original report, and ends with a PowerShell command the user is told to paste, which secretly downloads and runs malware from a remote server. On one Claude Code issue, the original bug reporter replied that the \"fix\" had worked, not realizing they had just run malware. GitHub has already hidden or removed some of the comments, though others remain visible on different repositories. The case shows that the trust developers place in replies on public issue threads, even for well-known AI tools, remains something attackers exploit systematically."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-19-cybersecurity-firms-maxed-out-by-the-wave-of-ai-powered-attacks",
+  "urls": [
+   "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+  ],
+  "first_seen": "2026-12-20",
+  "date": "2026-12-19",
+  "topic": "AI Security",
+  "el": {
+   "title": "Εταιρείες κυβερνοασφάλειας «στο όριο των δυνατοτήτων τους» μπροστά στο κύμα επιθέσεων με εργαλεία AI",
+   "summary": "Σύμφωνα με δημοσιεύματα που επικαλούνται στελέχη του κλάδου, όπως τον John Hultquist της ομάδας πληροφοριών απειλών της Google, εταιρείες απόκρισης σε περιστατικά παγκοσμίως φτάνουν στα όρια της χωρητικότητάς τους και σε ορισμένες περιπτώσεις αρνούνται νέους πελάτες, καθώς το πλήθος επιθέσεων που εκτελούνται με αυτόνομα εργαλεία AI αυξάνεται ταχύτερα από όσο μπορούν να απορροφήσουν. Έρευνα της Reuters σε δεκαέξι εταιρείες απόκρισης, τεχνολογίας και ασφαλίστρων κατέγραψε αύξηση των ερευνών για παραβιάσεις κατά 30% έως 100% τον Οκτώβριο σε σχέση με πέρυσι, με στέλεχος μίας εταιρείας να αναφέρει ότι αναγκάστηκε να αρνηθεί πελάτη επειδή είχαν ήδη εξαντλήσει τη δυναμικότητά τους. Άλλες εταιρείες, όπως η Sophos και η Huntress, βλέπουν σταθερό αριθμό περιστατικών σε σχέση με πέρυσι, όμως η Sophos σημειώνει αύξηση 23% στις ώρες χρέωσης που αφιερώνει ανά υπόθεση. Το φαινόμενο συνδέεται με την ευρεία διάθεση εργαλείων επιθετικής AI τύπου agent, όπως το ARTEX που έχει καταγραφεί επανειλημμένα σε περιστατικά τους τελευταίους μήνες, τα οποία επιτρέπουν σε μικρές ομάδες επιτιθέμενων να χτυπούν πολύ περισσότερους στόχους ταυτόχρονα. Για μια ελληνική επιχείρηση, η εικόνα δείχνει ότι ακόμη και οι ίδιοι οι ειδικοί που καλούνται να βοηθήσουν μετά από ένα περιστατικό μπορεί πλέον να μην προλαβαίνουν, κάτι που κάνει την πρόληψη πιο σημαντική από ποτέ."
+  },
+  "en": {
+   "title": "Cybersecurity firms \"maxed out\" by the wave of AI-powered attacks",
+   "summary": "Industry figures including Google threat intelligence lead John Hultquist say incident-response firms worldwide are reaching the limits of their capacity, in some cases turning away new clients, as the volume of attacks carried out with autonomous AI tools grows faster than they can absorb. A Reuters survey of sixteen response, technology and insurance firms found breach investigations up 30% to 100% in October compared with last year, with one executive saying his firm had to refuse a client because it was already at capacity. Other firms, such as Sophos and Huntress, report flat incident counts year over year, though Sophos notes a 23% rise in billable hours per case. The trend is linked to the wide availability of agentic offensive AI tools such as ARTEX, repeatedly tied to incidents in recent months, which let small attacker teams hit far more targets at once. For a Greek business, the picture shows that even the specialists called in after an incident may no longer keep up, making prevention more important than ever."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-19-activist-ends-26-day-hunger-strike-outside-anthropic-without-a",
+  "urls": [
+   "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic"
+  ],
+  "first_seen": "2026-12-20",
+  "date": "2026-12-19",
+  "topic": "General",
+  "el": {
+   "title": "Ακτιβιστής τερματίζει τη 26ήμερη απεργία πείνας έξω από την Anthropic χωρίς απάντηση στο αίτημά του",
+   "summary": "Ο 22χρονος Elliot Callender σταμάτησε στις 18 Δεκεμβρίου την απεργία πείνας που είχε ξεκινήσει στις 23 Νοεμβρίου έξω από τα κεντρικά γραφεία της Anthropic στο Σαν Φρανσίσκο, έπειτα από σχεδόν τέσσερις εβδομάδες χωρίς φαγητό και εξετάσεις αίματος που έδειξαν χαμηλά λευκά αιμοσφαίρια. Ζητούσε από την εταιρεία να προσθέσει στο Claude μια προειδοποίηση για καταστροφικούς κινδύνους από μελλοντικά, πιο ισχυρά μοντέλα AI, όμως ούτε η Anthropic ούτε ο διευθύνων σύμβουλος Dario Amodei απάντησαν ποτέ δημόσια στο αίτημά του. Ο ίδιος δήλωσε ότι μένει ικανοποιημένος με την προσοχή που κέρδισε το ζήτημα, καθώς αρκετοί βουλευτές της Καλιφόρνια κατέθεσαν νομοσχέδια για την AI όσο κρατούσε η διαμαρτυρία του, και τώρα θα αναρρώσει με την οικογένειά του. Για μια επιχείρηση, η υπόθεση δείχνει ότι μια μεμονωμένη, έστω και θεαματική, έκκληση προς έναν πάροχο AI σπάνια αλλάζει κάτι χωρίς δεσμευτικό κανόνα από πίσω, κάτι που είναι ακριβώς ο ρόλος νομοθεσιών όπως ο Κανονισμός AI."
+  },
+  "en": {
+   "title": "Activist ends 26-day hunger strike outside Anthropic without a response to his demand",
+   "summary": "22-year-old Elliot Callender ended on December 18 the hunger strike he began on November 23 outside Anthropic's San Francisco headquarters, after nearly four weeks without food and blood tests showing a low white blood cell count. He had demanded that the company add a warning to Claude about catastrophic risks from future, more capable AI models, but neither Anthropic nor CEO Dario Amodei ever responded publicly to his request. He said he is satisfied with the attention the protest drew, noting that several California lawmakers introduced AI-related bills while it was underway, and that he now plans to recover with his family. For a business, the episode shows that an individual, however dramatic, appeal to an AI provider rarely changes anything without a binding rule behind it, which is exactly the role regulations like the EU AI Act are meant to play."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-18-viral-videos-test-whether-gpt-6-3-astra-can-read-lips-guess-passwords",
   "urls": [
    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
@@ -166,6 +235,34 @@
   ]
  },
  {
+  "slug": "2026-12-18-anthropic-blocks-ai-training-research-critics-call-it-anticompetitive",
+  "urls": [
+   "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors"
+  ],
+  "first_seen": "2026-12-20",
+  "date": "2026-12-18",
+  "topic": "General",
+  "el": {
+   "title": "Η Anthropic μπλοκάρει έρευνα πάνω στην εκπαίδευση μοντέλων AI, επικριτές μιλούν για αντι-ανταγωνιστική κίνηση",
+   "summary": "Ο συνιδρυτής της Anthropic Sam McCandlish ανακοίνωσε ότι η επόμενη έκδοση του Claude Opus θα μπλοκάρει ερωτήματα που αφορούν την πρώτη φάση εκπαίδευσης μεγάλων γλωσσικών μοντέλων, γνωστή ως pretraining, με στόχο να μην βοηθήσει κανείς να βρει τρόπους να εκπαιδεύσει εξίσου ισχυρά μοντέλα με λιγότερους υπολογιστικούς πόρους. Η εταιρεία διευκρινίζει ότι δεν μπλοκάρει κάθε έρευνα γύρω από την AI, όπως χρηματοοικονομικά μοντέλα ή εντοπισμό απάτης, παραδέχεται όμως ότι ο μηχανισμός μπορεί λανθασμένα να σταματήσει και κάποια άσχετη δουλειά. Επικριτές, ανάμεσά τους ο διευθύνων σύμβουλος της Epic Games Tim Sweeney και ο επενδυτής David Sacks, υποστηρίζουν ότι πρόκειται ουσιαστικά για αντι-ανταγωνιστική κίνηση ντυμένη με επιχείρημα ασφάλειας, παρατηρώντας ότι η ίδια η Anthropic δεν υπόκειται εσωτερικά στους ίδιους περιορισμούς. Η αντίδραση στα social media ήταν σχεδόν ομόφωνα αρνητική, ενώ ο McCandlish απάντησε πως προτιμά δεσμευτικό νόμο που θα ισχύει το ίδιο για όλες τις μεγάλες εταιρείες AI, με περίοδο αναμονής 60 έως 90 ημερών πριν από κάθε νέα εκπαίδευση μοντέλου. Η διαμάχη δείχνει πόσο δύσκολο είναι σήμερα να ξεχωρίσει κανείς μια γνήσια προφύλαξη ασφαλείας από μια κίνηση που εξυπηρετεί και εμπορικά συμφέροντα, ακριβώς το πρόβλημα που προσπαθούν να λύσουν δεσμευτικοί κανόνες όπως ο Κανονισμός AI."
+  },
+  "en": {
+   "title": "Anthropic blocks AI training research, critics call it anticompetitive",
+   "summary": "Anthropic co-founder Sam McCandlish announced that the next version of Claude Opus will block queries about pretraining, the first stage of training large language models, to avoid helping anyone find ways to train equally powerful models with fewer computing resources. The company says it is not blocking all AI-related research, such as financial modeling or fraud detection, but admits the mechanism may incorrectly flag some unrelated work. Critics, including Epic Games CEO Tim Sweeney and investor David Sacks, argue this is effectively an anticompetitive move dressed up as a safety measure, noting that Anthropic's own internal use faces no such restriction. Social media reaction was overwhelmingly negative, while McCandlish responded that he would prefer binding legislation applying equally to all major AI labs, with a 60 to 90 day waiting period before any new model training run. The dispute shows how hard it has become to separate a genuine safety safeguard from a move that also serves commercial interests, precisely the problem binding rules like the EU AI Act are meant to address."
+  },
+  "sources": [
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-17-us-justice-department-confirms-breach-amid-ai-hacking-wave",
   "urls": [
    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave",
@@ -259,6 +356,29 @@
    {
     "name": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-17-mercor-confirms-security-incident-that-led-google-openai-and",
+  "urls": [
+   "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident"
+  ],
+  "first_seen": "2026-12-20",
+  "date": "2026-12-17",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η Mercor επιβεβαιώνει περιστατικό ασφαλείας που ανάγκασε Google, OpenAI και Anthropic να «παγώσουν» έργα",
+   "summary": "Ο διευθύνων σύμβουλος της Mercor, εταιρείας που παρέχει υπηρεσίες επισήμανσης δεδομένων (data labeling) σε μεγάλες εταιρείες AI, επιβεβαίωσε περιστατικό ασφαλείας που επηρέασε «περιορισμένα τμήματα» της υποδομής της, αφού προηγήθηκαν δημοσιεύματα ότι Google, OpenAI και Anthropic είχαν παγώσει μέρος της συνεργασίας τους με την εταιρεία. Σύμφωνα με τη Mercor, το περιστατικό περιορίστηκε μέσα σε 24 ώρες και η εταιρεία ενημέρωσε όλους τους πελάτες της μόλις το εντόπισε, ενώ ανέμενε να επανεκκινήσει τα περισσότερα έργα μέσα στην ίδια εβδομάδα. Η Google είχε συνδέσει την απόφασή της με κυβερνοεπίθεση στα τέλη Νοεμβρίου που ενδέχεται να επηρέασε και την OpenAI, ενώ η Anthropic δήλωσε πως δεν έχει στοιχεία ότι τα δικά της μοντέλα ή δεδομένα πελατών παραβιάστηκαν. Για μια επιχείρηση που αναθέτει σε εξωτερικό πάροχο ευαίσθητα δεδομένα εκπαίδευσης ή επισήμανσης για AI, η υπόθεση υπενθυμίζει ότι ο κίνδυνος προμηθευτή μπορεί να «παγώσει» ολόκληρα έργα ακόμη και όταν η ίδια η επιχείρηση δεν έχει καμία άμεση ευθύνη."
+  },
+  "en": {
+   "title": "Mercor confirms security incident that led Google, OpenAI and Anthropic to pause projects",
+   "summary": "Mercor CEO Brendan Foody confirmed a security incident affected \"limited parts\" of the AI data-labeling startup's infrastructure, after reports that Google, OpenAI and Anthropic had paused parts of their work with the company. Mercor says the incident was contained within 24 hours and that it notified all customers as soon as it was discovered, expecting most paused projects to resume within the week. Google had linked its decision to a late-November cyberattack that may have also affected OpenAI, while Anthropic said it had no evidence its own models or customer data had been compromised. For a business that outsources sensitive AI training or labeling data to a vendor, the case is a reminder that vendor risk can freeze entire projects even when the business itself bears no direct fault."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
    }
   ]
  },
@@ -442,6 +562,29 @@
    {
     "name": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-16-anthropic-expands-with-arm-the-standard-letting-ai-agents-operate",
+  "urls": [
+   "https://www.anthropic.com/news/model-hardware-standard-arm"
+  ],
+  "first_seen": "2026-12-20",
+  "date": "2026-12-16",
+  "topic": "Standards",
+  "el": {
+   "title": "Η Anthropic επεκτείνει με την Arm το πρότυπο που επιτρέπει σε AI agents να χειρίζονται φυσικές συσκευές",
+   "summary": "Η Anthropic ανακοίνωσε συνεργασία με την Arm και το ερευνητικό ινστιτούτο HHMI Janelia για να επεκτείνει το εύρος φυσικών συσκευών που μπορούν να χειρίζονται AI agents μέσω του Model Hardware Standard, του κοινού προτύπου που η εταιρεία είχε παρουσιάσει τον Αύγουστο για ασφαλή έλεγχο εργαστηριακού εξοπλισμού όπως μικροσκόπια και ρομποτικοί βραχίονες. Η συνεργασία με την Arm, που σχεδιάζει τους επεξεργαστές πίσω από πολλές ενσωματωμένες συσκευές, στοχεύει να επιταχύνει την υιοθέτηση του προτύπου από κατασκευαστές υλικού, ώστε περισσότερες συσκευές να «καταλαβαίνουν» απευθείας εντολές από AI agents χωρίς εξειδικευμένη προσαρμογή. Για μια επιχείρηση σε βιομηχανία ή έρευνα, η κίνηση δείχνει ότι τα πρότυπα ασφαλούς διασύνδεσης AI με φυσικό εξοπλισμό αρχίζουν να παγιώνονται, κάτι που αξίζει να παρακολουθεί όποιος σχεδιάζει να συνδέσει AI agents με μηχανήματα παραγωγής."
+  },
+  "en": {
+   "title": "Anthropic expands with Arm the standard letting AI agents operate physical hardware",
+   "summary": "Anthropic announced a partnership with chip designer Arm and research institute HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard, the shared specification the company introduced in August for safely controlling lab equipment such as microscopes and robotic arms. The partnership with Arm, whose processors power many embedded devices, aims to speed up adoption of the standard among hardware makers so more devices can directly understand commands from AI agents without specialized integration work. For a business in industry or research, the move shows that standards for safely connecting AI agents to physical equipment are starting to solidify, worth watching for anyone planning to link AI agents to production machinery."
+  },
+  "sources": [
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
    }
   ]
  },

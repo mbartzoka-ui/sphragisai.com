@@ -552,3 +552,8 @@ coppa
 
 # --- 2026-12-18 ---
 skill rotsquatting
+
+# --- 2026-12-20 ---
+pretraining
+compute multiplier
+data labeling
