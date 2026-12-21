@@ -557,3 +557,7 @@ skill rotsquatting
 pretraining
 compute multiplier
 data labeling
+
+# --- 2026-12-21 ---
+goal drift
+ai slop
