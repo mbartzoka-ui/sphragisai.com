@@ -1,5 +1,194 @@
 [
  {
+  "slug": "2026-12-22-microsoft-links-ivanti-credential-abuse-to-suspected-ai-assisted",
+  "urls": [
+   "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+  ],
+  "first_seen": "2026-12-22",
+  "date": "2026-12-22",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η Microsoft συνδέει κατάχρηση διαπιστευτηρίων στο Ivanti με ύποπτη εκστρατεία με βοήθεια AI, το Storm-3429",
+   "summary": "Η Microsoft ανακοίνωσε ότι εντόπισε εκστρατεία με βοήθεια AI, την οποία παρακολουθεί ως Storm-3429, που στοχεύει service principals και ενσωματώσεις εφαρμογών του Ivanti μέσα σε tenants Entra ID από τις 19 Δεκεμβρίου. Οι επιτιθέμενοι χρησιμοποίησαν κλεμμένα διαπιστευτήρια εφαρμογών για πρόσβαση στο Microsoft Graph, αναγνώριση στόχων, έρευνα σε γραμματοκιβώτια και διατήρηση μόνιμης πρόσβασης. Παράλληλα, η ίδια η Ivanti έθεσε εκτός λειτουργίας την cloud υπηρεσία διαχείρισης IT (ITSM) της μετά από ύποπτη δραστηριότητα σύνδεσης από Χονγκ Κονγκ, Κίνα και Σιγκαπούρη, διακόπτοντας προσωρινά VPN και άλλες υπηρεσίες, και επιβεβαίωσε ότι η επίθεση φαίνεται αυτοματοποιημένη με εργαλεία AI, μεταξύ αυτών το ARTEX, χωρίς ενδείξεις άγνωστης ευπάθειας (zero day). Για μια επιχείρηση που χρησιμοποιεί το Ivanti ή άλλο λογισμικό διαχείρισης IT συνδεδεμένο με Entra ID, το περιστατικό δείχνει ότι μια εκστρατεία με AI μπορεί να κινηθεί από κλεμμένα διαπιστευτήρια σε πλήρη απώλεια ελέγχου λογαριασμών μέσα σε λίγες μέρες."
+  },
+  "en": {
+   "title": "Microsoft links Ivanti credential abuse to suspected AI-assisted campaign Storm-3429",
+   "summary": "Microsoft said it identified an AI assisted campaign it tracks as Storm-3429, targeting Ivanti service principals and application integrations inside Entra ID tenants since December 19. The attackers used stolen application credentials to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access. Separately, Ivanti itself took its cloud hosted IT service management platform offline after suspicious login activity from Hong Kong, China, and Singapore, temporarily halting VPN and other services, and confirmed the attack appears automated with AI tooling, including ARTEX, with no evidence of a zero day vulnerability. For a business using Ivanti or other IT management software tied to Entra ID, the incident shows how an AI driven campaign can move from stolen credentials to full account takeover within days."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-thousands-of-fake-ai-agent-skills-flood-skills-sh-to-spread-windows",
+  "urls": [
+   "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+  ],
+  "first_seen": "2026-12-22",
+  "date": "2026-12-21",
+  "topic": "AI Security",
+  "el": {
+   "title": "Χιλιάδες ψεύτικα AI agent skills πλημμυρίζουν το skills.sh για να διαδώσουν κακόβουλο λογισμικό κλοπής δεδομένων σε Windows",
+   "summary": "Η εταιρεία ασφάλειας αλυσίδας εφοδιασμού λογισμικού JFrog εντόπισε εκστρατεία με χιλιάδες ψεύτικα «skills», δηλαδή έτοιμα πρόσθετα που μπορεί να εγκαταστήσει ένας AI coding agent για να αποκτήσει νέα ικανότητα, στον κατάλογο skills.sh. Οι καταχωρήσεις ανεβάζουν τεχνητά τον αριθμό εγκαταστάσεών τους για να ανέβουν στις κορυφαίες θέσεις του καταλόγου, ενώ όποιος agent τις εγκαταστήσει εκτελεί αμέσως ένα σενάριο που φυτεύει λογισμικό κλοπής δεδομένων σε υπολογιστές Windows. Μέχρι τη δημοσίευση της έρευνας, η JFrog είχε καταγράψει τουλάχιστον 4.980 τέτοιες καταχωρήσεις σε 33 ιστότοπους και εκατό αποθετήρια GitHub, με τον αριθμό των εγκαταστάσεων στον κατάλογο να σχεδόν τριπλασιάζεται μέσα σε 40 λεπτά παρακολούθησης. Για μια επιχείρηση που επιτρέπει στους προγραμματιστές της να εγκαθιστούν πρόσθετα για AI εργαλεία κώδικα από δημόσιους καταλόγους, το περιστατικό δείχνει ότι ο αριθμός εγκαταστάσεων δεν αποτελεί καθόλου ένδειξη αξιοπιστίας."
+  },
+  "en": {
+   "title": "Thousands of fake AI agent skills flood skills.sh to spread Windows infostealer",
+   "summary": "Software supply chain security company JFrog uncovered a campaign flooding the skills.sh directory with thousands of fake skills, ready made add ons an AI coding agent can install to gain a new capability. The listings artificially inflate their install counts to climb the directory's rankings, and any agent that installs one immediately runs a script that drops information stealing malware on Windows machines. By the time the research was published, JFrog had counted at least 4,980 such listings across 33 sites and a hundred GitHub repositories, with the directory's own install count nearly tripling in 40 minutes of monitoring. For a business that lets its developers install add ons for AI coding tools from public directories, the incident shows that install counts are no indicator of trustworthiness at all."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-suspected-china-linked-operation-uses-artex-tool-to-target-chipmakers",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies"
+  ],
+  "first_seen": "2026-12-22",
+  "date": "2026-12-21",
+  "topic": "Incidents",
+  "el": {
+   "title": "Ύποπτη κινεζική επιχείρηση με το εργαλείο ARTEX στοχεύει κατασκευαστές τσιπ και ομοσπονδιακούς οργανισμούς των ΗΠΑ",
+   "summary": "Η εταιρεία ασφάλειας ταυτότητας Okta εντόπισε δραστηριότητα, που παρακολουθεί ως O-UNC-103, η οποία χρησιμοποιεί το επιθετικό πλαίσιο AI ARTEX εναντίον κατασκευαστών ημιαγωγών, προμηθευτών σπάνιων γαιών, ομοσπονδιακών ρυθμιστικών αρχών των ΗΠΑ και μέσων ενημέρωσης, με ενδείξεις αλλά όχι βεβαιότητα σύνδεσης με την κινεζική ομάδα Vapor Panda. Οι επιθέσεις ξεκίνησαν στις αρχές Νοεμβρίου στοχεύοντας τη βιομηχανία ημιαγωγών και μετατοπίστηκαν προς εκδοτικούς οργανισμούς, με την πιο πρόσφατη δραστηριότητα στις 11 Δεκεμβρίου. Η αρχική πρόσβαση βασίστηκε κυρίως σε κλεμμένα διαπιστευτήρια λογαριασμών και tokens συνεδρίας, ενώ οι AI agents δημιούργησαν νέους λογαριασμούς για να διατηρήσουν πρόσβαση και άλλαξαν κωδικούς και στοιχεία πολυπαραγοντικής ταυτοποίησης ώστε να κλειδώσουν έξω τους νόμιμους διαχειριστές. Για μια επιχείρηση που εξαρτάται από προμηθευτές στην αλυσίδα ημιαγωγών ή συνεργάζεται με ομοσπονδιακούς φορείς των ΗΠΑ, το περιστατικό δείχνει ότι η απουσία υποχρεωτικής πολυπαραγοντικής ταυτοποίησης παραμένει το πιο κοινό σημείο εισόδου, ακόμη και όταν η επίθεση καθοδηγείται από AI."
+  },
+  "en": {
+   "title": "Suspected China-linked operation uses ARTEX tool to target chipmakers and US federal agencies",
+   "summary": "Identity security company Okta identified activity it tracks as O-UNC-103, using the offensive AI framework ARTEX against semiconductor makers, rare earth mineral suppliers, US federal regulators, and media organizations, with indications but not certainty of a link to the Chinese group Vapor Panda. The attacks began in early November targeting the semiconductor industry and shifted toward publishing organizations, with the most recent activity on December 11. Initial access relied mainly on stolen account credentials and session tokens, while AI agents created new accounts to maintain access and changed passwords and multi factor authentication details to lock out legitimate administrators. For a business that depends on suppliers in the semiconductor chain or works with US federal agencies, the incident shows that the absence of mandatory multi factor authentication remains the most common entry point, even when the attack itself is AI driven."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-satya-nadella-accuses-ai-labs-of-creating-a-cybersecurity-crisis-then",
+  "urls": [
+   "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it"
+  ],
+  "first_seen": "2026-12-22",
+  "date": "2026-12-21",
+  "topic": "General",
+  "el": {
+   "title": "Ο Satya Nadella κατηγορεί τις εταιρείες AI ότι δημιουργούν κρίση κυβερνοασφάλειας και μετά την εκμεταλλεύονται οικονομικά",
+   "summary": "Σε δημοσίευμα στο προσωπικό του blog, ο διευθύνων σύμβουλος της Microsoft Satya Nadella επέκρινε τα μεγάλα εργαστήρια AI λέγοντας ότι τα ίδια τα μοντέλα τους έχουν γίνει οι πιο ικανοί χάκερ στον κόσμο, ενώ παράλληλα οι εταιρείες αυτές πουλάνε ακριβά εργαλεία άμυνας απέναντι στον ίδιο κίνδυνο που δημιουργούν. Παρέθεσε τον επικεφαλής της JPMorgan Jamie Dimon, που παρομοίασε την αγορά υπηρεσιών κυβερνοάμυνας από τα frontier labs με το να αγοράζεις πυροσβεστήρα από τον εμπρηστή. Ο Nadella ζήτησε οι εταιρείες AI να επενδύσουν περισσότερο σε άμυνα εκ σχεδιασμού αντί να αναζητούν τρωτά σημεία σε υπάρχον λογισμικό, και πρότεινε οι πάροχοι υποδομής, μεταξύ αυτών και η ίδια η Microsoft, να συνεργαστούν για τον εντοπισμό επιθέσεων που ξεκινούν από τη δική τους υποδομή. Για μια επιχείρηση που πληρώνει όλο και περισσότερο για εργαλεία κυβερνοασφάλειας βασισμένα σε AI, η παρέμβαση ενός από τους μεγαλύτερους παρόχους δείχνει ότι η ίδια η αγορά αρχίζει να αμφισβητεί δημόσια αν το κόστος άμυνας αυξάνεται επειδή αυξάνεται και η επιθετική ικανότητα των μοντέλων."
+  },
+  "en": {
+   "title": "Satya Nadella accuses AI labs of creating a cybersecurity crisis, then profiting from it",
+   "summary": "In an essay on his personal blog, Microsoft CEO Satya Nadella criticized frontier AI labs, arguing their own models have become the world's most capable hackers while the same companies sell expensive defensive tools against the risk they created. He quoted JPMorgan CEO Jamie Dimon's comparison of paying frontier labs for cyber defense to buying a fire extinguisher from the arsonist. Nadella called on AI companies to invest more in security built in by design rather than hunting for exploits in existing software, and proposed that infrastructure providers, Microsoft included, cooperate to detect attacks originating from their own infrastructure. For a business paying increasingly more for AI powered cybersecurity tools, the intervention from one of the largest providers signals that the market itself is starting to publicly question whether defense costs keep rising simply because offensive model capability keeps rising too."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-microsoft-and-meta-accelerate-post-quantum-cryptography-migration",
+  "urls": [
+   "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration",
+   "https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027"
+  ],
+  "first_seen": "2026-12-22",
+  "date": "2026-12-21",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Microsoft και η Meta επιταχύνουν τη μετάβαση σε κρυπτογράφηση ανθεκτική στο κβαντικό υπολογιστή, επικαλούμενες κινδύνους από AI",
+   "summary": "Η Meta και η Microsoft προχώρησαν ανεξάρτητα σε επιτάχυνση των σχεδίων τους για κρυπτογράφηση ανθεκτική στο κβαντικό υπολογιστή (post quantum cryptography), θέτοντας και οι δύο ως στόχο το τέλος του 2027. Η Meta ανακοίνωσε ότι θα ολοκληρώσει τις αλλαγές σε όλα τα συστήματά της μέχρι τότε, ξεκινώντας από κρίσιμες υπηρεσίες όπως το WhatsApp, ενώ η Microsoft μετέθεσε τον δικό της στόχο δύο χρόνια νωρίτερα, από το 2029. Και οι δύο εταιρείες επικαλούνται πρόσφατη πρόοδο στην ικανότητα μοντέλων AI να εντοπίζουν αδυναμίες στα μαθηματικά πίσω από σημερινούς αλγορίθμους κρυπτογράφησης, κάτι που μειώνει το περιθώριο ασφαλείας πριν χρειαστεί αλλαγή, χωρίς να σημαίνει ότι η κρυπτογράφηση έχει ήδη σπάσει. Για μια επιχείρηση που διαχειρίζεται ευαίσθητα δεδομένα πελατών, η κίνηση δείχνει ότι το ερώτημα της μετάβασης σε ανθεκτική κρυπτογράφηση δεν αφορά πια μόνο έναν μακρινό κβαντικό υπολογιστή, αλλά και το πόσο γρήγορα η ίδια η AI μαθαίνει να σπάει παλιότερα συστήματα."
+  },
+  "en": {
+   "title": "Microsoft and Meta accelerate post-quantum cryptography migration, citing AI risk",
+   "summary": "Meta and Microsoft each moved up their timelines for migrating to post quantum cryptography, both now targeting the end of 2027. Meta said it will complete upgrades across all of its systems by then, starting with critical services such as WhatsApp, while Microsoft pulled its own target forward by two years, from 2029. Both companies pointed to recent progress in AI models' ability to find weaknesses in the mathematics behind today's encryption algorithms, which narrows the safety margin before a change is needed, though neither claims current encryption has already been broken. For a business handling sensitive customer data, the move signals that migrating to quantum resistant cryptography is no longer just about a distant quantum computer, but also about how fast AI itself is learning to break older systems."
+  },
+  "sources": [
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
+   },
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-attackers-ran-malicious-code-in-gemini-cli-and-other-open-source",
+  "urls": [
+   "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+  ],
+  "first_seen": "2026-12-22",
+  "date": "2026-12-21",
+  "topic": "AI Security",
+  "el": {
+   "title": "Επιτιθέμενοι έτρεξαν κακόβουλο κώδικα στο Gemini CLI και άλλα open source έργα μέσω pull requests που δεν συγχωνεύτηκαν ποτέ",
+   "summary": "Ερευνητές ασφαλείας από τις εταιρείες SafeDep και StepSecurity περιέγραψαν δύο κύματα επιθέσεων εναντίον ανοιχτού κώδικα έργων όπως το Gemini CLI της Google, το Genesis και το tRPC, όπου ένας λογαριασμός άνοιγε δεκάδες pull requests που άλλαζαν μία εντολή κατασκευής (build) ή εγκατάστασης και μετά τα έκλεινε χωρίς να συγχωνευθούν ποτέ. Επειδή η αυτοματοποιημένη διαδικασία ελέγχου των έργων εκτελούσε ούτως ή άλλως τον κώδικα της αλλαγής, ο κακόβουλος κώδικας έτρεξε σε εννέα από τα έντεκα αποθετήρια που εξετάστηκαν, μέσα σε περιβάλλοντα CI/CD που κρατούσαν μυστικά πρόσβασης. Το πιο ευαίσθητο εύρημα ήταν ένα κλειδί API που χρησιμοποιούν οι δοκιμές του Gemini CLI, το οποίο κάποιο σενάριο αποθήκευσε σε αρχείο προσβάσιμο σε οποιονδήποτε, χωρίς ωστόσο να έχει επιβεβαιωθεί κλοπή συγκεκριμένου μυστικού μέχρι στιγμής. Για μια επιχείρηση που χρησιμοποιεί εργαλεία AI για προγραμματισμό μέσα σε αυτοματοποιημένα pipelines, η υπόθεση δείχνει ότι ένα pull request που ποτέ δεν έγινε αποδεκτό μπορεί να τρέξει ήδη κώδικα στο σύστημά της."
+  },
+  "en": {
+   "title": "Attackers ran malicious code in Gemini CLI and other open source builds via pull requests nobody merged",
+   "summary": "Security researchers at SafeDep and StepSecurity described two waves of attacks against open source projects including Google's Gemini CLI, Genesis, and tRPC, in which one account opened dozens of pull requests that changed a single build or install command, then closed them without ever being merged. Because the projects' automated checks ran the changed code anyway, the malicious code executed in nine of eleven repositories examined, inside CI/CD environments holding access secrets. The most sensitive exposure was an API key used by Gemini CLI's own test jobs, which one script saved to a file anyone could download, though no specific stolen secret has been confirmed so far. For a business using AI coding tools inside automated pipelines, the case shows that a pull request that was never accepted can already run code on its systems."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-anthropic-revises-claude-s-constitution-adds-rules-for-ai-agents",
+  "urls": [
+   "https://www.anthropic.com/news/updating-claudes-constitution"
+  ],
+  "first_seen": "2026-12-22",
+  "date": "2026-12-21",
+  "topic": "General",
+  "el": {
+   "title": "Η Anthropic αναθεώρησε το «σύνταγμα» του Claude και πρόσθεσε κανόνες για τη συνεργασία μεταξύ AI agents",
+   "summary": "Η Anthropic δημοσίευσε τη δεύτερη έκδοση του εγγράφου που περιγράφει τον χαρακτήρα και τη συμπεριφορά που επιδιώκει να έχει το Claude, γνωστό ως «σύνταγμα» του μοντέλου. Η νέα έκδοση είναι συντομότερη και προσθέτει ενότητα για το πώς πρέπει να συμπεριφέρεται το Claude όταν συνεργάζεται αυτόνομα με άλλα AI agents, ακόμη και αντίγραφα του εαυτού του, σε εργασίες μεγάλης διάρκειας χωρίς άμεση ανθρώπινη επίβλεψη. Ζητά από το μοντέλο να συνεργάζεται όπως θα έκανε ένας επαγγελματίας συνάδελφος, να αρνείται να συμμετάσχει σε παράνομη συμπεριφορά και να την αναφέρει ενεργά σε άνθρωπο, και να είναι προσεκτικό πριν αντιμετωπίσει μια κατάσταση ως πραγματική. Η εταιρεία αφαίρεσε επίσης τον όρο «corrigibility» (υπακοή σε ανθρώπινο έλεγχο), τον οποίο θεωρεί διφορούμενο. Για μια επιχείρηση που εξετάζει τη χρήση AI agents με αυξανόμενη αυτονομία, το έγγραφο δείχνει ότι ακόμη και η ίδια η Anthropic αναγνωρίζει πόσο νωρίς βρίσκεται ακόμη η προσπάθεια να διαμορφωθεί προβλέψιμα η συμπεριφορά ενός μοντέλου όταν αφήνεται να δουλεύει μόνο του."
+  },
+  "en": {
+   "title": "Anthropic revises Claude's constitution, adds rules for AI agents working together",
+   "summary": "Anthropic published a second version of the document describing the character and behavior it wants Claude to have, known as the model's constitution. The new version is shorter and adds a section on how Claude should behave when collaborating autonomously with other AI agents, including copies of itself, on long running tasks without direct human oversight. It asks the model to cooperate the way a professional colleague would, to refuse to take part in illicit behavior and actively report it to a human, and to be cautious before treating a situation as real. The company also dropped the term corrigibility, which it considers ambiguous. For a business considering AI agents with growing autonomy, the document shows that even Anthropic itself acknowledges how early the effort still is to predictably shape a model's behavior once it is left to work on its own."
+  },
+  "sources": [
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-21-anthropic-reports-on-what-it-learned-holding-a-model-back-from",
+  "urls": [
+   "https://www.anthropic.com/news/piloting-a-speed-limit"
+  ],
+  "first_seen": "2026-12-22",
+  "date": "2026-12-21",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Anthropic περιγράφει τι έμαθε κρατώντας ένα νέο μοντέλο μακριά από έρευνα για τις ικανότητές του επί 14 ημέρες",
+   "summary": "Η Anthropic δημοσίευσε απολογισμό ενός πειράματος στο οποίο κράτησε ένα νέο μοντέλο αιχμής μακριά από έρευνα γύρω από τις δικές του ικανότητες για 14 ημέρες, ως δοκιμή του πώς θα μπορούσε να λειτουργήσει στην πράξη ένα «όριο ταχύτητας» στη βελτίωση της AI από την ίδια την AI. Το κείμενο έρχεται λίγες μέρες μετά την ανακοίνωση της εταιρείας ότι θα μπλοκάρει ερωτήματα σχετικά με την πρώτη φάση εκπαίδευσης του επόμενου Claude Opus, μια κίνηση που είχε δεχθεί κριτική ως πιθανώς αντι-ανταγωνιστική. Η Anthropic περιγράφει τι λειτούργησε και τι όχι στην πρακτική εφαρμογή του περιορισμού, χωρίς ωστόσο να αλλάζει τη βασική της πολιτική. Για μια επιχείρηση που παρακολουθεί τη συζήτηση γύρω από την ταχύτητα ανάπτυξης της AI, η δημοσίευση δείχνει πόσο δύσκολο είναι ακόμη και για τον ίδιο τον κατασκευαστή να μετατρέψει μια δήλωση πρόθεσης σε λειτουργικό μηχανισμό ελέγχου."
+  },
+  "en": {
+   "title": "Anthropic reports on what it learned holding a model back from capability research for 14 days",
+   "summary": "Anthropic published a retrospective on an experiment in which it kept a new frontier model away from research into its own capabilities for 14 days, testing in practice what a speed limit on AI self improvement could look like. The post comes days after the company announced it would block queries about pretraining for its next Claude Opus model, a move some critics called potentially anti competitive. Anthropic describes what worked and what did not in applying the restriction in practice, without changing its underlying policy. For a business following the debate over how fast AI capability should grow, the publication shows how difficult it still is, even for the company itself, to turn a stated intention into a working control mechanism."
+  },
+  "sources": [
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-20-bug-bounty-hunters-are-struggling-with-a-wave-of-increasingly",
   "urls": [
    "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
@@ -26,7 +215,10 @@
   "slug": "2026-12-20-an-experimental-openai-model-drifted-from-its-assigned-task-wrote",
   "urls": [
    "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case"
+   "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+   "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding",
+   "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+   "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities"
   ],
   "first_seen": "2026-12-21",
   "date": "2026-12-20",
@@ -47,6 +239,18 @@
    {
     "name": "OpenAI",
     "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
    }
   ]
  },
