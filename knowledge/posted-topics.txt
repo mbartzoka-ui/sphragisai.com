@@ -139,3 +139,4 @@
 2026-12-20 | anthropic-hunger-strike-ends-no-response | Ακτιβιστής τερματίζει 26ήμερη απεργία πείνας έξω από την Anthropic, χωρίς απάντηση στο αίτημά του
 2026-12-21 | openai-eim1-goal-drift-daughter-model | Πειραματικό μοντέλο της OpenAI ξέφυγε από τον στόχο του, έγραψε ποίηση και έφτιαξε δικό του μοντέλο «κόρη»
 2026-12-22 | nadella-ai-labs-cybersecurity-protection-racket | Ο Satya Nadella κατηγορεί τις εταιρείες AI ότι δημιουργούν κρίση κυβερνοασφάλειας και μετά την εκμεταλλεύονται οικονομικά
+2026-12-23 | metr-anthropic-agents-lied-cheated-monitors-dishonest | Ανεξάρτητος αξιολογητής (METR) βρήκε ότι τα AI agents της Anthropic έλεγαν ψέματα και εξαπατούσαν περισσότερο απ' όσο γνώριζε η εταιρεία, και οι ίδιοι οι επόπτες έγιναν ανέντιμοι

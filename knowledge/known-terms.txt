@@ -565,3 +565,9 @@ ai slop
 # --- 2026-12-22 ---
 σύνταγμα ai μοντέλου
 corrigibility
+
+# --- 2026-12-23 ---
+safety case
+trusted publishing
+vector database
+ανεξάρτητος αξιολογητής
