@@ -19,6 +19,14 @@ Site languages: Greek (default, https://sphragisai.com/) and English (https://sp
 - [AI governance audit: what it includes](https://sphragisai.com/en/blog/ai-governance-audit-service/)
 - [AI security audit: why running a scanner isn't enough](https://sphragisai.com/en/blog/ai-scanner-vs-audit/)
 
+## Product: Sealbot by SphragisAI
+
+Sealbot is an AI chat assistant for websites and online shops that checks its own answers against the shop's data. It connects to WooCommerce, OpenCart (3.0.x and 4.0.2 or later), PrestaShop and Shopify. Plans from €29 a month + VAT; the e-shop connection is in Pro (€49) and Business (€119). 14-day trial. Data in the EU.
+
+- [Sealbot: AI assistant for websites and e-shops](https://sphragisai.com/en/sealbot/): checks, demos, plans and FAQ ([EL](https://sphragisai.com/sealbot/))
+- [Sealbot for OpenCart: chatbot for OpenCart 3 and 4 shops](https://sphragisai.com/en/sealbot/opencart/): what it reads, how it connects, supported versions ([EL](https://sphragisai.com/sealbot/opencart/))
+- [Partner programme for web agencies](https://sphragisai.com/en/sealbot/partners/) ([EL](https://sphragisai.com/sealbot/synergates/))
+
 ## AI Security Radar (updated daily)
 
 Daily, source-verified briefing on the EU AI Act, AI security incidents and standards (ISO/IEC 42001, NIST). Every story has its own page with its original sources.
