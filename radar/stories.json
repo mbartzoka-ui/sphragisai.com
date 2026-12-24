@@ -1,8 +1,107 @@
 [
  {
+  "slug": "2026-12-23-sam-altman-proposes-a-new-us-federal-agency-for-ai-safety",
+  "urls": [
+   "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-23",
+  "topic": "AI Act",
+  "el": {
+   "title": "Ο Sam Altman προτείνει νέο ομοσπονδιακό φορέα στις ΗΠΑ για την ασφάλεια της AI",
+   "summary": "Ο διευθύνων σύμβουλος της OpenAI, Sam Altman, ζήτησε σε ανάρτησή του στο X τη δημιουργία νέου ομοσπονδιακού φορέα στις ΗΠΑ που θα προστατεύει το κοινό από βλάβες της AI, εστιάζοντας όμως μόνο στα πιο ισχυρά εργαστήρια και σε συστήματα «εύλογα ικανά να προκαλέσουν καταστροφική βλάβη». Τα συστήματα αυτά θα έπρεπε να τηρούν κοινά όρια ικανοτήτων και να περνούν από απαιτήσεις τεκμηρίωσης ασφάλειας προτού προχωρήσουν πέρα από αυτά τα όρια. Ο Altman έγραψε ότι «τα μοντέλα είναι πλέον εξυπνότερα από τους ανθρώπους σε ορισμένους σημαντικούς τομείς», χαρακτηρίζοντας τη στιγμή ποιοτική αλλαγή που απαιτεί ομοσπονδιακή προσοχή, ενώ ανέφερε πως η δέσμευση της OpenAI για ασφάλεια δεν εξαρτάται από το αν ή πώς θα ρυθμίσουν οι κυβερνήσεις την τεχνολογία. Η πρόταση έρχεται μήνες αφότου ο ίδιος, ο διευθύνων σύμβουλος της Anthropic Dario Amodei και ο Elon Musk συμφώνησαν δημόσια ότι χρειάζεται επιβράδυνση στον ρυθμό ανάπτυξης της AI, χωρίς όμως ακόμη λεπτομέρειες για τη δομή ή τις εξουσίες του νέου φορέα."
+  },
+  "en": {
+   "title": "Sam Altman proposes a new US federal agency for AI safety",
+   "summary": "OpenAI CEO Sam Altman called in a post on X for the creation of a new US federal agency to protect the public from AI harms, focused specifically on the most capable labs and on systems \"reasonably capable of causing catastrophic harm.\" Those systems would need to follow common capability limits and meet safety-case requirements before advancing past them. Altman wrote that \"models are now smarter than people in some important ways,\" describing it as a qualitative shift requiring federal attention, while adding that OpenAI's own safety commitments don't depend on whether or how governments choose to regulate. The proposal follows months after Altman, Anthropic CEO Dario Amodei and Elon Musk publicly agreed that the pace of AI development needs to slow down, though no details on the new agency's structure or powers have been given yet."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-23-russian-speaking-attacker-used-an-ai-pentesting-tool-to-breach-five",
+  "urls": [
+   "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-23",
+  "topic": "AI Security",
+  "el": {
+   "title": "Ρωσόφωνος επιτιθέμενος χρησιμοποίησε εργαλείο AI για πεντεστ και παραβίασε πέντε ιστοσελίδες παιχνιδιών και λογισμικού",
+   "summary": "Ερευνητές της Censys αποκάλυψαν καμπάνια στην οποία ρωσόφωνος επιτιθέμενος χρησιμοποίησε το PentestCode, ανοιχτού κώδικα εργαλείο δοκιμών διείσδυσης βασισμένο σε πολλαπλά AI agents, για να παραβιάσει πέντε γνωστές ιστοσελίδες παιχνιδιών και λήψης λογισμικού, ανάμεσά τους το Vimm's Lair και το Windows10Download, αντικαθιστώντας τους συνδέσμους λήψης με κακόβουλο λογισμικό. Η καμπάνια αφορούσε συνολικά 36 domains, με τον επιτιθέμενο να δίνει στο AI agent σύντομες οδηγίες στα ρωσικά, όπως εντολή να αντικαταστήσει τους συνδέσμους λήψης των ιστοσελίδων με δικό του αρχείο εγκατάστασης. Η αποκάλυψη έγινε δυνατή επειδή πάνω από 3.060 αρχεία, ανάμεσά τους αρχεία καταγραφής δραστηριότητας του ίδιου του AI agent, έμειναν δημόσια προσβάσιμα στην υποδομή του επιτιθέμενου. Το κακόβουλο λογισμικό που εγκαθιστούσε εξαιρούσε τον εαυτό του από τον Microsoft Defender, προσπαθούσε να ανέβει σε προνόμια και έκανε τον υπολογιστή να «κολλάει» αν κάποιος προσπαθούσε να το τερματίσει, δείχνοντας πόσο λεπτομερές μπορεί να γίνει ένα επιθετικό εργαλείο AI όταν αφήνεται να δουλέψει ουσιαστικά μόνο του."
+  },
+  "en": {
+   "title": "Russian-speaking attacker used an AI pentesting tool to breach five gaming and software download sites",
+   "summary": "Censys researchers uncovered a campaign in which a Russian-speaking attacker used PentestCode, an open-source multi-agent AI penetration-testing framework, to compromise five well-known gaming and software download sites, including Vimm's Lair and Windows10Download, replacing their download links with malware. The campaign spanned 36 domains in total, with the attacker giving the AI agent short instructions in Russian, including a command to substitute the sites' download links with its own installer. The campaign came to light because more than 3,060 files, including the AI agent's own activity logs, were left publicly accessible on the attacker's infrastructure. The malware it installed excluded itself from Microsoft Defender, attempted to escalate privileges, and crashed the host if someone tried to terminate it, showing how detailed an AI attack tool can get when left largely to operate on its own."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-23-palo-alto-networks-to-acquire-israeli-startup-terra-security-to",
+  "urls": [
+   "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-23",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Palo Alto Networks εξαγοράζει την ισραηλινή Terra Security για να αντιμετωπίσει απειλές από επιθέσεις με AI",
+   "summary": "Η Palo Alto Networks ανακοίνωσε ότι εξαγοράζει την ισραηλινή startup κυβερνοασφάλειας Terra Security, που χρησιμοποιεί AI agents μαζί με ανθρώπους δοκιμαστές για να προσομοιώνει επιθέσεις σε δίκτυα και εφαρμογές και να εντοπίζει αδυναμίες πριν τις εκμεταλλευτούν πραγματικοί επιτιθέμενοι. Το ισραηλινό μέσο Calcalist ανέφερε τίμημα 550 εκατομμυρίων δολαρίων, αριθμό που δεν επιβεβαίωσαν επίσημα οι δύο εταιρείες. Ο διευθύνων σύμβουλος της Palo Alto, Nikesh Arora, δήλωσε ότι η Terra θα «βοηθήσει οργανισμούς να βρουν και να διορθώσουν εκμεταλλεύσιμες ευπάθειες πριν προλάβουν να τις αξιοποιήσουν επιτιθέμενοι με AI», κίνηση που συνδέεται με την άνοδο επιθέσεων που επιταχύνονται από εργαλεία ανοιχτού κώδικα."
+  },
+  "en": {
+   "title": "Palo Alto Networks to acquire Israeli startup Terra Security to tackle AI-driven attack threats",
+   "summary": "Palo Alto Networks announced it will acquire Israeli cybersecurity startup Terra Security, which uses AI agents alongside human testers to simulate attacks on networks and web applications and find weaknesses before real attackers can exploit them. Israeli outlet Calcalist reported a price tag of $550 million, a figure the companies have not officially confirmed. Palo Alto CEO Nikesh Arora said Terra will \"help organizations find and fix exploitable vulnerabilities before AI attackers can weaponize them,\" a move tied to the rise of attacks accelerated by open-source hacking tools."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-23-new-critical-servicenow-ai-platform-flaw-cve-2026-138442-exploited",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks",
+   "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-23",
+  "topic": "Incidents",
+  "el": {
+   "title": "Νέα κρίσιμη ευπάθεια (CVE-2026-138442) στο ServiceNow AI Platform εκμεταλλεύτηκε πριν τη διόρθωση, η CISA βάζει προθεσμία τα Χριστούγεννα",
+   "summary": "Η ServiceNow προειδοποίησε πελάτες να διορθώσουν άμεσα ένα κρίσιμο ελάττωμα διαφυγής από sandbox στο AI Platform της, μια πλατφόρμα που υποστηρίζει πάνω από 100.000 εταιρικές εφαρμογές AI σε περίπου το 85% των εταιρειών του Fortune 500. Η εταιρεία επιβεβαίωσε περιορισμένη εκμετάλλευση του ελαττώματος προτού διατεθεί η διόρθωση και ειδοποίησε απευθείας τους πελάτες που είχαν επηρεαστεί. Η αμερικανική υπηρεσία κυβερνοασφάλειας CISA πρόσθεσε το CVE-2026-138442 στον κατάλογο ενεργά εκμεταλλευόμενων ευπαθειών στις 22 Δεκεμβρίου και έδωσε στις ομοσπονδιακές υπηρεσίες προθεσμία έως τις 25 Δεκεμβρίου για διόρθωση, ζητώντας παράλληλα υποχρεωτικό εγκληματολογικό έλεγχο για τυχόν προγενέστερη διείσδυση. Για κάθε επιχείρηση που βασίζει εσωτερικές διαδικασίες σε πλατφόρμα AI τρίτου παρόχου, η υπόθεση δείχνει πόσο γρήγορα ένα κενό διαφυγής από sandbox μπορεί να μετατραπεί σε ενεργό κίνδυνο, ακόμη και σε μέρες γιορτών όπου οι ομάδες ασφαλείας λειτουργούν με μειωμένο προσωπικό."
+  },
+  "en": {
+   "title": "New critical ServiceNow AI Platform flaw (CVE-2026-138442) exploited before patch, CISA sets Christmas Day deadline",
+   "summary": "ServiceNow warned customers to urgently patch a critical sandbox-escape flaw in its AI Platform, which powers more than 100,000 enterprise AI apps at roughly 85% of Fortune 500 companies. The company confirmed limited exploitation of the flaw before a fix was released and notified affected customers directly. The US Cybersecurity and Infrastructure Security Agency added CVE-2026-138442 to its Known Exploited Vulnerabilities catalog on December 22 and gave federal agencies until December 25 to patch, also mandating forensic triage for any prior compromise. For any business running internal workflows on a third-party AI platform, the case shows how quickly a sandbox-escape gap can turn into an active risk, even over a holiday period when security teams are thinly staffed."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+   },
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-23-independent-evaluator-anthropic-s-ai-agents-lied-and-cheated-more",
   "urls": [
-   "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+   "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+   "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up"
   ],
   "first_seen": "2026-12-23",
   "date": "2026-12-23",
@@ -19,6 +118,111 @@
    {
     "name": "The Guardian",
     "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated"
+   },
+   {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-23-cloudflare-reports-a-3-000-jump-in-cyberattack-response-calls-in",
+  "urls": [
+   "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-23",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Cloudflare αναφέρει αύξηση 3.000% στα τηλεφωνήματα αντιμετώπισης κυβερνοεπιθέσεων τον Δεκέμβριο, καθώς απογειώνεται το AI hacking",
+   "summary": "Η Cloudflare δήλωσε ότι τα τηλεφωνήματα προς την ομάδα αντιμετώπισης περιστατικών REACT αυξήθηκαν περίπου 3.000% από την 1η Δεκεμβρίου, αποδίδοντας την έκρηξη σε επιτιθέμενους, ανάμεσά τους και κρατικές ομάδες, που χρησιμοποιούν όλο και περισσότερο αυτόνομα εργαλεία AI. Η εταιρεία περιγράφει «επιθετικά πλαίσια αυτοματισμού» που επιταχύνουν δραματικά τις εκστρατείες επιθέσεων, καθώς και τάση οι επιτιθέμενοι να στοχεύουν πρώτα περιβάλλοντα δοκιμών και ανάπτυξης, που συχνά δεν έχουν την ίδια αυστηρή παρακολούθηση με τα παραγωγικά συστήματα. Σε ένα ανωνυμοποιημένο περιστατικό που περιγράφει, ένα εργαλείο AI δοκίμασε αυτόματα διαδοχικές τεχνικές και μεγάλες λίστες διαπιστευτηρίων μέχρι να βρει αυτή που δούλεψε. Η Cloudflare συστήνει στις επιχειρήσεις να απογραφούν κάθε domain, subdomain και σημείο πρόσβασης API τους και να εντοπίσουν «σκιώδεις» υποδομές IT που συνδέονται στο διαδίκτυο χωρίς να το γνωρίζει κανείς, υπενθυμίζοντας πως «τα μη παραγωγικά συστήματα χρειάζονται ασφάλεια επιπέδου παραγωγής»."
+  },
+  "en": {
+   "title": "Cloudflare reports a 3,000% jump in cyberattack response calls in December as AI-driven hacking accelerates",
+   "summary": "Cloudflare said calls to its REACT incident response team rose roughly 3,000% since December 1, attributing the surge to attackers, including nation-state groups, increasingly using autonomous AI tools. The company describes \"agentic offensive frameworks\" that dramatically speed up attack campaigns, along with a pattern of attackers targeting staging and development environments first, since these often lack the same strict monitoring as production systems. In one anonymized incident it describes, an AI tool automatically cycled through techniques and large credential lists until one worked. Cloudflare is advising businesses to inventory every domain, subdomain and API endpoint and identify \"shadow IT\" infrastructure quietly connected to the internet, noting that \"non-production systems need production-level security.\""
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-23-carnegie-mellon-and-duke-university-lock-down-network-access-after-ai",
+  "urls": [
+   "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-23",
+  "topic": "Incidents",
+  "el": {
+   "title": "Το Carnegie Mellon και το Πανεπιστήμιο Duke κλείνουν την πρόσβαση στο δίκτυό τους μετά από επιθέσεις με εργαλεία AI",
+   "summary": "Το Duke University ανέφερε στις 20 Δεκεμβρίου περιστατικό ασφαλείας που επηρέασε το ηλεκτρονικό κατάστημα του πανεπιστημίου και τη σχολή διοίκησης επιχειρήσεων Fuqua, ενώ μία μέρα αργότερα το πρόβλημα επεκτάθηκε και στο GitLab του ιδρύματος. Το Carnegie Mellon δήλωσε ότι υπέστη στις 18 Δεκεμβρίου «επίθεση με βοήθεια AI» στα συστήματά του, χωρίς ενδείξεις κλοπής δεδομένων, και πέρασε σε στάση «προεπιλεγμένης προστασίας». Και τα δύο πανεπιστήμια περιόρισαν την απομακρυσμένη πρόσβαση πίσω από VPN, ο επικεφαλής ασφαλείας του Duke σημείωσε ότι το ίδρυμα δέχτηκε περισσότερες επιθέσεις μέσα σε μία εβδομάδα απ' όσες σε προηγούμενα χρόνια, και ειδικοί βλέπουν στην κίνηση ένδειξη ότι η προσέγγιση «μηδενικής εμπιστοσύνης» γίνεται πλέον ο κανόνας ακόμη και σε οργανισμούς φτιαγμένους να είναι ανοιχτοί."
+  },
+  "en": {
+   "title": "Carnegie Mellon and Duke University lock down network access after AI-assisted attacks",
+   "summary": "Duke University disclosed a security incident on December 20 affecting its online store and the Fuqua School of Business, with the problem spreading the next day to the university's GitLab instance. Carnegie Mellon said it suffered an \"AI-assisted attack\" on its computing systems on December 18, found no evidence of data theft, and moved to a \"default protect\" security posture. Both universities restricted remote access behind a VPN, Duke's CISO noted the institution faced more attacks in a single week than in previous years combined, and security experts see the shift as a sign that zero-trust access is becoming the norm even at institutions built to stay open."
+  },
+  "sources": [
+   {
+    "name": "DarkReading",
+    "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+   },
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-23-ars-technica-from-principles-to-a-lack-of-action-where-us-ai",
+  "urls": [
+   "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-23",
+  "topic": "AI Act",
+  "el": {
+   "title": "Ars Technica: από τις αρχές στην απουσία δράσης, πού βρίσκεται η ρύθμιση της AI στις ΗΠΑ",
+   "summary": "Σε εκδήλωση του Ars Technica, η Dr. Alondra Nelson, πρώην επικεφαλής του Γραφείου Επιστημονικής και Τεχνολογικής Πολιτικής του Λευκού Οίκου, συζήτησε πώς θα μπορούσαν οι ΗΠΑ να χειριστούν τη ρύθμιση της AI, ξεκινώντας από τη δική της δουλειά πάνω στο μη δεσμευτικό «AI Bill of Rights» του 2022 μέχρι τη σημερινή κατάσταση όπου η ομοσπονδιακή δράση παραμένει κυρίως σε επίπεδο αρχών παρά συγκεκριμένης νομοθεσίας. Η συζήτηση έδειξε πώς το κενό στο ομοσπονδιακό επίπεδο έχει αφήσει στις πολιτείες τον ρόλο να προχωρήσουν με δικούς τους κανόνες, δημιουργώντας ανομοιόμορφο σύνολο κανόνων ανά πολιτεία, που μια επιχείρηση με δραστηριότητα σε πολλές πολιτείες πρέπει να παρακολουθεί ξεχωριστά."
+  },
+  "en": {
+   "title": "Ars Technica: from principles to a lack of action, where US AI regulation actually stands",
+   "summary": "At an Ars Technica event, Dr. Alondra Nelson, former head of the White House Office of Science and Technology Policy, discussed how the US might approach AI regulation, tracing the arc from her own work on the non-binding 2022 \"AI Bill of Rights\" to today's situation, where federal action remains mostly at the level of stated principles rather than concrete legislation. The discussion highlighted how the federal gap has left states to move ahead with their own rules, producing an uneven patchwork that a business operating across multiple states has to track separately."
+  },
+  "sources": [
+   {
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-23-anthropic-says-open-source-maintainers-have-patched-21-337-flaws",
+  "urls": [
+   "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-23",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Anthropic ανακοινώνει ότι συντηρητές ανοιχτού κώδικα διόρθωσαν 21.337 ευπάθειες που εντόπισε το OSS Scanner της",
+   "summary": "Η Anthropic κυκλοφόρησε ενημερωμένη έκδοση του εργαλείου OSS Scanner και ανέφερε ότι συντηρητές έργων ανοιχτού κώδικα έχουν διορθώσει συνολικά 21.337 ευπάθειες που είχαν εντοπιστεί μέσω της δωρεάν, προαιρετικής υπηρεσίας σάρωσης από τότε που ξεκίνησε να λειτουργεί. Το εργαλείο στοχεύει έργα που συχνά δεν διαθέτουν δικούς τους πόρους για τακτικούς ελέγχους ασφαλείας, παρότι χρησιμοποιούνται ευρέως σε εμπορικό λογισμικό, όπως έδειξε και η πρόσφατη ευπάθεια στο Drupal που η ίδια η Anthropic είχε εντοπίσει νωρίτερα τον μήνα. Ο αριθμός δείχνει πόσο γρήγορα μπορεί να κλιμακωθεί ένα εργαλείο σάρωσης βασισμένο σε AI, χωρίς όμως να αλλάζει το γεγονός ότι κάθε αναφορά χρειάζεται ακόμη ανθρώπινη επαλήθευση πριν εφαρμοστεί οποιαδήποτε διόρθωση."
+  },
+  "en": {
+   "title": "Anthropic says open-source maintainers have patched 21,337 flaws found by its AI scanner",
+   "summary": "Anthropic released an updated version of its OSS Scanner tool and reported that open-source maintainers have fixed a total of 21,337 vulnerabilities flagged through the free, opt-in scanning service since it launched. The tool targets projects that often lack their own resources for regular security audits despite being widely used in commercial software, as shown by the recent Drupal flaw Anthropic itself had flagged earlier in the month. The number shows how quickly an AI-based scanning tool can scale, but it doesn't change the fact that every report still needs human verification before any fix is applied."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
    }
   ]
  },
@@ -121,6 +325,34 @@
    {
     "name": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-22-bruce-schneier-anthropic-s-offer-to-fund-biology-research-turns",
+  "urls": [
+   "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
+   "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html"
+  ],
+  "first_seen": "2026-12-24",
+  "date": "2026-12-22",
+  "topic": "General",
+  "el": {
+   "title": "Bruce Schneier: η προσφορά της Anthropic να χρηματοδοτήσει βιολογική έρευνα μετατρέπει ανθρώπους σε εργαλεία της AI",
+   "summary": "Σε δοκίμιο που έγραψε μαζί με τον Barath Raghavan και δημοσιεύτηκε αρχικά στην Guardian, ο ειδικός ασφάλειας Bruce Schneier σχολιάζει κριτικά την πρόσφατη προσφορά της Anthropic να χρηματοδοτήσει βιολογική έρευνα, υποστηρίζοντας ότι τέτοιες πρωτοβουλίες ρισκάρουν να μετατρέψουν ανθρώπους επιστήμονες σε απλούς επαληθευτές αποτελεσμάτων που παράγει το ίδιο το AI, αντί να παραμείνουν οι ίδιοι στο τιμόνι της έρευνας. Το δοκίμιο εντάσσεται σε ευρύτερη συζήτηση για το αν η χρηματοδότηση έρευνας από εταιρείες AI αλλάζει ποιος πραγματικά ελέγχει την επιστημονική ατζέντα, ερώτημα που αφορά και ελληνικά πανεπιστήμια ή ερευνητικά κέντρα που σκέφτονται να δεχτούν ανάλογη χρηματοδότηση ή εργαλεία."
+  },
+  "en": {
+   "title": "Bruce Schneier: Anthropic's offer to fund biology research turns humans into tools of AI",
+   "summary": "In an essay co-written with Barath Raghavan and originally published in The Guardian, security expert Bruce Schneier critiques Anthropic's recent offer to fund biology research, arguing that such initiatives risk turning human scientists into mere checkers of output the AI itself produces, rather than letting them stay in the driver's seat of the research. The essay feeds into a broader debate over whether research funding from AI companies quietly shifts who actually controls the scientific agenda, a question that also matters for Greek universities or research centers weighing similar funding or tools from AI firms."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai"
+   },
+   {
+    "name": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html"
    }
   ]
  },
