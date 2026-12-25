@@ -1,5 +1,125 @@
 [
  {
+  "slug": "2026-12-24-unsealed-lawsuit-filing-shows-meta-knew-ai-answers-could-cut",
+  "urls": [
+   "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+  ],
+  "first_seen": "2026-12-25",
+  "date": "2026-12-24",
+  "topic": "Incidents",
+  "el": {
+   "title": "Αποσφραγισμένα έγγραφα αγωγής δείχνουν ότι η Meta γνώριζε τον κίνδυνο οι απαντήσεις AI να αφαιρούν επισκεψιμότητα από εκδότες",
+   "summary": "Αποσφραγισμένα έγγραφα από αγωγή του περιοδικού Entrepreneur εναντίον της Meta αποκαλύπτουν, σύμφωνα με δημοσίευμα του The Verge, ότι στελέχη της εταιρείας γνώριζαν τον κίνδυνο οι απαντήσεις AI να στερούν επισκεψιμότητα από ιστοσελίδες εκδοτών. Η υπόθεση εντάσσεται σε μια σειρά αγωγών που εκδοτικοί οργανισμοί έχουν ασκήσει εναντίον εταιρειών AI, υποστηρίζοντας ότι οι απαντήσεις που δίνει το AI απευθείας στον χρήστη μειώνουν τα κλικ προς τα πρωτότυπα άρθρα και, μαζί τους, τα έσοδα από διαφημίσεις. Για κάθε επιχείρηση που βασίζεται σε οργανική επισκεψιμότητα από μηχανές αναζήτησης ή βοηθούς AI, η υπόθεση είναι υπενθύμιση ότι το ζήτημα της απώλειας επισκεψιμότητας λόγω AI μετατρέπεται σταδιακά σε νομικό προηγούμενο."
+  },
+  "en": {
+   "title": "Unsealed lawsuit filing shows Meta knew AI answers could cut publisher traffic",
+   "summary": "Unsealed court filings from Entrepreneur magazine's lawsuit against Meta reveal that company employees were aware of the risk that AI-generated answers could reduce traffic to publisher websites, The Verge reported. The case adds to a growing list of lawsuits publishers have filed against AI companies, arguing that AI answers served directly to users cut clicks to the original articles and, with them, advertising revenue. For any business that depends on organic traffic from search engines or AI assistants, the case is a reminder that the \"traffic theft\" question around AI is gradually turning into legal precedent."
+  },
+  "sources": [
+   {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-24-singapore-healthcare-data-breach-affecting-1-1-million-people-may",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people"
+  ],
+  "first_seen": "2026-12-25",
+  "date": "2026-12-24",
+  "topic": "Incidents",
+  "el": {
+   "title": "Παραβίαση δεδομένων σε δημόσιο σύστημα υγείας της Σιγκαπούρης επηρεάζει 1,1 εκατομμύριο ανθρώπους, πιθανή χρήση εργαλείων AI",
+   "summary": "Ο δημόσιος οργανισμός υγείας NHG Health της Σιγκαπούρης ανακοίνωσε παραβίαση δεδομένων που επηρεάζει περίπου 1,1 εκατομμύριο ανθρώπους, αφού η ομάδα ασφαλείας εντόπισε ασυνήθιστη πρόσβαση στις 22 Δεκεμβρίου και, ανατρέχοντας σε παλαιότερα logs, διαπίστωσε ότι επιτιθέμενοι είχαν παραβιάσει το σύστημα CRM του οργανισμού τρεις φορές τον Αύγουστο και τον Σεπτέμβριο. Οι επιτιθέμενοι απέκτησαν πρόσβαση μέσω εφαρμογής ερωτηματολογίων ικανοποίησης ασθενών, εκμεταλλευόμενοι αδυναμία της εφαρμογής σε συνδυασμό με κατάχρηση session key, κάτι που δυσκόλεψε τον διαχωρισμό της κακόβουλης δραστηριότητας από τη νόμιμη πρόσβαση. Εκτέθηκαν ονόματα, στοιχεία επικοινωνίας, αριθμοί ταυτότητας NRIC, ηλικίες και διοικητικοί κωδικοί χρόνιων παθήσεων, ενώ ιατρικά και οικονομικά δεδομένα παρέμειναν ασφαλή επειδή βρίσκονταν σε ξεχωριστό, απομονωμένο περιβάλλον. Ο υπουργός Υγείας της Σιγκαπούρης δήλωσε ότι δεν βρέθηκαν ενδείξεις αλλοίωσης ή διαρροής δεδομένων ούτε αίτημα λύτρων, αλλά χαρακτήρισε την επίθεση πιθανότατα ευκαιριακή χρήση εργαλείων AI για τον εντοπισμό της ευπάθειας, και ανακοίνωσε ότι το υπουργείο θα αυξήσει τη συχνότητα ενημερώσεων ασφαλείας και θα αρχίσει να χρησιμοποιεί AI και το ίδιο για δοκιμές διείσδυσης."
+  },
+  "en": {
+   "title": "Singapore healthcare data breach affecting 1.1 million people may have involved AI tools",
+   "summary": "Singapore's public healthcare group NHG Health disclosed a data breach affecting roughly 1.1 million people after its security team spotted unusual access on December 22 and, tracing back through historical logs, found that attackers had breached the organization's CRM system three times in August and September. The attackers got in through a patient feedback survey application, exploiting an application weakness combined with misuse of a session key, which made it difficult to distinguish the malicious activity from legitimate access. Exposed data included names, contact details, national ID (NRIC) numbers, ages and administrative codes for chronic conditions, while medical and financial records stayed safe because they sit in a separate, isolated environment. Singapore's health minister said investigators found no evidence data was altered or exfiltrated and no ransom demand was received, but called the attack likely an opportunistic use of AI tools to find the vulnerability, and announced the ministry will increase the frequency of security updates and start using AI itself to run penetration tests."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-24-researchers-find-40-hugging-face-repositories-built-to-test-attacks",
+  "urls": [
+   "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+  ],
+  "first_seen": "2026-12-25",
+  "date": "2026-12-24",
+  "topic": "AI Security",
+  "el": {
+   "title": "Ερευνητές εντοπίζουν πάνω από 40 αποθετήρια στο Hugging Face φτιαγμένα για να δοκιμάσουν επιθέσεις σε υποδομές AI",
+   "summary": "Ερευνητές της εταιρείας ασφάλειας JFrog αποκάλυψαν συντονισμένη καμπάνια που εκμεταλλεύεται αποθετήρια στο Hugging Face, την πλατφόρμα όπου φιλοξενούνται χιλιάδες μοντέλα machine learning, για να δοκιμάσει διαφορετικούς τρόπους επίθεσης σε υποδομές AI. Η καμπάνια περιλαμβάνει πάνω από 40 αποθετήρια με κακόβουλα αρχεία pickle, παραποιημένα αρχεία μοντέλων και ανωμαλίες σε αντικείμενα SafeTensors, στοχεύοντας προφανώς το backend της εταιρείας fal.ai που επεξεργάζεται μοντέλα τύπου LoRA. Οι ερευνητές εντόπισαν δύο λογαριασμούς πίσω από την καμπάνια, έναν καινούργιο που δημιουργήθηκε στις 20 Δεκεμβρίου και έναν παλαιότερο με ιστορικό δημοσιεύσεων από το 2023, κάτι που δείχνει ότι ο επιτιθέμενος μπορεί να αξιοποίησε έναν ήδη υπάρχοντα λογαριασμό για να κρύψει τη δραστηριότητά του. Για επιχειρήσεις που φορτώνουν μοντέλα AI από δημόσιες πλατφόρμες όπως το Hugging Face, η υπόθεση υπενθυμίζει ότι η αλυσίδα εφοδιασμού AI, δηλαδή ο τρόπος που ένα μοντέλο φτάνει από τον δημιουργό του μέχρι το σύστημα παραγωγής, είναι πλέον εξίσου στόχος όσο και ο ίδιος ο κώδικας."
+  },
+  "en": {
+   "title": "Researchers find 40+ Hugging Face repositories built to test attacks on AI infrastructure",
+   "summary": "Security researchers at JFrog uncovered a coordinated campaign abusing repositories on Hugging Face, the platform hosting thousands of machine learning models, to probe different ways of attacking AI model infrastructure. The campaign spans more than 40 repositories containing malicious pickle payloads, crafted model files and malformed SafeTensors objects, apparently targeting the backend that fal.ai uses to process LoRA models. Researchers traced the activity to two accounts, one newly created on December 20 and another with a publishing history stretching back to 2023, suggesting the attacker may have leveraged an established account to mask the campaign. For businesses that pull AI models from public platforms like Hugging Face, the case is a reminder that the AI supply chain, the path a model takes from its creator to a production system, is now as much a target as the code itself."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-24-papercut-warns-of-active-ai-generated-attacks-on-ng-mf-servers-fix",
+  "urls": [
+   "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
+  ],
+  "first_seen": "2026-12-25",
+  "date": "2026-12-24",
+  "topic": "Incidents",
+  "el": {
+   "title": "Η PaperCut προειδοποιεί για ενεργές επιθέσεις με AI εναντίον διακομιστών NG/MF, διόρθωση έρχεται στις 28 Δεκεμβρίου",
+   "summary": "Η PaperCut προειδοποίησε πελάτες της ότι επιτιθέμενοι εκμεταλλεύονται ενεργά πολλαπλές ευπάθειες zero day στους διακομιστές NG/MF του λογισμικού διαχείρισης εκτυπώσεων, μέσω αλυσίδας επιθέσεων πολλαπλών βημάτων που η εταιρεία περιγράφει ως δημιουργημένη από AI. Η ανακάλυψη έγινε από το εργαστήριο ασφάλειας της Anthropic, το οποίο χρησιμοποίησε το μοντέλο Claude για να εντοπίσει ύποπτη δραστηριότητα και να αναπαράγει τα exploits σε εργαστηριακό περιβάλλον, ενώ η PaperCut δεν έχει δημοσιεύσει ακόμη τους κωδικούς CVE ούτε τεχνικές λεπτομέρειες. Η εταιρεία εκτιμά ότι οι επιθέσεις χρονομετρήθηκαν σκόπιμα ώστε να εκμεταλλευτούν τη μειωμένη στελέχωση των ομάδων ασφαλείας στις γιορτές, και ζητά από τους πελάτες να αποκλείσουν την πρόσβαση από το δημόσιο διαδίκτυο στους εκτεθειμένους διακομιστές μέχρι να κυκλοφορήσει η διόρθωση στις 28 Δεκεμβρίου. Για κάθε επιχείρηση που τρέχει λογισμικό διαχείρισης εκτυπώσεων προσβάσιμο από το internet, η υπόθεση δείχνει πόσο στοχευμένα χρησιμοποιούν πλέον οι επιτιθέμενοι εργαλεία AI για να βρουν και να αλυσιδώσουν αδυναμίες πριν καν υπάρξει επίσημη διόρθωση."
+  },
+  "en": {
+   "title": "PaperCut warns of active AI-generated attacks on NG/MF servers, fix coming December 28",
+   "summary": "PaperCut has warned customers that attackers are actively exploiting multiple zero-day vulnerabilities in its NG/MF print management servers through what the company describes as an AI-generated, multi-step attack chain. The exploit chain was uncovered by Anthropic's security research lab, which used its Claude model to detect suspicious activity and reproduce the exploits in a lab environment, though PaperCut has not yet disclosed CVE identifiers or technical details. The company believes the attacks were deliberately timed to exploit reduced security staffing over the holiday period, and is urging customers to block public internet access to exposed servers until a fix ships on December 28. For any business running internet-facing print management software, the episode shows how precisely attackers are now using AI tooling to discover and chain together weaknesses before an official patch even exists."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-24-as-ai-finds-more-flaws-insurers-debate-the-breach-risk",
+  "urls": [
+   "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
+  ],
+  "first_seen": "2026-12-25",
+  "date": "2026-12-24",
+  "topic": "General",
+  "el": {
+   "title": "Το AI εντοπίζει περισσότερες ευπάθειες, οι ασφαλιστές διαφωνούν αν αυτό σημαίνει περισσότερες παραβιάσεις",
+   "summary": "Σύμφωνα με ρεπορτάζ του DarkReading, επικρατεί πλέον ομοφωνία ότι το AI έχει αυξήσει σημαντικά τον αριθμό των ευπαθειών που αναφέρονται σε συστήματα λογισμικού, καθώς εργαλεία AI επιταχύνουν την ανακάλυψή τους τόσο από ερευνητές όσο και από επιτιθέμενους. Το σημείο όπου διαφωνούν οι ασφαλιστικές εταιρείες είναι αν αυτή η αύξηση των αναφερόμενων ευπαθειών θα μεταφραστεί τελικά σε περισσότερες πραγματικές παραβιάσεις, ή απλώς σε ταχύτερη διόρθωση γνωστών προβλημάτων πριν αυτά γίνουν εκμεταλλεύσιμα. Για επιχειρήσεις που πληρώνουν ασφάλιστρα κυβερνοασφάλειας, το ερώτημα έχει άμεση σημασία, καθώς η απάντηση θα επηρεάσει το πώς οι ασφαλιστές τιμολογούν τον κίνδυνο τα επόμενα χρόνια."
+  },
+  "en": {
+   "title": "As AI finds more flaws, insurers debate the breach risk",
+   "summary": "According to DarkReading, there is now broad agreement that AI has significantly increased the number of reported software vulnerabilities, as AI tools speed up discovery by both researchers and attackers. Where insurers disagree is whether this rise in reported vulnerabilities will ultimately translate into more real breaches, or simply faster fixes for known problems before they become exploitable. For businesses paying cyber insurance premiums, the question matters directly, since the answer will shape how insurers price risk in the years ahead."
+  },
+  "sources": [
+   {
+    "name": "DarkReading",
+    "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-23-sam-altman-proposes-a-new-us-federal-agency-for-ai-safety",
   "urls": [
    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
@@ -206,7 +326,8 @@
  {
   "slug": "2026-12-23-anthropic-says-open-source-maintainers-have-patched-21-337-flaws",
   "urls": [
-   "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+   "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner"
   ],
   "first_seen": "2026-12-24",
   "date": "2026-12-23",
@@ -223,6 +344,10 @@
    {
     "name": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
    }
   ]
  },

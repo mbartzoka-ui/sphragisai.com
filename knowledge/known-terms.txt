@@ -571,3 +571,6 @@ safety case
 trusted publishing
 vector database
 ανεξάρτητος αξιολογητής
+pickle
+safetensors
+lora
