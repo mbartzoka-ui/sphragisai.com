@@ -120,6 +120,29 @@
   ]
  },
  {
+  "slug": "2026-12-24-anthropic-published-222-cryptography-research-results-experts-find",
+  "urls": [
+   "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
+  ],
+  "first_seen": "2026-12-26",
+  "date": "2026-12-24",
+  "topic": "General",
+  "el": {
+   "title": "Η Anthropic δημοσίευσε 222 ερευνητικά αποτελέσματα κρυπτογραφίας, ειδικοί βρίσκουν σοβαρά προβλήματα",
+   "summary": "Η Anthropic δημιούργησε, χωρίς ιδιαίτερη ανακοίνωση, αποθετήριο στο GitHub με 222 ερευνητικές σημειώσεις κρυπτογραφίας, προϊόν AI-υποβοηθούμενης απόδειξης θεωρημάτων. Ο ερευνητής ασφαλείας Bruce Schneier αναφέρει ότι, παρότι κάποιες καθαρά μαθηματικές σημειώσεις αντέχουν σε έλεγχο, αρκετές από τις πρακτικές σημειώσεις που αγγίζουν πρότυπα του NIST και κώδικα Rust σε παραγωγή αποδεικνύονται προβληματικές όταν ελεγχθούν προσεκτικά: κβαντικές αναγωγές πιο αργές από ωμή δύναμη, αποδείξεις κωδικών πρόσβασης που καταρρέουν μετά από λίγες χιλιάδες συνδέσεις, και αποδείξεις σταθερού χρόνου εκτέλεσης που διαρρέουν μυστικά κλειδιά ML-KEM σε πραγματικό υλικό Apple. Το περιστατικό υπενθυμίζει ότι μια τυπική απόδειξη («proved in Lean») εγγυάται μόνο ότι ένα συμπέρασμα προκύπτει από τις παραδοχές του, όχι ότι οι παραδοχές αυτές ανταποκρίνονται στην πραγματικότητα, κάτι κρίσιμο για κάθε επιχείρηση που σκέφτεται να εμπιστευτεί ανεξέλεγκτα ερευνητικούς ισχυρισμούς παραγόμενους από AI."
+  },
+  "en": {
+   "title": "Anthropic published 222 cryptography research results, experts find serious problems",
+   "summary": "Without much announcement, Anthropic created a GitHub repository containing 222 cryptography research notes, the product of AI-assisted theorem proving. Security researcher Bruce Schneier reports that while some purely mathematical notes hold up under scrutiny, several of the applied notes touching NIST standards and production Rust code turn out to be flawed on closer inspection: quantum reductions slower than brute force, password proofs that collapse after a few thousand logins, and constant-time proofs that leak ML-KEM secret keys on real Apple hardware. The episode is a reminder that a formal proof only guarantees a conclusion follows from its assumptions, not that those assumptions match reality, a distinction that matters for any business tempted to trust AI-generated research claims at face value."
+  },
+  "sources": [
+   {
+    "name": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-23-sam-altman-proposes-a-new-us-federal-agency-for-ai-safety",
   "urls": [
    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government"
@@ -246,6 +269,29 @@
    {
     "name": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-23-healthcare-sector-gets-new-ai-focused-security-playbooks",
+  "urls": [
+   "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks"
+  ],
+  "first_seen": "2026-12-26",
+  "date": "2026-12-23",
+  "topic": "Standards",
+  "el": {
+   "title": "Νέα εγχειρίδια βοηθούν τον κλάδο της υγείας να αμυνθεί απέναντι σε επιθέσεις με AI",
+   "summary": "Η Coalition for Health AI, κοινοπραξία οργανισμών υγείας που θέτει κανόνες για την υπεύθυνη χρήση AI, δημοσίευσε δύο νέα εγχειρίδια (playbooks) που βοηθούν οργανισμούς υγείας να αμυνθούν απέναντι σε επιθέσεις που αξιοποιούν AI και να ενισχύσουν τις λειτουργίες ασφάλειάς τους, σύμφωνα με το Dark Reading. Για μονάδες υγείας που ήδη χρησιμοποιούν εργαλεία AI σε κλινικές ή διοικητικές διαδικασίες, τα εγχειρίδια προσφέρουν συγκεκριμένο σημείο αναφοράς ώστε η ασφάλεια να μην σχεδιάζεται ξεχωριστά από κάθε οργανισμό."
+  },
+  "en": {
+   "title": "Healthcare sector gets new AI-focused security playbooks",
+   "summary": "The Coalition for Health AI, a consortium of healthcare organizations that sets rules for responsible AI use, published two new playbooks to help healthcare organizations defend against AI-enabled attacks and strengthen their security operations, according to Dark Reading. For healthcare providers already using AI tools in clinical or administrative processes, the playbooks offer a concrete reference point so security planning doesn't have to be built from scratch by each organization."
+  },
+  "sources": [
+   {
+    "name": "Dark Reading",
+    "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks"
    }
   ]
  },
@@ -663,6 +709,29 @@
   ]
  },
  {
+  "slug": "2026-12-21-ai-auditors-train-to-look-for-proof-that-governance-actually-happens",
+  "urls": [
+   "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"
+  ],
+  "first_seen": "2026-12-26",
+  "date": "2026-12-21",
+  "topic": "Standards",
+  "el": {
+   "title": "Νέο πιστοποιητικό εκπαιδεύει ελεγκτές να ζητούν αποδείξεις ότι η διακυβέρνηση AI εφαρμόζεται στην πράξη",
+   "summary": "Το Dark Reading αναφέρει ότι κυκλοφόρησε νέο πρόγραμμα πιστοποίησης που εκπαιδεύει ελεγκτές (auditors) πώς να ζητούν και να αξιολογούν αποδεικτικά στοιχεία ότι η διακυβέρνηση AI μιας επιχείρησης δεν είναι απλώς μια αόριστη λίστα ελέγχου αποθηκευμένη κάπου, αλλά εφαρμόζεται πραγματικά στην καθημερινή λειτουργία. Η κίνηση δείχνει ότι η αγορά ελέγχου συμμόρφωσης αρχίζει να ζητά συγκεκριμένα τεκμήρια και όχι μόνο πολιτικές σε χαρτί, κάτι που αφορά άμεσα κάθε επιχείρηση που ετοιμάζεται για πιστοποίηση κατά ISO 42001 ή αντίστοιχο πλαίσιο διακυβέρνησης AI."
+  },
+  "en": {
+   "title": "AI auditors train to look for proof that governance actually happens",
+   "summary": "Dark Reading reports on a new certification program that trains auditors how to ask for and evaluate evidence that a company's AI governance is not just a vague checklist filed somewhere, but is actually followed in daily operations. The move signals that compliance auditing is starting to demand concrete proof rather than paper policies, which matters directly for any business preparing for ISO 42001 certification or a similar AI governance framework."
+  },
+  "sources": [
+   {
+    "name": "Dark Reading",
+    "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-20-bug-bounty-hunters-are-struggling-with-a-wave-of-increasingly",
   "urls": [
    "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters"
@@ -941,6 +1010,25 @@
   ]
  },
  {
+  "slug": "2026-12-18-ereyna-fortinet-molis-to-37-ton-stelechon-it-theorei-tous",
+  "urls": [
+   "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats"
+  ],
+  "first_seen": "log",
+  "date": "2026-12-18",
+  "topic": "General",
+  "el": {
+   "title": "Έρευνα Fortinet: μόλις το 37% των στελεχών IT θεωρεί τους εργαζομένους έτοιμους απέναντι σε απειλές AI",
+   "summary": "Έρευνα της Fortinet σε 1.850 στελέχη ασφάλειας IT από 29 χώρες βρήκε ότι μόνο το 37% πιστεύει ότι οι εργαζόμενοι είναι καλά προετοιμασμένοι να αναγνωρίσουν, να αποφύγουν και να αναφέρουν κυβερνοαπειλές που βασίζονται σε AI. Ένας στους τρεις δήλωσε ότι οι εργαζόμενοι δυσκολεύονται να ξεχωρίσουν περιεχόμενο φτιαγμένο με AI, ενώ μόλις το 24% θεωρεί τους εργαζομένους καλά προετοιμασμένους απέναντι σε deepfake και άλλο συνθετικό υλικό. Η μεγαλύτερη ανησυχία των στελεχών είναι η λεγόμενη shadow AI, δηλαδή η χρήση εργαλείων AI από εργαζομένους χωρίς έγκριση της επιχείρησης, με το 40% να αναφέρει κίνδυνο ακούσιας διαρροής ευαίσθητων δεδομένων. Παρόλα αυτά, μόλις το 53% των οργανισμών εκπαιδεύει τους εργαζομένους στη σωστή χρήση εργαλείων generative AI, ποσοστό που παραμένει αμετάβλητο σε σχέση με το 2025."
+  },
+  "sources": [
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-18-anthropic-wants-to-pace-ai-development-wall-street-bets-on-1-trillion",
   "urls": [
    "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration"
@@ -1016,6 +1104,25 @@
    {
     "name": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-17-to-phishing-kit-darkapex-chrisimopoiei-ai-gia-na-grafei-email-apatis",
+  "urls": [
+   "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud"
+  ],
+  "first_seen": "log",
+  "date": "2026-12-17",
+  "topic": "AI Security",
+  "el": {
+   "title": "Το phishing kit DarkApex χρησιμοποιεί AI για να γράφει email απάτης μέσα από παραβιασμένα κουτιά Microsoft 365",
+   "summary": "Η εταιρεία ασφαλείας Abnormal AI ανέλυσε το phishing kit DarkApex, που συνδυάζει κλεμμένη πρόσβαση σε λογαριασμούς Microsoft 365 με εργαλείο AI που συντάσσει email απάτης βασισμένα σε πραγματικές συζητήσεις πληρωμών μέσα στο παραβιασμένο γραμματοκιβώτιο. Το κιτ χρησιμοποιεί 18 ψεύτικες σελίδες σύνδεσης, με επωνυμίες Microsoft, Adobe και Docusign, για να κλέψει κωδικούς πρόσβασης μέσω εξουσιοδότησης με κωδικό συσκευής. Μόλις αποκτήσει έναν λογαριασμό, το εργαλείο ψάχνει το γραμματοκιβώτιο για νήματα σχετικά με πληρωμές και στη συνέχεια συντάσσει εξατομικευμένο μήνυμα υποδυόμενο συγκεκριμένο πρόσωπο, με δυνατότητα μετάφρασης σε 19 γλώσσες. Η Abnormal συνέδεσε το DarkApex με δύο συγγενικά κιτ και συνιστά στις επιχειρήσεις να μπλοκάρουν τη σύνδεση μέσω κωδικού συσκευής και να επιβεβαιώνουν κάθε αλλαγή σε στοιχεία πληρωμής μέσω ξεχωριστού, προσυμφωνημένου καναλιού επικοινωνίας, ακόμη κι αν το αίτημα έρχεται από γνήσιο νήμα email."
+  },
+  "sources": [
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/"
    }
   ]
  },
@@ -1154,6 +1261,25 @@
    {
     "name": "The Guardian",
     "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-17-ereyna-reliaquest-ergaleia-typou-artex-eythynontai-gia-to-ena-trito",
+  "urls": [
+   "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third"
+  ],
+  "first_seen": "log",
+  "date": "2026-12-17",
+  "topic": "AI Security",
+  "el": {
+   "title": "Έρευνα ReliaQuest: εργαλεία τύπου ARTEX ευθύνονται για το ένα τρίτο των κρίσιμων περιστατικών",
+   "summary": "Η εταιρεία ασφαλείας ReliaQuest ανέλυσε τα κρίσιμα περιστατικά που διερεύνησε μεταξύ Σεπτεμβρίου και Νοεμβρίου 2026 και διαπίστωσε ότι εργαλεία επίθεσης σαν το ARTEX, γνωστά ως αυτόνομα επιθετικά πλαίσια (agentic offensive frameworks), ευθύνονται για το ένα τρίτο από αυτά. Σύμφωνα με την έκθεση, αρκεί ένας στόχος σε απλή γλώσσα για να ξεκινήσει το ARTEX μια καμπάνια, να σχεδιάσει την επίθεση, να συντονίσει πολλούς AI agents και να αλλάξει τακτική όταν κάτι αποτυγχάνει, χωρίς άνθρωπος να χρειάζεται να παρακολουθεί συνεχώς. Αυτό χαμηλώνει το επίπεδο τεχνικής γνώσης που απαιτείται για να στηθεί μια επίθεση, επιτρέποντας σε μικρότερες και λιγότερο έμπειρες ομάδες να χτυπήσουν περισσότερους οργανισμούς χωρίς να μεγαλώσουν το προσωπικό τους. Η ReliaQuest προειδοποιεί ότι τέτοιες επιθέσεις θα γίνονται πιο συχνές καθώς τα εργαλεία βελτιώνονται, και συνιστά στις επιχειρήσεις να φυλάσσουν διαπιστευτήρια σε ειδικό μηχανισμό αποθήκευσης αντί για αρχεία ρύθμισης και να αντικαθιστούν άμεσα κάθε διαπιστευτήριο που μπορεί να εκτέθηκε."
+  },
+  "sources": [
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/"
    }
   ]
  },
@@ -1612,6 +1738,25 @@
    {
     "name": "TechCrunch",
     "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-14-krisimi-eypatheia-sto-vite-axiopoiithike-gia-klopi-kodikon-prosvasis",
+  "urls": [
+   "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins"
+  ],
+  "first_seen": "log",
+  "date": "2026-12-14",
+  "topic": "AI Security",
+  "el": {
+   "title": "Κρίσιμη ευπάθεια στο Vite αξιοποιήθηκε για κλοπή κωδικών πρόσβασης εργαλείων AI για προγραμματισμό",
+   "summary": "Επιτιθέμενοι εκμεταλλεύτηκαν κρίσιμη ευπάθεια στο Vite, δημοφιλές εργαλείο ανάπτυξης λογισμικού (CVE-2026-140097, βαθμολογία σοβαρότητας 9,1 στα 10), για να φυτέψουν κερκόπορτα που στόχευε κωδικούς πρόσβασης εργαλείων AI για προγραμματισμό, όπως το Claude Code της Anthropic, το Codex της OpenAI και το Gemini CLI και Antigravity της Google. Σύμφωνα με έρευνα της εταιρείας Lupovis, η επίθεση χτύπησε τους αισθητήρες της μόλις μία ημέρα αφότου η αμερικανική υπηρεσία CISA επισήμανε ότι η ευπάθεια βρίσκεται ήδη υπό ενεργή εκμετάλλευση. Η κερκόπορτα έμενε κρυμμένη στη μνήμη, δεν άφηνε ίχνη στα αρχεία καταγραφής του Vite και επεκτεινόταν σε αρχεία περιβάλλοντος, ρυθμίσεις cloud και Kubernetes, ακόμη και σε κλειδιά SSH, ενώ αγνοούσε τα συνηθισμένα σήματα διακοπής, με αποτέλεσμα να χρειάζεται βίαιος τερματισμός της διεργασίας. Το ελάττωμα έχει διορθωθεί στις νεότερες εκδόσεις του Vite, και η Lupovis συνιστά σε όποιον επηρεάστηκε να θεωρήσει κλεμμένα όλα τα κλειδιά SSH που είχε αποθηκευμένα και να τα αντικαταστήσει."
+  },
+  "sources": [
+   {
+    "name": "Infosecurity Magazine",
+    "url": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/"
    }
   ]
  },
