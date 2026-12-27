@@ -145,6 +145,14 @@ html,body{overflow-x:clip}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/sx.css?v=2">
 <link rel="stylesheet" href="/sx-v2.css?v=4">
+<style id="legal-table">
+.tw{margin:14px 0 22px;border:0.5px solid var(--line-d);border-radius:12px;background:#fff;overflow:hidden}
+.lt{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5;color:var(--stone-d)}
+.lt th{text-align:left;color:var(--ink);font-weight:600;padding:12px 14px;border-bottom:1px solid var(--line-d)}
+.lt td{padding:12px 14px;vertical-align:top;border-bottom:0.5px solid var(--line)}
+.lt tr:last-child td{border-bottom:0}
+@media (max-width:640px){.lt thead{display:none}.lt tr{display:block;padding:12px 14px;border-bottom:0.5px solid var(--line)}.lt tr:last-child{border-bottom:0}.lt td{display:block;padding:2px 0;border:0}.lt td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--ink);font-weight:600}}
+</style>
 </head>
 <body class="sx-tpl v2-sub-page">
 
@@ -156,20 +164,26 @@ html,body{overflow-x:clip}
     <div class="v2-hero v2-sub">
     <div class="eyebrow">Νομικά · Sealbot</div>
     <h1>Υπεργολάβοι επεξεργασίας Sealbot</h1>
-    <p class="updated">Τελευταία ενημέρωση: 14 Δεκεμβρίου 2026</p>
+    <p class="updated">Τελευταία ενημέρωση: 27 Δεκεμβρίου 2026</p>
     </div>
 
     <p>Αυτοί είναι οι υπεργολάβοι που επεξεργάζονται δεδομένα για την υπηρεσία <strong>Sealbot by SphragisAI</strong>, σύμφωνα με την ενότητα 4 της <a href="/sealbot/oroi/">Σύμβασης Επεξεργασίας Δεδομένων</a>. Για κάθε αλλαγή ενημερώνουμε τους πελάτες όπως ορίζει εκεί.</p>
 
-    <ul>
-      <li><strong>Cloudflare</strong>: φιλοξενία και αποθήκευση δεδομένων (ΕΕ).</li>
-      <li><strong>Anthropic</strong>: μοντέλα AI (Claude) που γράφουν τις απαντήσεις (ΗΠΑ).</li>
-      <li><strong>OpenAI</strong>: μοντέλα AI, μόνο όταν έχει επιλεγεί μοντέλο της OpenAI (ΗΠΑ).</li>
-      <li><strong>Resend</strong>: αποστολή email (ΕΕ).</li>
-      <li><strong>Stripe</strong>: πληρωμές του Πελάτη, όχι δεδομένα επισκεπτών.</li>
-      <li><strong>Google</strong>: μόνο αν ο χρήστης συνδέεται με λογαριασμό Google.</li>
-    </ul>
-    <p>Η υπηρεσία newsletter και το ηλεκτρονικό κατάστημα που συνδέει ο Πελάτης είναι δικοί του λογαριασμοί, όχι υπεργολάβοι μας.</p>
+    <div class="tw"><table class="lt">
+      <thead><tr><th scope="col">Υπεργολάβος</th><th scope="col">Τι κάνει</th><th scope="col">Πού</th><th scope="col">Πότε</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Υπεργολάβος"><strong>Cloudflare</strong></td><td data-l="Τι κάνει">Φιλοξενία, βάση δεδομένων, αναζήτηση στη γνώση, έλεγχοι ασφαλείας με AI</td><td data-l="Πού">Βάση στην ΕΕ, πιθανή διαβίβαση εκτός ΕΕ</td><td data-l="Πότε">Πάντα</td></tr>
+        <tr><td data-l="Υπεργολάβος"><strong>Anthropic</strong></td><td data-l="Τι κάνει">Μοντέλα AI (Claude): απαντήσεις, περιλήψεις, ανάγνωση αρχείων</td><td data-l="Πού">ΗΠΑ, με Τυποποιημένες Συμβατικές Ρήτρες</td><td data-l="Πότε">Πάντα</td></tr>
+        <tr><td data-l="Υπεργολάβος"><strong>Resend</strong></td><td data-l="Τι κάνει">Αποστολή email</td><td data-l="Πού">ΗΠΑ, με Τυποποιημένες Συμβατικές Ρήτρες</td><td data-l="Πότε">Πάντα</td></tr>
+        <tr><td data-l="Υπεργολάβος"><strong>ElevenLabs</strong></td><td data-l="Τι κάνει">Φυσική φωνή, τηλεφωνικός βοηθός, ηχογραφήσεις</td><td data-l="Πού">ΗΠΑ, με το EU-U.S. Data Privacy Framework ή Τυποποιημένες Συμβατικές Ρήτρες</td><td data-l="Πότε">Αν ενεργοποιηθεί η φυσική φωνή ή το τηλέφωνο</td></tr>
+        <tr><td data-l="Υπεργολάβος"><strong>Routee (AMD Telecom)</strong></td><td data-l="Τι κάνει">Αποστολή SMS</td><td data-l="Πού">Ελλάδα, πιθανή διαβίβαση εκτός ΕΕ</td><td data-l="Πότε">Αν ενεργοποιηθούν τα SMS</td></tr>
+        <tr><td data-l="Υπεργολάβος"><strong>Google</strong></td><td data-l="Τι κάνει">Σύνδεση χρήστη, εγγραφή σε ημερολόγιο ή φύλλο που μοιράζεται ο Πελάτης</td><td data-l="Πού">Πιθανή διαβίβαση εκτός ΕΕ</td><td data-l="Πότε">Αν χρησιμοποιηθεί</td></tr>
+        <tr><td data-l="Υπεργολάβος"><strong>Stripe</strong></td><td data-l="Τι κάνει">Πληρωμές του Πελάτη, όχι δεδομένα επισκεπτών</td><td data-l="Πού">Πιθανή διαβίβαση εκτός ΕΕ</td><td data-l="Πότε">Πάντα</td></tr>
+        <tr><td data-l="Υπεργολάβος"><strong>Linear</strong></td><td data-l="Τι κάνει">Αρχείο αιτημάτων υποστήριξης, χωρίς όνομα και email</td><td data-l="Πού">Πιθανή διαβίβαση εκτός ΕΕ</td><td data-l="Πότε">Στα αιτήματα προς εμάς</td></tr>
+      </tbody>
+    </table></div>
+    <p>Οι ηχογραφήσεις και τα κείμενα των κλήσεων αποθηκεύονται από την ElevenLabs στις ΗΠΑ. Οι διαβιβάσεις εκτός ΕΕ γίνονται σύμφωνα με το κεφάλαιο V του ΓΚΠΔ και την ενότητα 5 του DPA.</p>
+    <p><strong>Δεν είναι υπεργολάβοι μας</strong> οι λογαριασμοί που συνδέει ο ίδιος ο Πελάτης: ηλεκτρονικό κατάστημα, newsletter, ημερολόγια Outlook και iCloud, CRM, εργαλεία εργασίας, εταιρείες μεταφορών, ERP, συστήματα ξενοδοχείων, WhatsApp, Messenger, Instagram, Telegram, Viva, και ο δικός του λογαριασμός Claude ή ChatGPT. Οι ειδοποιήσεις στο κινητό περνούν από την υπηρεσία του browser του χρήστη (Google, Apple, Mozilla ή Microsoft).</p>
 
     <h2>Επικοινωνία</h2>
     <p>Για ερωτήσεις γράψτε μας στο <a href="mailto:info@sphragisai.com">info@sphragisai.com</a>.</p>
