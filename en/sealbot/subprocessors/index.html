@@ -145,6 +145,14 @@ html,body{overflow-x:clip}
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/sx.css?v=2">
 <link rel="stylesheet" href="/sx-v2.css?v=4">
+<style id="legal-table">
+.tw{margin:14px 0 22px;border:0.5px solid var(--line-d);border-radius:12px;background:#fff;overflow:hidden}
+.lt{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5;color:var(--stone-d)}
+.lt th{text-align:left;color:var(--ink);font-weight:600;padding:12px 14px;border-bottom:1px solid var(--line-d)}
+.lt td{padding:12px 14px;vertical-align:top;border-bottom:0.5px solid var(--line)}
+.lt tr:last-child td{border-bottom:0}
+@media (max-width:640px){.lt thead{display:none}.lt tr{display:block;padding:12px 14px;border-bottom:0.5px solid var(--line)}.lt tr:last-child{border-bottom:0}.lt td{display:block;padding:2px 0;border:0}.lt td:not(:first-child)::before{content:attr(data-l) ": ";color:var(--ink);font-weight:600}}
+</style>
 </head>
 <body class="sx-tpl v2-sub-page">
 
@@ -156,20 +164,26 @@ html,body{overflow-x:clip}
     <div class="v2-hero v2-sub">
     <div class="eyebrow">Legal · Sealbot</div>
     <h1>Sealbot sub-processors</h1>
-    <p class="updated">Last updated: 14 December 2026</p>
+    <p class="updated">Last updated: 27 December 2026</p>
     </div>
 
     <p>These are the sub-processors that process data for the <strong>Sealbot by SphragisAI</strong> service, under section 4 of the <a href="/en/sealbot/terms/">Data Processing Agreement</a>. We inform customers of any change as set out there.</p>
 
-    <ul>
-      <li><strong>Cloudflare</strong>: hosting and data storage (EU).</li>
-      <li><strong>Anthropic</strong>: AI models (Claude) that write the answers (USA).</li>
-      <li><strong>OpenAI</strong>: AI models, only when an OpenAI model has been chosen (USA).</li>
-      <li><strong>Resend</strong>: sending email (EU).</li>
-      <li><strong>Stripe</strong>: the Customer’s payments, not visitor data.</li>
-      <li><strong>Google</strong>: only if the user signs in with a Google account.</li>
-    </ul>
-    <p>The newsletter service and online shop that the Customer connects are the Customer’s own accounts, not our sub-processors.</p>
+    <div class="tw"><table class="lt">
+      <thead><tr><th scope="col">Sub-processor</th><th scope="col">What it does</th><th scope="col">Where</th><th scope="col">When</th></tr></thead>
+      <tbody>
+        <tr><td data-l="Sub-processor"><strong>Cloudflare</strong></td><td data-l="What it does">Hosting, database, knowledge search, AI security checks</td><td data-l="Where">Database in the EU, possible transfer outside the EU</td><td data-l="When">Always</td></tr>
+        <tr><td data-l="Sub-processor"><strong>Anthropic</strong></td><td data-l="What it does">AI models (Claude): answers, summaries, reading files</td><td data-l="Where">USA, under Standard Contractual Clauses</td><td data-l="When">Always</td></tr>
+        <tr><td data-l="Sub-processor"><strong>Resend</strong></td><td data-l="What it does">Sending email</td><td data-l="Where">USA, under Standard Contractual Clauses</td><td data-l="When">Always</td></tr>
+        <tr><td data-l="Sub-processor"><strong>ElevenLabs</strong></td><td data-l="What it does">Natural voice, phone assistant, recordings</td><td data-l="Where">USA, under the EU-U.S. Data Privacy Framework or Standard Contractual Clauses</td><td data-l="When">If natural voice or the phone is turned on</td></tr>
+        <tr><td data-l="Sub-processor"><strong>Routee (AMD Telecom)</strong></td><td data-l="What it does">Sending SMS</td><td data-l="Where">Greece, possible transfer outside the EU</td><td data-l="When">If SMS is turned on</td></tr>
+        <tr><td data-l="Sub-processor"><strong>Google</strong></td><td data-l="What it does">User sign-in, writing to a calendar or sheet the Customer shares</td><td data-l="Where">Possible transfer outside the EU</td><td data-l="When">If used</td></tr>
+        <tr><td data-l="Sub-processor"><strong>Stripe</strong></td><td data-l="What it does">The Customer’s payments, not visitor data</td><td data-l="Where">Possible transfer outside the EU</td><td data-l="When">Always</td></tr>
+        <tr><td data-l="Sub-processor"><strong>Linear</strong></td><td data-l="What it does">Record of support requests, without name and email</td><td data-l="Where">Possible transfer outside the EU</td><td data-l="When">For requests sent to us</td></tr>
+      </tbody>
+    </table></div>
+    <p>ElevenLabs stores call recordings and transcripts in the USA. Transfers outside the EU follow Chapter V of the GDPR and section 5 of the DPA.</p>
+    <p><strong>Not our sub-processors</strong> are the accounts the Customer connects: online shop, newsletter, Outlook and iCloud calendars, CRM, work tools, couriers, ERP, hotel systems, WhatsApp, Messenger, Instagram, Telegram, Viva, and its own Claude or ChatGPT account. Phone notifications pass through the user’s browser service (Google, Apple, Mozilla or Microsoft).</p>
 
     <h2>Contact</h2>
     <p>For questions, write to us at <a href="mailto:info@sphragisai.com">info@sphragisai.com</a>.</p>
