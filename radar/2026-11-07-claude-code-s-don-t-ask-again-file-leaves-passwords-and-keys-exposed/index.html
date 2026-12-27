@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,13 +163,13 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-11-07">7 Νοε 2026</time></div>
 <h1>Το αρχείο «Don&#x27;t Ask Again» του Claude Code αφήνει κωδικούς και κλειδιά εκτεθειμένα σε 1.122 δημόσια αποθετήρια στο GitHub</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Η εταιρεία ασφάλειας λογισμικού Apiiro βρήκε 1.122 δημόσια αντίγραφα ενός αρχείου ρυθμίσεων του Claude Code, του βοηθού προγραμματισμού της Anthropic, που περιέχουν τουλάχιστον έναν κωδικό πρόσβασης ή κλειδί API σε απλό, μη κρυπτογραφημένο κείμενο. Όταν ένας προγραμματιστής επιλέγει «Ναι, και μη με ξαναρωτήσεις» για μια εντολή, το Claude Code αποθηκεύει την ακριβή εντολή, μαζί με οποιοδήποτε κωδικό περιέχει, μέσα στο αρχείο .claude/settings.local.json του έργου, το οποίο προσπαθεί μεν να κρατήσει εκτός git αλλά η προστασία αυτή ισχύει μόνο στον υπολογιστή όπου ρυθμίστηκε και όχι για παλαιότερες εκδόσεις που έχουν ήδη καταγραφεί στο ιστορικό git ή σε forks του αποθετηρίου. Η Apiiro βρήκε συνολικά 1.379 διαφορετικά στοιχεία μέσα σε αυτά τα αρχεία, πάνω από το ένα τρίτο εκ των οποίων ήταν κωδικοί πρόσβασης βάσεων δεδομένων, και επιβεβαίωσε ότι τουλάχιστον ένα κλειδί που ανέφερε σε εταιρεία ήταν ακόμη ενεργό. Σε 539 από τα 1.105 αποθετήρια που εξετάστηκαν, το ίδιο το Claude εμφανίζεται ως συν-συγγραφέας της αλλαγής που αποθήκευσε το αρχείο, ένδειξη ότι συχνά το κάνει μόνο του χωρίς ο χρήστης να το αντιλαμβάνεται. Για μια επιχείρηση που επιτρέπει στους προγραμματιστές της να χρησιμοποιούν εργαλεία AI για κώδικα, η υπόθεση δείχνει ότι μια απλή επιλογή άνεσης, το «μη με ξαναρωτήσεις», μπορεί να μετατρέψει έναν κωδικό πρόσβασης σε δημόσιο μυστικό για πάντα, ακόμη κι αν το αρχείο διαγραφεί αργότερα.</p>
 <h2>Πηγές</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/11/claude-codes-dont-ask-again-file.html" target="_blank" rel="noopener">The Hacker News</a></li>
 <li><a href="https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github" target="_blank" rel="noopener">Dark Reading</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

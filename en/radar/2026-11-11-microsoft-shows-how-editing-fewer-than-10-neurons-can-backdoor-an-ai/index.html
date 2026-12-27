@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,12 +163,12 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/en/radar/">AI Security Radar</a> › <a href="/en/radar/archive/">Archive</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-11-11">11 Nov 2026</time></div>
 <h1>Microsoft shows how editing fewer than 10 neurons can backdoor an AI agent</h1></div>
+<p class="disc">This summary was written automatically with AI from the public sources listed below and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p class="lead">Microsoft researchers unveiled a technique called Lazarus that plants a hidden backdoor in an AI model by editing fewer than 10 of its neurons, without any retraining. The targeted neurons rarely fire and barely affect the model&#x27;s normal answers, but once a chosen trigger phrase appears, whether in a user&#x27;s request or hidden inside a tool&#x27;s output, the model executes an attacker&#x27;s command with whatever permissions the AI agent itself holds. In tests on the Nemotron Terminal 8B model, editing just seven neurons made it run the hidden command in 98.8% of sessions containing the trigger, and never when the trigger was absent. Microsoft says it hasn&#x27;t seen attackers use the technique yet and published defensive guidance alongside the research, but the findings show that an AI agent&#x27;s security now also depends on who had access to the model&#x27;s weights, not just the code running around it.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/11/microsoft-researchers-show-ai-agents.html" target="_blank" rel="noopener">The Hacker News</a></li>
 </ul>
-<p class="disc">This summary was written automatically with AI from the public sources listed above and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p><a href="/en/radar/">← All recent stories</a></p>
 </article>
 <div class="cta">

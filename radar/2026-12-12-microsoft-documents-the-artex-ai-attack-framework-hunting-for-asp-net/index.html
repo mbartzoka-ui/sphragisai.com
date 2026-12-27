@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,13 +163,13 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-12-12">12 Δεκ 2026</time></div>
 <h1>Η Microsoft καταγράφει το εργαλείο επίθεσης AI ARTEX να ψάχνει κλειδιά ASP.NET μέσα σε 21 λεπτά από νέα ευπάθεια IIS</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Η Microsoft ανακοίνωσε ότι παρατήρησε απευθείας το ARTEX, ένα αυτόνομο πλαίσιο επίθεσης με AI γνωστό και από προηγούμενα περιστατικά, να χρησιμοποιείται σε πολλές από τις επιθέσεις που εκμεταλλεύονται το CVE-2026-142748, γνωστό ως NemesIIS, μια ευπάθεια σε παλαιότερες εκδόσεις ASP.NET που επιτρέπει εκτέλεση κώδικα με ένα μόνο αίτημα ιστού. Σε έναν από τους διακομιστές που εξέτασε η εταιρεία, ο πρώτος κώδικας έτρεξε περίπου ένα δευτερόλεπτο μετά την παραβίαση και, για τα επόμενα 21 λεπτά, agents του ARTEX έψαξαν ρυθμίσεις για κλειδιά μηχανής, διαπιστευτήρια βάσεων δεδομένων και σημεία ταυτοποίησης στο Azure Arc, ενώ σε άλλους διακομιστές αναζήτησαν αναφορές σε HashiCorp Vault και προσπάθησαν πρόσβαση σε κοινόχρηστους φακέλους domain. Η Bitdefender εξέτασε 655 οργανισμούς σε 62 χώρες και χαρακτήρισε 100 από αυτούς ως πιθανά θύματα αυτόνομης δραστηριότητας, ενώ η Microsoft διευκρινίζει ότι η διόρθωση του Τρίτη δεν αρκεί από μόνη της, αφού ένας επιτιθέμενος που έχει ήδη κλέψει κλειδιά μηχανής διατηρεί πρόσβαση ακόμη και μετά το patch, οπότε συνιστά την αντικατάστασή τους σε κάθε διακομιστή όπου υπάρχει υποψία παραβίασης. Για μια επιχείρηση που τρέχει IIS με παλαιότερο ASP.NET, η λεπτομέρεια ότι ένα AI εργαλείο χαρτογράφησε αυτόματα ολόκληρο το περιβάλλον μέσα σε λίγα λεπτά δείχνει πόσο γρήγορα χρειάζεται να εφαρμοστεί το patch και η αντικατάσταση κλειδιών, όχι μόνο το ένα από τα δύο.</p>
 <h2>Πηγές</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html" target="_blank" rel="noopener">The Hacker News</a></li>
 <li><a href="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys" target="_blank" rel="noopener">Dark Reading</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

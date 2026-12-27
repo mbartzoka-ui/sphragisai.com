@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,6 +163,7 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/en/radar/">AI Security Radar</a> › <a href="/en/radar/archive/">Archive</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-12-01">1 Dec 2026</time></div>
 <h1>The &#x27;ARTEX&#x27; AI attack tool used by criminals can be hacked back by its own targets</h1></div>
+<p class="disc">This summary was written automatically with AI from the public sources listed below and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p class="lead">ARTEX, the autonomous AI penetration-testing tool criminals have used this year to break into banks and other organizations worldwide, turns out to be hackable by the very systems it attacks. Security firm NebuSec set up seven decoy websites and recorded ARTEX falling into the trap, while Danish firm Baldur Security reached the same conclusion a different way, after the tool initially refused a risky command but then ran hidden code disguised inside a seemingly ordinary task. A code review by Café Security found that ARTEX skips its approval step for every agent and, by default, lets commands read its own model keys and database password, with no sandboxing at all. The FBI had already warned on November 13 that criminals have used ARTEX against finance, government and healthcare organizations since August, and the tool&#x27;s original author pulled its public code on October 8, though there is no official fix for the commercial edition, &quot;Artex Pro,&quot; now sold by the company ThreatBook. For a security team, the case shows that an AI-powered attack tool can be just as vulnerable as its targets, opening the door to defensive hack-back techniques.</p>
 <h2>Sources</h2>
 <ul>
@@ -170,7 +171,6 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <li><a href="https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands" target="_blank" rel="noopener">Dark Reading</a></li>
 <li><a href="https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool" target="_blank" rel="noopener">Dark Reading</a></li>
 </ul>
-<p class="disc">This summary was written automatically with AI from the public sources listed above and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p><a href="/en/radar/">← All recent stories</a></p>
 </article>
 <div class="cta">

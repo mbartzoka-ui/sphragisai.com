@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,12 +163,12 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-11-02">2 Νοε 2026</time></div>
 <h1>Δύο κρίσιμες ευπάθειες στο Langflow επιτρέπουν απομακρυσμένη εκτέλεση κώδικα χωρίς κωδικό</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Η IBM δημοσίευσε τέσσερις ευπάθειες στο Langflow, δημοφιλές ανοιχτού κώδικα εργαλείο για τη δημιουργία AI agents και ροών εργασίας, με τις δύο σοβαρότερες να βαθμολογούνται 9.8 στην κλίμακα CVSS. Η μία επιτρέπει σε επιτιθέμενο χωρίς κανέναν λογαριασμό να παρακάμψει την πιστοποίηση μέσω του Model Context Protocol (MCP, το πρωτόκολλο που επιτρέπει σε εργαλεία AI να «μιλούν» μεταξύ τους) και να αποκτήσει πρόσβαση ως superuser, ενώ η άλλη επιτρέπει εκτέλεση αυθαίρετου κώδικα στον server. Οι εκδόσεις 1.0.0 έως 1.12.8 επηρεάζονται όλες, η διόρθωση υπάρχει μόνο στην 1.13.0, και ήδη κυκλοφορεί δημόσια module στο Metasploit που εκμεταλλεύεται την ευπάθεια παράκαμψης πιστοποίησης. Για επιχειρήσεις που τρέχουν δικό τους Langflow server για AI agents, η προεπιλεγμένη ρύθμιση αυτόματης σύνδεσης ως superuser είναι ακριβώς ο τύπος άνεσης ανάπτυξης που μετατρέπεται σε κρίσιμο κίνδυνο όταν μείνει ενεργή σε περιβάλλον παραγωγής.</p>
 <h2>Πηγές</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/11/critical-langflow-flaws-could-let.html" target="_blank" rel="noopener">The Hacker News</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

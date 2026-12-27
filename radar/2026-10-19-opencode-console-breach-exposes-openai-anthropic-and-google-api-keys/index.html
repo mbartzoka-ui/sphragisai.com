@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,6 +163,7 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-10-19">19 Οκτ 2026</time></div>
 <h1>Επίθεση διαρροής στο OpenCode Console εκθέτει κλειδιά API των OpenAI, Anthropic και Google</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Η OpenCode, ανοιχτού κώδικα εργαλείο AI για προγραμματιστές που κερδίζει έδαφος ως εναλλακτική του Claude Code και του Cursor, ανακοίνωσε ότι εισβολέας παραβίασε παλιό σύστημα του Console, της προαιρετικής φιλοξενούμενης υπηρεσίας της, στις 16 Οκτωβρίου, εκθέτοντας τα κλειδιά API που είχε αποθηκεύσει εκεί το 1,4% των χρηστών της υπηρεσίας. Η εταιρεία ενημέρωσε τους επηρεαζόμενους με email και τους ζήτησε να ανακαλέσουν άμεσα τα κλειδιά τους σε OpenAI, Anthropic και Google, καθώς ένα τέτοιο κλειδί λειτουργεί σαν φέρουσα ταυτότητα, όποιος το κατέχει μπορεί να χρεώνει τον λογαριασμό του κατόχου μέχρι να το ανακαλέσει ο ίδιος ο πάροχος. Χρήστες ανέφεραν στο Reddit και στο X απρόβλεπτες χρεώσεις αρκετών εκατοντάδων έως πάνω από 1.000 δολαρίων, ενώ η OpenCode συνέδεσε το περιστατικό με επίθεση τύπου distillation, όπου κλεμμένα κλειδιά χρησιμοποιούνται για να παραχθεί μεγάλος όγκος απαντήσεων μοντέλου και να εκπαιδευτεί πάνω τους άλλο μοντέλο, αν και κάποιοι ειδικοί αμφισβητούν αυτή τη διάγνωση. Ο συνιδρυτής Dax Raad ανέφερε ότι η ίδια η εφαρμογή γραμμής εντολών και η επιτραπέζια έκδοση δεν επηρεάστηκαν, αφού τα κλειδιά εκεί αποθηκεύονται τοπικά και δεν φτάνουν ποτέ στους διακομιστές της εταιρείας. Για μια επιχείρηση που χρησιμοποιεί τέτοια εργαλεία προγραμματισμού με AI, η υπόθεση δείχνει γιατί κάθε κλειδί API αξίζει δικό του όριο δαπάνης και ειδοποίηση, ώστε μια διαρροή να εντοπίζεται πριν η χρέωση φτάσει σε χιλιάδες ευρώ.</p>
 <h2>Πηγές</h2>
 <ul>
@@ -171,7 +172,6 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <li><a href="https://www.bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks/" target="_blank" rel="noopener">BleepingComputer</a></li>
 <li><a href="https://www.infosecurity-magazine.com/news/opencode-breach-openai-anthropic/" target="_blank" rel="noopener">Infosecurity Magazine</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

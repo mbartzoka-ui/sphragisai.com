@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,13 +163,13 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-10-28">28 Οκτ 2026</time></div>
 <h1>Άγνωστο μοντέλο της Anthropic συνδύασε αδυναμίες λογισμικού σε πλήρη exploits για Chrome, Safari, Windows και Linux</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Η ομάδα Frontier Red Team της Anthropic ανέφερε ότι ένα εσωτερικό, μη κυκλοφορημένο μοντέλο AI εντόπισε αδυναμίες ασφαλείας σε Chrome, Safari, Android, Windows και Linux και τις συνδύασε σε πέντε λειτουργικά exploits, χωρίς κανένα από αυτά να έχει παρατηρηθεί ποτέ σε πραγματική επίθεση. Στην αλυσίδα για το Chrome, το μοντέλο ένωσε τέσσερα ξεχωριστά σφάλματα, ένα ελάττωμα μνήμης στη μηχανή JavaScript V8, μια διαφυγή από το sandbox, ένα race condition στο CacheStorage και ένα use after free (σφάλμα όπου το λογισμικό συνεχίζει να χρησιμοποιεί μνήμη αφού την έχει ήδη ελευθερώσει) στο σύστημα σύνδεσης FedCM, ώστε να τρέξει κώδικα εκτός του sandbox του browser μόλις φορτωθεί μια κακόβουλη σελίδα. Η Anthropic ανέφερε συνολικά 62 ευπάθειες στη Google πριν τη δημοσίευση, όλες πλέον διορθωμένες, και η Apple με τη Google πιστώνουν επίσημα το μοντέλο, με ανθρώπινη επίβλεψη, για συγκεκριμένες διορθώσεις. Η ίδια η Anthropic παραμένει η μοναδική πηγή για το πόσο αυτόνομα δούλεψε το μοντέλο, καθώς δεν αποκαλύπτει ποιο μοντέλο ακριβώς χρησιμοποιήθηκε ούτε πόση ανθρώπινη καθοδήγηση χρειάστηκε σε κάθε βήμα. Για μια επιχείρηση που αξιολογεί πόσο ώριμη έχει γίνει η τεχνητή νοημοσύνη στις επιθετικές δοκιμές ασφαλείας, η είδηση δείχνει πόσο γρήγορα η ικανότητα εύρεσης και σύνδεσης ευπαθειών περνάει από εξειδικευμένες ομάδες σε αυτοματοποιημένα εργαλεία.</p>
 <h2>Πηγές</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/10/anthropics-unreleased-ai-model-chains.html" target="_blank" rel="noopener">The Hacker News</a></li>
 <li><a href="https://www.darkreading.com/application-security/claude-model-exploits-major-browsers-oses" target="_blank" rel="noopener">Dark Reading</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

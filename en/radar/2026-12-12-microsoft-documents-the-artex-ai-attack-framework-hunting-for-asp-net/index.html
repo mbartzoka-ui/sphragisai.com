@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,13 +163,13 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/en/radar/">AI Security Radar</a> › <a href="/en/radar/archive/">Archive</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-12-12">12 Dec 2026</time></div>
 <h1>Microsoft documents the ARTEX AI attack framework hunting for ASP.NET keys within 21 minutes of a new IIS exploit</h1></div>
+<p class="disc">This summary was written automatically with AI from the public sources listed below and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p class="lead">Microsoft said it directly observed ARTEX, an agentic offensive framework already linked to earlier attacks, being used in many of the campaigns exploiting CVE-2026-142748, known as NemesIIS, a flaw in older versions of classic ASP.NET that lets an attacker run code with a single web request. On one server Microsoft examined, the first injected code ran about a second after the breach, and for the next 21 minutes ARTEX agents searched configuration files for machine keys, queried databases for credentials, and probed a local Azure Arc identity endpoint, while on other servers the agents hunted for HashiCorp Vault references and tried to reach domain file shares. Bitdefender examined 655 organizations across 62 countries and rated 100 of them as showing suspected autonomous attacker activity, and Microsoft stresses that Tuesday&#x27;s patch alone is not enough, since an attacker who already stole machine keys keeps access after patching, so compromised servers need those keys replaced too. For any business running IIS with older ASP.NET, the detail that an AI tool mapped out the whole environment within minutes is a reminder that patching and key rotation both need to happen quickly, not just one of the two.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html" target="_blank" rel="noopener">The Hacker News</a></li>
 <li><a href="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys" target="_blank" rel="noopener">Dark Reading</a></li>
 </ul>
-<p class="disc">This summary was written automatically with AI from the public sources listed above and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p><a href="/en/radar/">← All recent stories</a></p>
 </article>
 <div class="cta">

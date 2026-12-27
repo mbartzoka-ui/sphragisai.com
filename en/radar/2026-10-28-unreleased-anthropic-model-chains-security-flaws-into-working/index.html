@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,13 +163,13 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/en/radar/">AI Security Radar</a> › <a href="/en/radar/archive/">Archive</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-10-28">28 Oct 2026</time></div>
 <h1>Unreleased Anthropic model chains security flaws into working exploits for Chrome, Safari, Windows and Linux</h1></div>
+<p class="disc">This summary was written automatically with AI from the public sources listed below and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p class="lead">Anthropic&#x27;s Frontier Red Team says an unreleased, internal research model found security flaws across Chrome, Safari, Android, Windows and Linux and combined them into five working proof-of-concept exploit chains, none of which were observed in real-world attacks. In the Chrome chain, the model linked four separate bugs, a memory-corruption flaw in the V8 JavaScript engine, a sandbox escape, a CacheStorage race condition and a use-after-free (a bug where software keeps using a piece of memory after it has already been freed) in the FedCM sign-in feature, to run code outside the browser sandbox from a single page load. Anthropic reported 62 flaws to Google ahead of publication, all now patched, and both Apple and Google credit the model, with human oversight, for specific fixes. Anthropic remains the only source for how autonomous the work really was, since it declines to name the model or detail how much human guidance each step required. For businesses assessing how mature AI has become at offensive security testing, the report shows capabilities once limited to specialist teams are moving into automated tools.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/10/anthropics-unreleased-ai-model-chains.html" target="_blank" rel="noopener">The Hacker News</a></li>
 <li><a href="https://www.darkreading.com/application-security/claude-model-exploits-major-browsers-oses" target="_blank" rel="noopener">Dark Reading</a></li>
 </ul>
-<p class="disc">This summary was written automatically with AI from the public sources listed above and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p><a href="/en/radar/">← All recent stories</a></p>
 </article>
 <div class="cta">

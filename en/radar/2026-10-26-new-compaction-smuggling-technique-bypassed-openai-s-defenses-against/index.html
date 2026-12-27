@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,6 +163,7 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/en/radar/">AI Security Radar</a> › <a href="/en/radar/archive/">Archive</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-10-26">26 Oct 2026</time></div>
 <h1>New &#x27;Compaction Smuggling&#x27; technique bypassed OpenAI&#x27;s defenses against stolen model reasoning</h1></div>
+<p class="disc">This summary was written automatically with AI from the public sources listed below and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p class="lead">Security firm Xint said it found a flaw in OpenAI&#x27;s compaction process, the step where a conversation&#x27;s accumulated history is compressed into a summary before it overflows a model&#x27;s context window, that allowed a model&#x27;s hidden internal reasoning to be moved into another model, a technique that could significantly cut the cost of building a rival AI through distillation (training a smaller model to mimic a larger one&#x27;s abilities). The technique, which Xint calls Compaction Smuggling, bypassed defenses OpenAI had already put in place in August after earlier research on stolen reasoning, since those defenses only blocked replaying reasoning into a different model, not within the same model that produced it, which is where the new compaction call runs. OpenAI confirmed the issue, fixed it, and paid Xint a $6,000 bounty on October 23, while US agency CISA had already warned in September that Chinese companies including DeepSeek, Alibaba and Moonshot AI have extracted billions of tokens from Western frontier models to train their own. For a business that builds its product on a proprietary AI model through an API, the case shows that protecting a model&#x27;s internal reasoning is an ongoing race of fixes, not a one-time solution.</p>
 <h2>Sources</h2>
 <ul>
@@ -170,7 +171,6 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <li><a href="https://thehackernews.com/2026/10/openai-compaction-flaw-let-researchers.html" target="_blank" rel="noopener">The Hacker News</a></li>
 <li><a href="https://www.infosecurity-magazine.com/news/openai-compaction-flaw-ai/" target="_blank" rel="noopener">Infosecurity Magazine</a></li>
 </ul>
-<p class="disc">This summary was written automatically with AI from the public sources listed above and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p><a href="/en/radar/">← All recent stories</a></p>
 </article>
 <div class="cta">

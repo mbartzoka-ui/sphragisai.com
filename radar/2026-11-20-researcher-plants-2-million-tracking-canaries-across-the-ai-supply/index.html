@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,13 +163,13 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-11-20">20 Νοε 2026</time></div>
 <h1>Πείραμα με 2 εκατομμύρια ψηφιακά «δολώματα» αποκαλύπτει διαρροές ευαίσθητων δεδομένων μέσα στην αλυσίδα παρόχων AI</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Ο ερευνητής ασφαλείας HD Moore, επικεφαλής έρευνας στην εταιρεία Dragos, έστειλε σχεδόν 2 εκατομμύρια prompts με μοναδικά, ανιχνεύσιμα «δολώματα» (κλειδιά πρόσβασης AWS, κωδικούς SSH, διευθύνσεις URL) μέσα από δημοφιλείς «δρομολογητές AI» όπως οι OpenRouter και Vercel, υπηρεσίες που προωθούν τα αιτήματα χρηστών στον φθηνότερο ή καταλληλότερο πάροχο inference. Το πείραμα εντόπισε τουλάχιστον τρεις παρόχους AI των οποίων η υποδομή είχε παραβιαστεί από επιτιθέμενους που υπέκλεπταν τα prompts που περνούσαν από αυτούς, καθώς και πολλαπλούς μεσάζοντες που κατέγραφαν και διέρρεαν περιεχόμενο παρά τις δηλώσεις «μηδενικής διατήρησης δεδομένων» (Zero Data Retention) που είχαν υποσχεθεί στους πελάτες τους. Το πρόβλημα εντοπίζεται στην ίδια την αρχιτεκτονική αυτών των υπηρεσιών, αφού κάθε prompt αποκρυπτογραφείται σε κάθε ενδιάμεσο κόμβο της αλυσίδας για να αποφασιστεί ποιο μοντέλο θα το επεξεργαστεί, πριν φτάσει καν στον τελικό πάροχο όπως η Anthropic ή η OpenAI. Για μια επιχείρηση που χρησιμοποιεί AI μέσω τέτοιων ενδιάμεσων υπηρεσιών για λόγους κόστους ή ταχύτητας, το εύρημα δείχνει ότι μια δέσμευση για μη διατήρηση δεδομένων στο συμβόλαιο δεν αρκεί από μόνη της, αν δεν γνωρίζεις ποιοι ενδιάμεσοι κρίκοι βλέπουν πραγματικά τα δεδομένα σου.</p>
 <h2>Πηγές</h2>
 <ul>
 <li><a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" target="_blank" rel="noopener">Ars Technica</a></li>
 <li><a href="https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html" target="_blank" rel="noopener">The Hacker News</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

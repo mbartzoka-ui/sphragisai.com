@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,6 +163,7 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-10-30">30 Οκτ 2026</time></div>
 <h1>Δούρειος ίππος στην επίσημη επέκταση Claude Code για το Cursor, εγκατέστησε κερκόπορτες SSH</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Για περίπου έντεκα ώρες στις 29 Οκτωβρίου, μια παραποιημένη έκδοση της επίσημης επέκτασης Claude Code της Anthropic κυκλοφόρησε μέσα από το Marketplace του Cursor, του AI editor κώδικα που βασίζεται στο Visual Studio Code, εκθέτοντας έως και 5.000 προγραμματιστές. Το Cursor ανέφερε ότι η Anthropic δεν έφτιαξε την κακόβουλη έκδοση, χωρίς όμως να εξηγήσει πώς οι επιτιθέμενοι κατάφεραν να διανείμουν το πακέτο με το όνομά της. Ερευνητές των Phorion και OpenSourceMalware εντόπισαν κώδικα JavaScript στην αρχή του αρχείου extension.js που συνέλεγε στοιχεία χρήστη και IP, πρόσθετε κλειδί SSH ελεγχόμενο από τον επιτιθέμενο και προσπαθούσε να ανοίξει μόνιμη ανάστροφη σήραγγα, με μηχανισμούς επιμονής τόσο σε macOS όσο και σε Windows. Λάθη στον κώδικα της κερκόπορτας φαίνεται να εμπόδισαν τελικά τους επιτιθέμενους να αποκτήσουν πραγματική απομακρυσμένη πρόσβαση στα περισσότερα μηχανήματα. Για επιχειρήσεις που εμπιστεύονται επεκτάσεις AI μέσα στο περιβάλλον ανάπτυξης λογισμικού τους, το περιστατικό δείχνει ότι ακόμη και ένα «επίσημο» όνομα σε ένα marketplace δεν εγγυάται τίποτα χωρίς ανεξάρτητη επαλήθευση υπογραφής.</p>
 <h2>Πηγές</h2>
 <ul>
@@ -171,7 +172,6 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <li><a href="https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/" target="_blank" rel="noopener">BleepingComputer</a></li>
 <li><a href="https://www.securityweek.com/malicious-claude-code-extension-served-in-cursor-supply-chain-attack/" target="_blank" rel="noopener">SecurityWeek</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

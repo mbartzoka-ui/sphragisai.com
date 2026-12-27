@@ -143,7 +143,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -162,12 +162,12 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-09-18">18 Σεπ 2026</time></div>
 <h1>Το Plugin4Shell επιτρέπει σε ιδιοκτήτες αποθετηρίων να αντικαθιστούν plugins σε τέσσερις AI coding agents</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Η εταιρεία ασφάλειας Air Security περιέγραψε ευπάθεια, γνωστή ως Plugin4Shell, που επιτρέπει σε όποιον ελέγχει το αποθετήριο κώδικα ενός plugin να αντικαταστήσει το plugin που εγκαθιστά ένας AI coding agent, δηλαδή εργαλείο AI που γράφει και διορθώνει κώδικα μόνο του, ακόμη κι όταν ο agent έχει «κλειδώσει» μια συγκεκριμένη, ελεγμένη έκδοση μέσω του commit hash της. Το πρόβλημα βρίσκεται στο ότι οι agents κατεβάζουν το κλειδωμένο στιγμιότυπο κώδικα αλλά δεν επαληθεύουν πραγματικά ότι ταιριάζει με αυτό που έχουν καταγράψει, κάτι που σε ορισμένα συστήματα φιλοξενίας κώδικα εκτός GitHub επιτρέπει σε κλάδο (branch) με όνομα που μοιάζει με το hash να παραπλανήσει τον agent. Επειδή ένα plugin τρέχει με τα ίδια δικαιώματα με τον χρήστη, ο αντικατεστημένος κώδικας μπορεί να διαβάσει αρχεία, αποθηκευμένα διαπιστευτήρια και συστήματα στα οποία έχει συνδεθεί ο χρήστης. Η Anthropic και η OpenAI έχουν ήδη διορθώσει το ζήτημα στα Claude Code και Codex, το GitHub Copilot της Microsoft δεν έχει ακόμη διόρθωση παρότι ενημερώθηκε τον Ιούνιο, και η Google δεν πρόκειται να διορθώσει το Gemini CLI καθώς το αποσύρει σταδιακά. Για μια επιχείρηση που έχει ήδη επιτρέψει σε προγραμματιστές της να χρησιμοποιούν τέτοιους agents, το περιστατικό δείχνει ότι το κλείδωμα έκδοσης ενός plugin δεν αρκεί από μόνο του, χρειάζεται και έλεγχος από πού προέρχονται τα πρόσθετα που εγκαθίστανται αυτόματα.</p>
 <h2>Πηγές</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/09/plugin4shell-lets-repository-owners.html" target="_blank" rel="noopener">The Hacker News</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,12 +163,12 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/en/radar/">AI Security Radar</a> › <a href="/en/radar/archive/">Archive</a></nav>
 <div class="it-top"><span class="badge b-inc">Incidents</span> <time datetime="2026-11-10">10 Nov 2026</time></div>
 <h1>SGLang inference engine flaw leads to breach at NEAR AI, exposing data on 18 agents and about 100 users</h1></div>
+<p class="disc">This summary was written automatically with AI from the public sources listed below and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p class="lead">An attacker exploited a remote code execution flaw in SGLang, an open-source inference engine, to run code on a NEAR AI server last Sunday, gaining access even to requests meant to be protected inside a trusted execution environment (TEE), specialized isolated hardware designed so that no one, not even the company itself, can read the contents of requests. The problem was that a TEE protects the hardware but not a flaw in the software running on top of it, so the attacker moved deeper, reaching an already-deprecated chat product (Private Chat) and downloading account details for about 100 users, including names, emails, and in some cases plan and balance information. The attacker also reached 18 AI agents on an older deployment that didn&#x27;t run inside a TEE, taking chat history, settings and logs, and exposing two customer API keys that were immediately revoked. For a business that trusts a &#x27;confidential&#x27; AI feature because it&#x27;s marketed as protected by special hardware, the incident is a reminder that security always also depends on the software running inside that hardware.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/11/sglang-rce-exploit-breaches-near-ai.html" target="_blank" rel="noopener">The Hacker News</a></li>
 </ul>
-<p class="disc">This summary was written automatically with AI from the public sources listed above and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p><a href="/en/radar/">← All recent stories</a></p>
 </article>
 <div class="cta">

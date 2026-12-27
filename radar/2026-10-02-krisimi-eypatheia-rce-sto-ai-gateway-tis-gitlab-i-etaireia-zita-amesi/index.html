@@ -143,7 +143,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -162,12 +162,12 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-10-02">2 Οκτ 2026</time></div>
 <h1>Κρίσιμη ευπάθεια RCE στο AI Gateway της GitLab, η εταιρεία ζητά άμεση ενημέρωση</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Η GitLab προειδοποίησε τους πελάτες της να αναβαθμίσουν άμεσα μετά τον εντοπισμό κρίσιμης ευπάθειας στο AI Gateway, την υπηρεσία που τροφοδοτεί τα AI χαρακτηριστικά του GitLab Duo. Η ευπάθεια, με κωδικό CVE-2026-90970, επέτρεπε σε έναν χρήστη με βασικά δικαιώματα και πρόσβαση στο Duo Agent Platform να «ξεφύγει» από το sandbox του προτύπου εντολών, δηλαδή το περιβάλλον που κανονικά απομονώνει και περιορίζει τι μπορεί να εκτελέσει το μοντέλο, μέσω ειδικά διαμορφωμένης ροής εργασίας, και τελικά να τρέξει αυθαίρετες εντολές πάνω στον server του AI Gateway. Η διόρθωση αφορά όσους φιλοξενούν τη δική τους εγκατάσταση AI Gateway μέσω GitLab Self-Managed, καθώς οι πελάτες του cloud GitLab.com και του GitLab Dedicated ήταν ήδη προστατευμένοι, και η εταιρεία κυκλοφόρησε τις εκδόσεις 19.2.4, 19.3.2 και 19.4.1 ενημερώνοντας απευθείας τους πελάτες πριν τη δημόσια ανακοίνωση. Για επιχειρήσεις που τρέχουν δικό τους AI coding assistant μέσα στην υποδομή τους, η υπόθεση δείχνει ότι το patch management πρέπει πλέον να καλύπτει και το ίδιο το επίπεδο AI, όχι μόνο την εφαρμογή γύρω του.</p>
 <h2>Πηγές</h2>
 <ul>
 <li><a href="https://www.bleepingcomputer.com/news/security/gitlab-warns-of-critical-rce-vulnerability-in-ai-gateway-service/" target="_blank" rel="noopener">BleepingComputer</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

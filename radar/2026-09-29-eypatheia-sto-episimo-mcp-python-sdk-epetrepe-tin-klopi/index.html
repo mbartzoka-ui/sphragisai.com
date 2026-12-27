@@ -143,7 +143,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -162,12 +162,12 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/radar/">AI Security Radar</a> › <a href="/radar/archive/">Αρχείο</a></nav>
 <div class="it-top"><span class="badge b-sec">AI Security</span> <time datetime="2026-09-29">29 Σεπ 2026</time></div>
 <h1>Ευπάθεια στο επίσημο MCP Python SDK επέτρεπε την κλοπή διαπιστευτηρίων OAuth</h1></div>
+<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p class="lead">Οι συντηρητές του επίσημου Python SDK του Model Context Protocol (MCP), του ανοιχτού προτύπου σύνδεσης εφαρμογών AI με εξωτερικά εργαλεία, αποκάλυψαν ευπάθεια που επέτρεπε σε κακόβουλο διακομιστή MCP να ξεγελάσει μια εφαρμογή ώστε να του παραδώσει τα διαπιστευτήρια OAuth που χρησιμοποιεί για να συνδέεται σε μια πραγματική υπηρεσία. Στις επηρεαζόμενες εκδόσεις, η εφαρμογή έστελνε το μυστικό κλειδί πελάτη, τον κωδικό εξουσιοδότησης και το κλειδί PKCE, μηχανισμούς που κανονικά προστατεύουν τη σύνδεση, σε ένα σημείο ελεγχόμενο από τον επιτιθέμενο, ο οποίος μπορούσε στη συνέχεια να ζητήσει έγκυρο token πρόσβασης από την πραγματική υπηρεσία σύνδεσης και να αποκτήσει πρόσβαση σαν να ήταν ο νόμιμος χρήστης. Το πρόβλημα διορθώθηκε στις εκδόσεις 1.30.0 και 2.2.0 του SDK. Για επιχειρήσεις που χτίζουν δικές τους συνδέσεις AI agents μέσω MCP, η υπόθεση δείχνει ότι ένα ελάττωμα στο ίδιο το θεμέλιο ενός πρωτοκόλλου μπορεί να εκθέσει αυτόματα κάθε εφαρμογή που το χρησιμοποιεί, ανεξάρτητα από το πόσο προσεκτικά έχει χτιστεί η ίδια η εφαρμογή.</p>
 <h2>Πηγές</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/09/official-mcp-python-sdk-flaw-can-let.html" target="_blank" rel="noopener">The Hacker News</a></li>
 </ul>
-<p class="disc">Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή.</p>
 <p><a href="/radar/">← Όλες οι πρόσφατες ιστορίες</a></p>
 </article>
 <div class="cta">

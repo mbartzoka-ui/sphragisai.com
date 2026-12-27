@@ -69,7 +69,7 @@ T = {
         "archive_sub": "Κάθε ιστορία που πέρασε από το radar, με την ημερομηνία και τις πηγές της. Οι πιο πρόσφατες είναι στη σελίδα του radar.",
         "permalink": "Μόνιμος σύνδεσμος", "back": "Όλες οι πρόσφατες ιστορίες",
         "disclosure": ("Η περίληψη συντάχθηκε αυτόματα με AI από τις δημόσιες πηγές "
-                       "που αναφέρονται παραπάνω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή "
+                       "που αναφέρονται παρακάτω και ελέγχθηκε από ανεξάρτητο AI ελεγκτή "
                        "πριν δημοσιευτεί. Για όλες τις λεπτομέρειες, διάβασε την αρχική πηγή."),
         "stories": "ιστορίες",
     },
@@ -81,7 +81,7 @@ T = {
         "archive_sub": "Every story that went through the radar, with its date and sources. The latest ones are on the radar page.",
         "permalink": "Permalink", "back": "All recent stories",
         "disclosure": ("This summary was written automatically with AI from the public "
-                       "sources listed above and checked by an independent AI reviewer "
+                       "sources listed below and checked by an independent AI reviewer "
                        "before publication. For full details, read the original source."),
         "stories": "stories",
     },
@@ -295,7 +295,7 @@ EXTRA_CSS = """<style>
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -390,12 +390,12 @@ def story_page(rec, lang, c):
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="{radar}">AI Security Radar</a> › <a href="{radar}archive/">{t['archive']}</a></nav>
 <div class="it-top"><span class="badge {BADGE.get(rec['topic'], 'b-gen')}">{esc(rec['topic'])}</span> <time datetime="{rec['date']}">{fmt_date(rec['date'], lang)}</time></div>
 <h1>{esc(txt['title'])}</h1></div>
+<p class="disc">{t['disclosure']}</p>
 <p class="lead">{esc(txt['summary'])}</p>
 <h2>{t['sources']}</h2>
 <ul>
 {srcs}
 </ul>
-<p class="disc">{t['disclosure']}</p>
 <p><a href="{radar}">← {t['back']}</a></p>
 </article>"""
     jsonld = [

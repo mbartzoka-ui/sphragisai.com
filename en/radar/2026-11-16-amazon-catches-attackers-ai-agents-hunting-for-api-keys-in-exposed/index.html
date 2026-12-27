@@ -144,7 +144,7 @@ html,body{overflow-x:clip}
 .story .lead{font-size:1.08rem;line-height:1.75;max-width:760px}
 .story h2{font-size:1.05rem;margin:30px 0 10px}
 .story ul{padding-left:1.2em;line-height:1.8}
-.story .disc{margin-top:26px}
+.story .disc{margin:0 0 22px;max-width:760px}
 .story time{font-size:.85rem;opacity:.75}
 .arch-month{margin:34px 0 8px;font-size:1.15rem}
 .arch-list{list-style:none;padding:0;margin:0}
@@ -163,12 +163,12 @@ h2.group-h,h3.it-title{font-size:inherit;margin:0}
 <div class="v2-hero v2-sub"><nav class="crumbs" aria-label="breadcrumb"><a href="/en/radar/">AI Security Radar</a> › <a href="/en/radar/archive/">Archive</a></nav>
 <div class="it-top"><span class="badge b-inc">Incidents</span> <time datetime="2026-11-16">16 Nov 2026</time></div>
 <h1>Amazon catches attackers&#x27; AI agents hunting for API keys in exposed LiteLLM, Dify and One API instances</h1></div>
+<p class="disc">This summary was written automatically with AI from the public sources listed below and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p class="lead">Amazon&#x27;s threat intelligence team used decoy servers in its MadPot network to capture attackers&#x27; AI agents systematically probing internet-exposed AI apps such as LiteLLM, One API and Dify, looking to steal the AI provider keys stored inside them and use those keys to power the search for more keys. Amazon has moderate confidence the agents ran on ARTEX, the open-source penetration-testing tool, working from a playbook of known weak points such as default admin credentials and unfinished installs. In a separate case, Cloudflare saw the same tool gain a stolen CI/CD token with no IP or rate limits and send 400 database-dump requests within an hour. For a business running its own AI gateway, software that manages access to AI models, the case shows that one unchanged default admin key can be the only door an attacker needs.</p>
 <h2>Sources</h2>
 <ul>
 <li><a href="https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html" target="_blank" rel="noopener">The Hacker News</a></li>
 </ul>
-<p class="disc">This summary was written automatically with AI from the public sources listed above and checked by an independent AI reviewer before publication. For full details, read the original source.</p>
 <p><a href="/en/radar/">← All recent stories</a></p>
 </article>
 <div class="cta">
