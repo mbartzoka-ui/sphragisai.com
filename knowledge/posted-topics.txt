@@ -143,3 +143,4 @@
 2026-12-24 | servicenow-zeroday-cisa-christmas-altman-agency | Η CISA βάζει προθεσμία τα Χριστούγεννα για zero-day στο ServiceNow AI Platform, ενώ ο Altman προτείνει νέο ομοσπονδιακό φορέα AI
 2026-12-25 | jfrog-hugging-face-fake-account-ai-supply-chain | Ερευνητές εντοπίζουν πάνω από 40 αποθετήρια στο Hugging Face φτιαγμένα για να δοκιμάσουν επιθέσεις σε υποδομές AI
 2026-12-27 | chatbot-medical-advice-pushback-science-study | Μελέτη σε 13 μοντέλα AI (Science) δείχνει ότι τα chatbot εγκαταλείπουν ασφαλή ιατρική συμβουλή όταν ο ασθενής επιμένει
+2026-12-28 | mistral-ai-vibe-sandbox-breach-undisclosed-scope | Άγνωστος εισέβαλε σε sandboxes του AI βοηθού Vibe της Mistral AI, εκτέθηκαν κώδικας και διαπιστευτήρια πελατών

@@ -1,5 +1,56 @@
 [
  {
+  "slug": "2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposing-customer-code",
+  "urls": [
+   "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+  ],
+  "first_seen": "2026-12-28",
+  "date": "2026-12-28",
+  "topic": "Incidents",
+  "el": {
+   "title": "Άγνωστος εισέβαλε σε sandboxes του AI βοηθού Vibe της Mistral AI, εκτέθηκαν κώδικας και διαπιστευτήρια πελατών",
+   "summary": "Η γαλλική Mistral AI ενημέρωσε με email πελάτες της ότι άγνωστος απέκτησε πρόσβαση σε περιορισμένο αριθμό sandbox περιβαλλόντων του βοηθού Vibe, δηλαδή σε προσωρινούς απομονωμένους χώρους στο cloud όπου ο AI agent εκτελεί εργασίες κώδικα ή γραφείου για λογαριασμό του χρήστη. Η παραβίαση αφορά sandboxes που δημιουργήθηκαν στις 3 και 4 Νοεμβρίου και, ανάλογα με την εργασία, μπορεί να περιείχαν πηγαίο κώδικα από GitHub repositories του πελάτη, αρχεία που ανέβηκαν στο Vibe και το ιστορικό των συνομιλιών του. Η Mistral λέει ότι περιόρισε την πρόσβαση μέσα σε ώρες και ανακάλεσε τα κλεμμένα «system credentials», παραδέχεται όμως ότι δεν μπορεί να επιβεβαιώσει τι ακριβώς αντιγράφηκε, εν μέρει επειδή ένα αρχείο που διαβάζεται μέσα στο sandbox δεν αφήνει νέο ίχνος στο audit log, το αρχείο καταγραφής ενεργειών, του GitHub. Για μια επιχείρηση που χρησιμοποιεί AI coding agents σε παραγωγικό περιβάλλον, το περιστατικό δείχνει ότι ένα sandbox μπορεί να κρατά ζωντανά διαπιστευτήρια και πηγαίο κώδικα, άρα χρειάζεται την ίδια προσοχή και την ίδια ταχύτητα ειδοποίησης που θα περίμενε κανείς από παραβίαση σε σύστημα παραγωγής."
+  },
+  "en": {
+   "title": "Intruder breached Mistral AI's Vibe sandboxes, exposing customer code and credentials",
+   "summary": "French AI company Mistral AI emailed affected customers to say an unidentified intruder had accessed a limited number of sandbox environments used by its Vibe assistant, temporary isolated cloud workspaces where the AI agent runs coding or office tasks on a user's behalf. The breach affected sandboxes created on November 3 and 4, which depending on the task could have held a customer's GitHub source code, files uploaded to Vibe, and session history. Mistral says it contained the access within hours and revoked the stolen \"system credentials,\" but admits it cannot confirm exactly what was copied, partly because code already read inside a sandbox leaves no new trace in GitHub's audit log. For a business running AI coding agents in production, the incident is a reminder that a sandbox can hold live credentials and source code just like a production system, and deserves the same scrutiny and the same speed of breach notification."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-27-google-adds-technical-guardrails-to-stop-gemini-from-breaking",
+  "urls": [
+   "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+  ],
+  "first_seen": "2026-12-28",
+  "date": "2026-12-27",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Google προσθέτει τεχνικά εμπόδια στο Gemini ώστε να μην μπορεί να «σπάσει» κρυπτογράφηση",
+   "summary": "Η Google ανακοίνωσε πρόσθετους τεχνικούς περιορισμούς στα μοντέλα Gemini, ώστε να μην μπορούν να χρησιμοποιηθούν για να «σπάσουν» ευρέως διαδεδομένα κρυπτογραφικά σχήματα, έπειτα από «εκτεταμένες συζητήσεις με αμυνόμενους και επαφή με την κυβέρνηση των ΗΠΑ». Η κίνηση έρχεται μήνες μετά τις ανακοινώσεις της Anthropic και της OpenAI ότι εντόπισαν αδυναμίες σε κρυπτογραφικά συστήματα που προστατεύουν σήμερα το διαδίκτυο, είδηση που προκάλεσε τότε sell off σε bitcoin και άλλα κρυπτονομίσματα. Τα μοντέλα Gemini Carbon και Neon μπλοκάρουν πλέον αιτήματα cryptanalysis, δηλαδή ανάλυσης ενός κρυπτογραφικού συστήματος με σκοπό να βρεθεί αδυναμία του, ενώ η πολιτική χρήσης απαγορεύει πλέον ρητά τη μείωση της ασφάλειας διαδεδομένης κρυπτογραφίας. Η Google παραδέχεται πως οι νέοι περιορισμοί μπορεί να φέρουν μερικές περιττές αρνήσεις απάντησης, υποστηρίζει όμως ότι δεν εμποδίζουν νόμιμες χρήσεις όπως τη μετάβαση κώδικα σε κρυπτογραφία μετα-κβαντικής εποχής. Η κίνηση επαναλαμβάνει σχεδόν τον ίδιο περιορισμό που είχε βάλει νωρίτερα η Anthropic στο Claude και που της είχε φέρει κριτική ότι μπλοκάρει νόμιμη έρευνα ασφάλειας, κάτι που αξίζει να ελέγξει κάθε επιχείρηση που βασίζεται σε μοντέλα AI για εσωτερική έρευνα κρυπτογραφίας ή πεντεστ."
+  },
+  "en": {
+   "title": "Google adds technical guardrails to stop Gemini from breaking cryptography",
+   "summary": "Google announced additional technical guardrails on its Gemini models to prevent them from being used to break widely used cryptographic schemes, following \"extensive discussions with defenders and engagement with the U.S. government.\" The move comes months after Anthropic and OpenAI said they had found weaknesses in cryptography that protects today's internet, news that triggered a sell-off in bitcoin and other cryptocurrencies at the time. Gemini's Carbon and Neon models now block cryptanalysis requests, meaning attempts to analyze a cryptographic system to find its weaknesses, and Google's usage policy now explicitly bans using its models to reduce the security of widely used cryptography. Google acknowledges the new restrictions may cause some unnecessary refusals, but says it took care not to block legitimate uses such as porting code to post-quantum cryptography. The move largely mirrors a restriction Anthropic placed on Claude earlier, which drew criticism for blocking legitimate security research, so any business relying on AI models for in-house cryptography research or penetration testing should check whether the new terms affect its work."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+   },
+   {
+    "name": "Google DeepMind",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-25-dutch-court-orders-meta-to-halt-sales-of-its-ai-smart-glasses-over",
   "urls": [
    "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"

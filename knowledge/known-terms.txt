@@ -574,3 +574,7 @@ vector database
 pickle
 safetensors
 lora
+
+# --- 2026-12-28 ---
+cryptanalysis
+audit log
