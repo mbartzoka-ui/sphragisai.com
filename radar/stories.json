@@ -2,7 +2,9 @@
  {
   "slug": "2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposing-customer-code",
   "urls": [
-   "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users"
   ],
   "first_seen": "2026-12-28",
   "date": "2026-12-28",
@@ -19,6 +21,37 @@
    {
     "name": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-28-anthropic-removes-hidden-system-scanner-from-claude-app-after-privacy",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash"
+  ],
+  "first_seen": "2026-12-29",
+  "date": "2026-12-28",
+  "topic": "AI Security",
+  "el": {
+   "title": "Η Anthropic αφαίρεσε κρυφό «σαρωτή συστήματος» από την εφαρμογή Claude μετά από αντιδράσεις για ιδιωτικότητα",
+   "summary": "Ερευνητής που έκανε reverse engineering στην πιο πρόσφατη έκδοση Windows της εφαρμογής Claude Desktop εντόπισε ένα κρυφό, μη τεκμηριωμένο κομμάτι λογισμικού με το όνομα Umber Finch, το οποίο συγκέντρωνε πάνω από 120 διαφορετικά σημεία πληροφορίας για τον υπολογιστή του χρήστη, από μοναδικά αναγνωριστικά συσκευής και στοιχεία υλικού μέχρι διευθύνσεις IP, ρυθμίσεις DNS, λογισμικό ασφαλείας και ενδείξεις αν η εφαρμογή τρέχει μέσα σε εικονική μηχανή. Η ενεργοποίηση γινόταν μετά τη σύνδεση του χρήστη και μπορούσε να κατευθυνθεί εξ αποστάσεως από τους διακομιστές της Anthropic, ώστε η ίδια η εταιρεία να αποφασίζει ποια δεδομένα θα συλλεχθούν κάθε φορά. Ο Addy Osmani, μηχανικός της Anthropic, επιβεβαίωσε ότι ο μηχανισμός ήταν ενεργός μόνο σε ορισμένους λογαριασμούς ως δοκιμή για τον εντοπισμό λογαριασμών που μεταπωλούν πρόσβαση στο Claude, και διαβεβαίωσε ότι δεν διάβαζε τις συνομιλίες των χρηστών. Η εταιρεία τερμάτισε τη δοκιμή, και η επόμενη έκδοση της εφαρμογής, που κυκλοφόρησε μέσα στην ίδια μέρα, δεν περιείχε πλέον τον μηχανισμό σε Windows και macOS. Για μια επιχείρηση που εγκαθιστά εργαλεία AI στους υπολογιστές των εργαζομένων της, το περιστατικό δείχνει ότι ακόμη και μια αξιόπιστη εφαρμογή μπορεί να συλλέγει δεδομένα συστήματος χωρίς καμία ενημέρωση στους όρους χρήσης, κάτι που θέτει ζήτημα και για τις υποχρεώσεις διαφάνειας του GDPR."
+  },
+  "en": {
+   "title": "Anthropic removes hidden 'system scanner' from Claude app after privacy backlash",
+   "summary": "A researcher who reverse-engineered the latest Windows build of the Claude Desktop app found an undisclosed component called Umber Finch that collected more than 120 data points about the user's machine, ranging from unique device identifiers and hardware specs to IP addresses, DNS settings, installed security software, and signs of whether the app was running inside a virtual machine. The module activated after login and could be remotely configured by Anthropic's own servers to decide which data to collect each time. Anthropic engineer Addy Osmani confirmed the mechanism was enabled only on some accounts as a test meant to catch accounts that resell access to Claude, and said it did not read users' chats. The company ended the test, and the next app release, shipped the same day, no longer included the module on Windows or macOS. For a business that deploys AI tools on employee computers, the episode shows that even a trusted app can quietly collect system data with no disclosure in its terms of use, raising questions under GDPR's transparency requirements."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
    }
   ]
  },
@@ -26,7 +59,8 @@
   "slug": "2026-12-27-google-adds-technical-guardrails-to-stop-gemini-from-breaking",
   "urls": [
    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+   "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+   "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
   ],
   "first_seen": "2026-12-28",
   "date": "2026-12-27",
@@ -47,13 +81,64 @@
    {
     "name": "Google DeepMind",
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+   },
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-26-wsj-investigation-north-korean-hackers-used-major-ai-vendors-tools-in",
+  "urls": [
+   "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+  ],
+  "first_seen": "2026-12-29",
+  "date": "2026-12-26",
+  "topic": "Incidents",
+  "el": {
+   "title": "Έρευνα της WSJ: Βορειοκορεάτες χάκερ χρησιμοποίησαν εργαλεία AI μεγάλων εταιρειών σε κλοπή κρυπτονομισμάτων 400 εκατ. δολαρίων",
+   "summary": "Σύμφωνα με έρευνα της Wall Street Journal, βασισμένη σε δεδομένα από διακομιστές συνδεδεμένους με βορειοκορεατική επιχείρηση που το FBI αποκαλεί «FaceStealer», χάκερ είχαν παραβιάσει τους υπολογιστές τουλάχιστον πέντε υπαλλήλων του ανταλλακτηρίου κρυπτονομισμάτων Binance πολύ πριν από την κλοπή 6,3 δισεκατομμυρίων δολαρίων που ανάγκασε φέτος το φθινόπωρο τη Binance να παγώσει τις αναλήψεις για αρκετές ημέρες. Τα δεδομένα δείχνουν πάνω από 1.400 θύματα συνολικά, με το FBI να εκτιμά τη συνολική ζημιά σε πάνω από 400 εκατομμύρια δολάρια σε κλεμμένα κρυπτονομίσματα. Η εφημερίδα αναφέρει ότι οι επιτιθέμενοι χρησιμοποίησαν εργαλεία AI από Google, Anthropic, OpenAI και xAI σε «σχεδόν κάθε στάδιο» της επίθεσης, χωρίς ωστόσο να εγκαταλείπουν την κλασική κοινωνική μηχανική, όπως στην περίπτωση ενός ιδρυτή εταιρείας κρυπτονομισμάτων που παρασύρθηκε σε βιντεοκλήση όπου καταγράφηκε το πρόσωπό του, υλικό που χρησιμοποιήθηκε στη συνέχεια για να παραστήσουν οι επιτιθέμενοι ότι ήταν ο ίδιος σε κλήσεις με γνωστούς του, παραβιάζοντας έτσι κι εκείνους. Η Binance δήλωσε στη WSJ ότι γνώριζε τις παραβιάσεις και τις είχε αντιμετωπίσει τότε. Για μια επιχείρηση που διαχειρίζεται ψηφιακά περιουσιακά στοιχεία ή πελάτες υψηλής αξίας, η υπόθεση δείχνει πόσο εύκολα τα εργαλεία AI μεγάλων εταιρειών μπορούν να χρησιμοποιηθούν σε βάρος τρίτων χωρίς καμία εμπλοκή των ίδιων των κατασκευαστών."
+  },
+  "en": {
+   "title": "WSJ investigation: North Korean hackers used major AI vendors' tools in $400 million crypto theft operation",
+   "summary": "A Wall Street Journal investigation, based on data from servers tied to a North Korean operation the FBI calls 'FaceStealer,' found that hackers had compromised the computers of at least five Binance employees well before a $6.3 billion hack this fall forced the exchange to pause withdrawals for several days. The data reportedly covers more than 1,400 victims in total, with the FBI estimating total losses at more than $400 million in stolen crypto. The Journal reports the attackers used AI tools from Google, Anthropic, OpenAI and xAI at 'nearly every stage' of the operation, while still relying on classic social engineering, including a crypto founder who was tricked into a video call during which his face was recorded, footage later used to impersonate him in calls with his own contacts and compromise them too. Binance told the WSJ it was aware of the breaches and had addressed them at the time. For a Greek business handling digital assets or high-value clients, the case shows how easily major AI vendors' own tools can be weaponized against third parties with no involvement from the vendors themselves."
+  },
+  "sources": [
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-26-hospital-system-orlando-health-confirms-cyberattack-using-ai-tool",
+  "urls": [
+   "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack"
+  ],
+  "first_seen": "2026-12-29",
+  "date": "2026-12-26",
+  "topic": "Incidents",
+  "el": {
+   "title": "Νοσοκομειακός όμιλος Orlando Health επιβεβαιώνει κυβερνοεπίθεση με το εργαλείο AI ARTEX, το προσωπικό επιστρέφει σε χαρτί και στυλό",
+   "summary": "Ο νοσοκομειακός όμιλος Orlando Health στη Φλόριντα επιβεβαίωσε ότι οι διαταραχές που αντιμετώπιζε τις τελευταίες ημέρες προκλήθηκαν από επίθεση με το εργαλείο ARTEX, πλαίσιο επιθετικής AI που χρησιμοποιείται πλέον από πολλαπλούς επιτιθέμενους παγκοσμίως. Ο οργανισμός έθεσε εκτός λειτουργίας επιλεγμένα συστήματα από το βράδυ της 20ής Δεκεμβρίου για να προστατέψει ασθενείς και προσωπικό, και προειδοποιεί ότι η πλήρης αποκατάσταση μπορεί να πάρει από λίγες ημέρες έως αρκετές εβδομάδες. Τα επείγοντα στη Φλόριντα παραμένουν ανοιχτά και η φροντίδα ασθενών συνεχίζεται, το προσωπικό όμως αναγκάστηκε να επιστρέψει σε χαρτί και στυλό, οι ασθενείς στα κέντρα απεικόνισης πρέπει να φέρνουν τυπωμένες παραπομπές και ο οργανισμός έλαβε έγκριση να χρησιμοποιεί ειδικά σφραγισμένα χάρτινα έντυπα για συνταγές. Η πύλη ασθενών MyChart αποκαταστάθηκε εν μέρει, όμως τα ραντεβού, οι πληρωμές λογαριασμών και οι ανανεώσεις συνταγών παραμένουν ανενεργά, ενώ ο πάροχος ηλεκτρονικού φακέλου υγείας Epic παρείχε 400 φορητούς υπολογιστές Chromebook για να βοηθήσει στη μετάβαση. Ο οργανισμός δεν έχει αποκαλύψει πώς απέκτησαν πρόσβαση οι επιτιθέμενοι ούτε αν κλάπηκαν δεδομένα ασθενών ή προσωπικού. Για κάθε οργανισμό υγείας, η υπόθεση δείχνει πόσο πρακτικό και παρατεταμένο γίνεται το κόστος μιας επίθεσης με εργαλεία επιθετικής AI, πέρα από τη θεωρητική συζήτηση για την τεχνολογία."
+  },
+  "en": {
+   "title": "Hospital system Orlando Health confirms cyberattack using AI tool ARTEX, staff revert to pen and paper",
+   "summary": "Florida healthcare system Orlando Health confirmed that the disruption it had been dealing with for days was caused by an attack using ARTEX, an AI-powered offensive framework now used by multiple threat actors worldwide. The organization took select systems offline starting the evening of December 20 to protect patients and staff, and warns that full recovery could take anywhere from a few days to several weeks. Florida emergency rooms remain open and patient care continues, but staff have had to switch to pen and paper, imaging center patients must bring printed referrals, and the organization received approval to use specially watermarked paper prescription forms. Its MyChart patient portal has been partially restored, but appointment scheduling, bill payment and prescription refills remain unavailable, while electronic health record vendor Epic supplied 400 Chromebooks to help bridge the gap. Orlando Health has not disclosed how the attackers gained access or whether patient or employee data was stolen. For any healthcare organization, the case shows how practical and prolonged the cost of an attack using offensive AI tools can get, well beyond the theoretical debate about the technology."
+  },
+  "sources": [
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
    }
   ]
  },
  {
   "slug": "2026-12-25-dutch-court-orders-meta-to-halt-sales-of-its-ai-smart-glasses-over",
   "urls": [
-   "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+   "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
   ],
   "first_seen": "2026-12-27",
   "date": "2026-12-25",
@@ -70,6 +155,10 @@
    {
     "name": "The Verge",
     "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
    }
   ]
  },
@@ -197,7 +286,8 @@
   "slug": "2026-12-24-papercut-warns-of-active-ai-generated-attacks-on-ng-mf-servers-fix",
   "urls": [
    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks"
+   "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+   "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks"
   ],
   "first_seen": "2026-12-25",
   "date": "2026-12-24",
@@ -218,6 +308,10 @@
    {
     "name": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
    }
   ]
  },
@@ -864,7 +958,8 @@
  {
   "slug": "2026-12-21-anthropic-reports-on-what-it-learned-holding-a-model-back-from",
   "urls": [
-   "https://www.anthropic.com/news/piloting-a-speed-limit"
+   "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots"
   ],
   "first_seen": "2026-12-22",
   "date": "2026-12-21",
@@ -881,6 +976,10 @@
    {
     "name": "Anthropic",
     "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+   },
+   {
+    "name": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
    }
   ]
  },

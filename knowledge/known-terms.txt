@@ -578,3 +578,6 @@ lora
 # --- 2026-12-28 ---
 cryptanalysis
 audit log
+
+# --- 2026-12-29 ---
+device fingerprinting
