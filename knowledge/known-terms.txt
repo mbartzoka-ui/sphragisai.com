@@ -581,3 +581,8 @@ audit log
 
 # --- 2026-12-29 ---
 device fingerprinting
+
+# --- 2026-12-30 ---
+form 8-k
+sql injection
+virtual key
