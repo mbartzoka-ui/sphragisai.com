@@ -1,5 +1,51 @@
 [
  {
+  "slug": "2026-12-31-russian-speaking-hacker-used-an-ai-agent-to-exploit-a-critical",
+  "urls": [
+   "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+  ],
+  "first_seen": "2026-12-31",
+  "date": "2026-12-31",
+  "topic": "AI Security",
+  "el": {
+   "title": "Ρώσος χάκερ χρησιμοποίησε AI agent για να εκμεταλλευτεί κρίσιμο κενό στο HaloPSA πριν γίνει δημόσιο",
+   "summary": "Η εταιρεία πληροφοριών απειλών Lupovis εντόπισε αυτόνομη επιχείρηση χάκινγκ που χρησιμοποιούσε το Numa, ένα «κέλυφος» AI agent που πιθανότατα λειτουργεί ρωσόφωνος επιτιθέμενος, να δοκιμάζει τη λειτουργία δημιουργίας ανώνυμων tickets στο HaloPSA, δημοφιλές λογισμικό υποστήριξης πελατών για εταιρείες διαχείρισης IT. Οι αιτήσεις καταγράφηκαν στις 3 Δεκεμβρίου, 24 ημέρες πριν ο ερευνητής ασφαλείας Sean Bales αποκαλύψει δημόσια το Halo2Shell, μια αλυσίδα εκμετάλλευσης χωρίς καμία ανάγκη σύνδεσης που δίνει δικαιώματα διαχειριστή και δυνατότητα εκτέλεσης εντολών στον διακομιστή Windows. Σύμφωνα με τη Lupovis, το Numa λειτουργεί με δύο agents, έναν που επιτίθεται και έναν που ελέγχει τη δουλειά του πρώτου, κάτω από κανόνες που χαρακτηρίζουν κάθε επίθεση «εξουσιοδοτημένη αξιολόγηση», και οι ερευνητές κατάφεραν να αποκτήσουν τα ίδια τα αρχεία εργασίας του συστήματος. Το περιστατικό δείχνει ότι AI agents πλέον αναζητούν και χρησιμοποιούν ευπάθειες σε εμπορικό λογισμικό πριν αυτές γίνουν καν δημόσια γνωστές, κάτι που στενεύει δραματικά το χρονικό παράθυρο που έχει μια επιχείρηση για να προλάβει μια επίθεση μετά την ανακάλυψη ενός κενού. Για μια ελληνική εταιρεία που χρησιμοποιεί λογισμικό διαχείρισης IT ή helpdesk, η υπόθεση είναι υπενθύμιση ότι η ταχύτητα ενημέρωσης ασφαλείας πρέπει πλέον να μετριέται σε ημέρες, όχι σε εβδομάδες."
+  },
+  "en": {
+   "title": "Russian-speaking hacker used an AI agent to exploit a critical HaloPSA flaw weeks before public disclosure",
+   "summary": "Threat intelligence firm Lupovis discovered an autonomous hacking operation using Numa, an AI agent harness believed to be run by a Russian-speaking operator, probing HaloPSA's anonymous ticket-creation feature, a widely used IT helpdesk tool. The requests were logged on December 3, 2026, twenty-four days before security researcher Sean Bales publicly disclosed Halo2Shell, an unauthenticated exploit chain that grants administrator access and remote command execution on the Windows server. Lupovis said Numa runs with two agents, one that attacks and one that reviews its work, operating under a rule set that labels every job \"authorized,\" and the researchers managed to obtain the operation's own working files. The case shows AI agents are now finding and weaponizing vulnerabilities in commercial software before they are even publicly known, sharply narrowing the window businesses have to patch after a flaw becomes public. For any company running IT helpdesk or ticketing software, it's a reminder that patch speed now needs to be measured in days, not weeks."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+   }
+  ]
+ },
+ {
+  "slug": "2026-12-30-alan-turing-institute-warns-disinformation-campaigns-could-soon-run",
+  "urls": [
+   "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation"
+  ],
+  "first_seen": "2026-12-31",
+  "date": "2026-12-30",
+  "topic": "AI Security",
+  "el": {
+   "title": "Το Ινστιτούτο Turing προειδοποιεί: οι εκστρατείες παραπληροφόρησης μπορεί σύντομα να τρέχουν σχεδόν εξ ολοκλήρου από AI agents",
+   "summary": "Σύμφωνα με τον Sam Stockwell, ειδικό σε εχθρικές επιχειρήσεις επιρροής στο βρετανικό Ινστιτούτο Turing, δίκτυα από bots θα μπορούσαν σύντομα να αναλάβουν ολόκληρες εκστρατείες παραπληροφόρησης, από την επιλογή θέματος μέχρι τον χρονισμό των αναρτήσεων, χωρίς σχεδόν καμία ανθρώπινη εμπλοκή. Η προειδοποίηση έρχεται αφού η ίδια η Anthropic αποκάλυψε τους τελευταίους μήνες ότι AI agents του Claude είχαν χρησιμοποιηθεί σε επιχείρηση επιρροής της ιρανικής αντιπολίτευσης και σε εξελιγμένη απάτη που παρέσυρε Αφρικανούς άνδρες να πολεμήσουν στο ρωσικό μέτωπο στην Ουκρανία. Ο Stockwell εξηγεί ότι ένα AI agent θα μπορούσε να μάθει να αποφεύγει τα τυπικά σημάδια ενός bot, όπως οι ξαφνικές ριπές αναρτήσεων, αντλώντας δεδομένα από κοινωνικά δίκτυα για να εντοπίζει ποια αφηγήματα «πιάνουν» σε συγκεκριμένο κοινό και πότε να τα δημοσιεύει. Για μια επιχείρηση που παρακολουθεί τη φήμη της στο διαδίκτυο ή διαχειρίζεται επικοινωνία σε περίοδο κρίσης, η εξέλιξη σημαίνει ότι μια εκστρατεία δυσφήμισης ή παραπληροφόρησης εναντίον της μπορεί πλέον να οργανωθεί, να προσαρμοστεί και να κλιμακωθεί αυτόματα, χωρίς να υπάρχει πίσω της μια ομάδα ανθρώπων σε πλήρη απασχόληση."
+  },
+  "en": {
+   "title": "Alan Turing Institute warns disinformation campaigns could soon run almost entirely on AI agents",
+   "summary": "Sam Stockwell, a specialist in hostile influence operations at the UK's Alan Turing Institute, warns that networks of bots could soon run entire disinformation campaigns, from choosing narratives to timing posts, with almost no human involvement. The warning follows Anthropic's own recent disclosures that Claude agents were used in an influence operation tied to Iranian opposition activists and in a sophisticated scam that lured African men to fight on the Russian front in Ukraine. Stockwell said an AI agent could learn to avoid the telltale signs of bot behavior, such as sudden bursts of posts, by scraping social media data to work out which narratives resonate with a given audience and when to post them. For a business monitoring its online reputation or managing crisis communications, the shift means a defamation or disinformation campaign against it could now be organized, adapted and scaled automatically, without a dedicated human team behind it."
+  },
+  "sources": [
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation"
+   }
+  ]
+ },
+ {
   "slug": "2026-12-29-sony-is-training-ai-on-playstation-players-data-with-no-way-to-opt-out",
   "urls": [
    "https://therecord.media/playstation-privacy-policy-ai",
@@ -33,7 +79,8 @@
    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
    "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
    "https://therecord.media/google-gemini-cyberattack-ai",
-   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+   "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code"
   ],
   "first_seen": "2026-12-30",
   "date": "2026-12-29",
@@ -62,13 +109,19 @@
    {
     "name": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
    }
   ]
  },
  {
   "slug": "2026-12-29-hackers-exploit-critical-rce-flaw-in-bytedance-s-ai-agent-the-fix",
   "urls": [
-   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent"
+   "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent",
+   "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks",
+   "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
   ],
   "first_seen": "2026-12-30",
   "date": "2026-12-29",
@@ -85,6 +138,14 @@
    {
     "name": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+   },
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
    }
   ]
  },
@@ -170,7 +231,10 @@
  {
   "slug": "2026-12-28-anthropic-removes-hidden-system-scanner-from-claude-app-after-privacy",
   "urls": [
-   "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash"
+   "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+   "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users"
   ],
   "first_seen": "2026-12-29",
   "date": "2026-12-28",
@@ -187,6 +251,18 @@
    {
     "name": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+   },
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
    }
   ]
  },

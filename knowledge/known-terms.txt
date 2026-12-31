@@ -586,3 +586,6 @@ device fingerprinting
 form 8-k
 sql injection
 virtual key
+
+# --- 2026-12-31 ---
+exploit chain
