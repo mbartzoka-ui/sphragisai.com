@@ -589,3 +589,6 @@ virtual key
 
 # --- 2026-12-31 ---
 exploit chain
+
+# --- 2027-01-01 ---
+ransomware

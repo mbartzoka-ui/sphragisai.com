@@ -147,3 +147,4 @@
 2026-12-29 | anthropic-claude-desktop-umber-finch-system-scanner | Η Anthropic αφαίρεσε κρυφό «σαρωτή συστήματος» (Umber Finch) από την εφαρμογή Claude μετά από αντιδράσεις για ιδιωτικότητα
 2026-12-30 | sony-playstation-ai-training-no-opt-out | Η Sony εκπαιδεύει AI στα δεδομένα 127 εκατ. χρηστών PlayStation χωρίς δυνατότητα άρνησης
 2026-12-31 | halopsa-numa-ai-agent-exploit-before-disclosure | Ρώσος χάκερ χρησιμοποίησε AI agent (Numa) για να εκμεταλλευτεί κρίσιμο κενό στο HaloPSA πριν γίνει δημόσιο
+2027-01-01 | anthropic-amodei-failed-cyberattack-race-to-top-security | Η Anthropic επιβεβαιώνει αποτυχημένη κυβερνοεπίθεση, ο Amodei ζητά «αγώνα δρόμου» στην ασφάλεια
