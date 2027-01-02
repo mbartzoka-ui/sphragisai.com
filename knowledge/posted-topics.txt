@@ -148,3 +148,4 @@
 2026-12-30 | sony-playstation-ai-training-no-opt-out | Η Sony εκπαιδεύει AI στα δεδομένα 127 εκατ. χρηστών PlayStation χωρίς δυνατότητα άρνησης
 2026-12-31 | halopsa-numa-ai-agent-exploit-before-disclosure | Ρώσος χάκερ χρησιμοποίησε AI agent (Numa) για να εκμεταλλευτεί κρίσιμο κενό στο HaloPSA πριν γίνει δημόσιο
 2027-01-01 | anthropic-amodei-failed-cyberattack-race-to-top-security | Η Anthropic επιβεβαιώνει αποτυχημένη κυβερνοεπίθεση, ο Amodei ζητά «αγώνα δρόμου» στην ασφάλεια
+2027-01-02 | plaud-ai-recorder-breach-vendor-trust | Παραβίαση στην Plaud αφήνει χάκερ με πρόσβαση σε ηχογραφήσεις πελατών, ερώτημα εμπιστοσύνης σε προμηθευτές AI
